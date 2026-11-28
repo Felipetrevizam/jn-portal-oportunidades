@@ -679,6 +679,46 @@
   "prazo_no_edital": "2026-09-01",
   "segundos": 141.0
  },
+ "fapespa-14-2026": {
+  "arquivo": "fapespa-14-2026.md",
+  "convertido_em": "2026-11-28T21:01:00+00:00",
+  "paginas": 10,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://www.fapespa.pa.gov.br/wp-content/uploads/2026/08/Chamada-014.2026-Bolsa-Para_Iniciacao-Cientifica-e-Tecnologica-3.pdf",
+  "pdf_sha256": "00d2c84c1c8d444580d82b01b18f6baa25290ccb6fd5bd22031f34ea73ffd087",
+  "prazo_no_edital": "2026-09-17",
+  "segundos": 24.6
+ },
+ "fapespa-18-2026": {
+  "arquivo": "fapespa-18-2026.md",
+  "convertido_em": "2026-11-28T21:06:17+00:00",
+  "paginas": 53,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://www.fapespa.pa.gov.br/wp-content/uploads/2026/10/Edital-e-Anexos-Projeto-Mapeamento-Censitario-da-Economia-do-Turismo-na-Ilha-do-Combu.PUBLICACAO.pdf",
+  "pdf_sha256": "5830f131384cce0b81506603089485bb11b530468e99c013609dabfbf5df17c8",
+  "prazo_no_edital": "2026-11-04",
+  "segundos": 314.6
+ },
+ "fapespa-4-2026": {
+  "arquivo": "fapespa-4-2026.md",
+  "convertido_em": "2026-11-28T21:06:22+00:00",
+  "paginas": 2,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://www.fapespa.pa.gov.br/wp-content/uploads/2026/06/Edital-de-Reversao-de-Vagas-Nao-Preenchidas-a-Ampla-Concorrencia_PSS2026.pdf",
+  "pdf_sha256": "f1581fc6574ee709ca0f11478657c1bbf629238e80cc3e9dcfd4042807e477fe",
+  "prazo_no_edital": null,
+  "segundos": 3.4
+ },
+ "fapespa-5-2025": {
+  "arquivo": "fapespa-5-2025.md",
+  "convertido_em": "2026-11-28T21:08:46+00:00",
+  "paginas": 37,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://www.fapespa.pa.gov.br/wp-content/uploads/2026/09/1.-Chamada-Fapespa-n.o-005.2025-Programa-Tecnova-III_nova-versao.pdf",
+  "pdf_sha256": "705f4480d5193b84832dad957bbabe755dbb84ccc55210cff02628fd7ce8615b",
+  "prazo_no_edital": "2025-05-20",
+  "segundos": 141.7
+ },
  "fapitec-14-2026": {
   "arquivo": "fapitec-14-2026.md",
   "convertido_em": "2026-11-24T22:38:41+00:00",
