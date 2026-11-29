@@ -799,6 +799,36 @@
   "prazo_no_edital": "2026-12-01",
   "segundos": 57.1
  },
+ "fundect-16fe8f910047": {
+  "arquivo": "fundect-16fe8f910047.md",
+  "convertido_em": "2026-11-29T21:20:42+00:00",
+  "paginas": 8,
+  "paginas_com_ocr": 8,
+  "pdf_oficial": "https://www.fundect.ms.gov.br/wp-content/uploads/2026/07/Chamada-Especial-Fundect-n.-062026-PIBIC-2026.pdf",
+  "pdf_sha256": "7eade367777704c9a789f8b571ddb3b024f99f6083d619ac490a7718055d1108",
+  "prazo_no_edital": null,
+  "segundos": 363.0
+ },
+ "fundect-23-2025": {
+  "arquivo": "fundect-23-2025.md",
+  "convertido_em": "2026-11-29T21:21:29+00:00",
+  "paginas": 9,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://www.fundect.ms.gov.br/wp-content/uploads/2026/08/Chamada-16-2026-Bolsas-de-Produtividade-Estaduais-Fundect-CNPq.pdf",
+  "pdf_sha256": "e3a271f45c056dd7779193496650e0710bd91866f8a1a82357517f71b5f76ba3",
+  "prazo_no_edital": "2026-09-11",
+  "segundos": 46.0
+ },
+ "fundect-4e6c9d2b5825": {
+  "arquivo": "fundect-4e6c9d2b5825.md",
+  "convertido_em": "2026-11-29T21:21:35+00:00",
+  "paginas": 1,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://www.fundect.ms.gov.br/wp-content/uploads/2026/07/retificacao-profix-DOE-2.pdf",
+  "pdf_sha256": "422c75e2ac8a8eff91eba21183afed81004de2a74adf9c05d784fab9f159944a",
+  "prazo_no_edital": null,
+  "segundos": 3.7
+ },
  "fundect-6f8e5eec9f23": {
   "arquivo": "fundect-6f8e5eec9f23.md",
   "convertido_em": "2026-11-24T22:50:03+00:00",
