@@ -4,7 +4,7 @@
     "name": "Querido Diário · Diários oficiais municipais (inovação)",
     "url": "https://queridodiario.ok.org.br/"
   },
-  "checked_at": "2026-11-28T23:40:28+00:00",
+  "checked_at": "2026-11-29T19:13:00+00:00",
   "status": "healthy",
   "error": null,
   "opportunities": [
@@ -15,7 +15,7 @@
         "name": "Querido Diário · Diários oficiais municipais (inovação)",
         "official": true,
         "url": "https://data.queridodiario.ok.org.br/2904506/2026-11-25/54a1c128836ddd1e82a9cc95b6bd3fd0c633e781.pdf",
-        "checked_at": "2026-11-28T23:40:28+00:00",
+        "checked_at": "2026-11-29T19:13:00+00:00",
         "stale": false
       },
       "external_id": null,
@@ -72,7 +72,7 @@
         "name": "Querido Diário · Diários oficiais municipais (inovação)",
         "official": true,
         "url": "https://data.queridodiario.ok.org.br/3554102/2026-11-23/4dca892c7ddcdc1ac28e5ada3b156ccf040b8346.pdf",
-        "checked_at": "2026-11-28T23:40:28+00:00",
+        "checked_at": "2026-11-29T19:13:00+00:00",
         "stale": false
       },
       "external_id": null,
@@ -129,7 +129,7 @@
         "name": "Querido Diário · Diários oficiais municipais (inovação)",
         "official": true,
         "url": "https://data.queridodiario.ok.org.br/3528007/2026-11-23/2d07f1f7f98f8d33e3b2ec6a0179cd845586b105.pdf",
-        "checked_at": "2026-11-28T23:40:28+00:00",
+        "checked_at": "2026-11-29T19:13:00+00:00",
         "stale": false
       },
       "external_id": null,
@@ -179,67 +179,13 @@
       }
     },
     {
-      "id": "querido-diario-e5f2bf10f163",
-      "source": {
-        "id": "querido-diario",
-        "name": "Querido Diário · Diários oficiais municipais (inovação)",
-        "official": true,
-        "url": "https://data.queridodiario.ok.org.br/3525904/2026-11-25/1a7f94820f470be68d59f206aabd72e31d322c87.pdf",
-        "checked_at": "2026-11-28T23:40:28+00:00",
-        "stale": false
-      },
-      "external_id": null,
-      "title": "Jundiaí/SP – CIÊNCIA, TECNOLOGIA E INOVAÇÃO EDITAL DE CONVOCAÇÃO PARA A 10ª REUNIÃO ORDINÁRIA O Secretário de Desenvolvimento Econômico, Ciência e Tecnologia, no uso de suas",
-      "description": "CIÊNCIA, TECNOLOGIA E INOVAÇÃO EDITAL DE CONVOCAÇÃO PARA A 10ª REUNIÃO ORDINÁRIA O Secretário de Desenvolvimento Econômico, Ciência e Tecnologia, no uso de suas atribuições legais, faz saber que, em cumprimento ao disposto no Art. 15 do Decreto Nº 25.351 de 05 de novembro de 2014, que trata do Regimento Interno do CMCTI, bem como de acordo com a Lei Municipal 9.716 de 04 de março de 2022 que instituiu a Política Municipal de Ciência, Tecnologia e Inovação, ficam convocados através do presente Edital, todos os membros do Conselho Municipal de Ciência, Tecnologia e Inovação, para a 10ª reunião",
-      "funder": "Prefeitura de Jundiaí",
-      "instrument": {
-        "type": "outros",
-        "repayable": false
-      },
-      "channel": "chamada_publica",
-      "status": "unknown",
-      "dates": {
-        "published": "2026-11-25",
-        "deadline": null
-      },
-      "eligibility": {
-        "organization_types": [
-          "startup",
-          "empresa",
-          "pessoa_fisica"
-        ],
-        "geography": [
-          "SP"
-        ]
-      },
-      "themes": [],
-      "funding": {
-        "program_budget": null
-      },
-      "documents": [
-        {
-          "title": "Diário oficial (texto)",
-          "url": "https://data.queridodiario.ok.org.br/3525904/2026-11-25/1a7f94820f470be68d59f206aabd72e31d322c87.txt",
-          "published": "2026-11-25"
-        }
-      ],
-      "changes": [],
-      "change_status": "baseline",
-      "matching": {
-        "eligible": false,
-        "ponte_score": 0,
-        "portfolio_tags": [],
-        "matches": []
-      }
-    },
-    {
       "id": "querido-diario-007bf1d2a792",
       "source": {
         "id": "querido-diario",
         "name": "Querido Diário · Diários oficiais municipais (inovação)",
         "official": true,
         "url": "https://data.queridodiario.ok.org.br/3554102/2026-11-23/4dca892c7ddcdc1ac28e5ada3b156ccf040b8346.pdf",
-        "checked_at": "2026-11-28T23:40:28+00:00",
+        "checked_at": "2026-11-29T19:13:00+00:00",
         "stale": false
       },
       "external_id": null,
@@ -295,7 +241,7 @@
         "name": "Querido Diário · Diários oficiais municipais (inovação)",
         "official": true,
         "url": "https://data.queridodiario.ok.org.br/4125605/2026-11-25/934fbbbad3eed0b788d96a9b7687eaf0e2c627b8.pdf",
-        "checked_at": "2026-11-28T23:40:28+00:00",
+        "checked_at": "2026-11-29T19:13:00+00:00",
         "stale": false
       },
       "external_id": null,
@@ -351,7 +297,7 @@
         "name": "Querido Diário · Diários oficiais municipais (inovação)",
         "official": true,
         "url": "https://data.queridodiario.ok.org.br/4106902/2026-11-25/bd475f486e6b12d4b6fc6df3ff5a368e5849fe4d.pdf",
-        "checked_at": "2026-11-28T23:40:28+00:00",
+        "checked_at": "2026-11-29T19:13:00+00:00",
         "stale": false
       },
       "external_id": null,
@@ -410,7 +356,7 @@
         "name": "Querido Diário · Diários oficiais municipais (inovação)",
         "official": true,
         "url": "https://data.queridodiario.ok.org.br/3528007/2026-11-23/2d07f1f7f98f8d33e3b2ec6a0179cd845586b105.pdf",
-        "checked_at": "2026-11-28T23:40:28+00:00",
+        "checked_at": "2026-11-29T19:13:00+00:00",
         "stale": false
       },
       "external_id": null,
@@ -466,7 +412,7 @@
         "name": "Querido Diário · Diários oficiais municipais (inovação)",
         "official": true,
         "url": "https://data.queridodiario.ok.org.br/3554102/2026-11-24/108c0898bec850e48c57502c66c5df4deb9d19ca.pdf",
-        "checked_at": "2026-11-28T23:40:28+00:00",
+        "checked_at": "2026-11-29T19:13:00+00:00",
         "stale": false
       },
       "external_id": null,
@@ -516,13 +462,67 @@
       }
     },
     {
+      "id": "querido-diario-1d7fb7ee9e6b",
+      "source": {
+        "id": "querido-diario",
+        "name": "Querido Diário · Diários oficiais municipais (inovação)",
+        "official": true,
+        "url": "https://data.queridodiario.ok.org.br/4311809/2026-11-27/5a757a1acf0b5ec6eb85180c9836184d12fe8415.pdf",
+        "checked_at": "2026-11-29T19:13:00+00:00",
+        "stale": false
+      },
+      "external_id": null,
+      "title": "Marau/RS – validade jurídica e integridade. PODER EXECUTIVO Poder Executivo Editais Editais PREFEITURA MUNICIPAL DE MARAU DIVULGAÇÃO DA RELAÇÃO INICIAL DOS PLANOS DE NEGÓC",
+      "description": "validade jurídica e integridade. PODER EXECUTIVO Poder Executivo Editais Editais PREFEITURA MUNICIPAL DE MARAU DIVULGAÇÃO DA RELAÇÃO INICIAL DOS PLANOS DE NEGÓCIO HABILITADOS DE ACORDO COM O EDITAL 03/2026 DA SECRETARIA MUNICIPAL DE INOVAÇÃO, TRABALHO E DESENVOLVIMENTO ECONÔMICO O Município de Marau comunica aos interessados que, de acordo com o CHAMAMENTO PÚBLICO para seleção de Planos de Negócios destinados à instalação de Empreendimentos Industriais no Distrito Industrial Angelino Pilatti, localizado neste Município e conforme estabelecido no edital referido acima que foi publicado dia",
+      "funder": "Prefeitura de Marau",
+      "instrument": {
+        "type": "outros",
+        "repayable": false
+      },
+      "channel": "chamada_publica",
+      "status": "unknown",
+      "dates": {
+        "published": "2026-11-27",
+        "deadline": null
+      },
+      "eligibility": {
+        "organization_types": [
+          "startup",
+          "empresa",
+          "pessoa_fisica"
+        ],
+        "geography": [
+          "RS"
+        ]
+      },
+      "themes": [],
+      "funding": {
+        "program_budget": null
+      },
+      "documents": [
+        {
+          "title": "Diário oficial (texto)",
+          "url": "https://data.queridodiario.ok.org.br/4311809/2026-11-27/5a757a1acf0b5ec6eb85180c9836184d12fe8415.txt",
+          "published": "2026-11-27"
+        }
+      ],
+      "changes": [],
+      "change_status": "baseline",
+      "matching": {
+        "eligible": false,
+        "ponte_score": 0,
+        "portfolio_tags": [],
+        "matches": []
+      }
+    },
+    {
       "id": "querido-diario-0d860593afc2",
       "source": {
         "id": "querido-diario",
         "name": "Querido Diário · Diários oficiais municipais (inovação)",
         "official": true,
         "url": "https://data.queridodiario.ok.org.br/4106902/2026-11-23/08efa433ae2868c7fd90db1a67bafc2eae0e280c.pdf",
-        "checked_at": "2026-11-28T23:40:28+00:00",
+        "checked_at": "2026-11-29T19:13:00+00:00",
         "stale": false
       },
       "external_id": null,
@@ -572,13 +572,67 @@
       }
     },
     {
+      "id": "querido-diario-e5f2bf10f163",
+      "source": {
+        "id": "querido-diario",
+        "name": "Querido Diário · Diários oficiais municipais (inovação)",
+        "official": true,
+        "url": "https://data.queridodiario.ok.org.br/3525904/2026-11-25/1a7f94820f470be68d59f206aabd72e31d322c87.pdf",
+        "checked_at": "2026-11-29T19:13:00+00:00",
+        "stale": false
+      },
+      "external_id": null,
+      "title": "Jundiaí/SP – CIÊNCIA, TECNOLOGIA E INOVAÇÃO EDITAL DE CONVOCAÇÃO PARA A 10ª REUNIÃO ORDINÁRIA O Secretário de Desenvolvimento Econômico, Ciência e Tecnologia, no uso de suas",
+      "description": "CIÊNCIA, TECNOLOGIA E INOVAÇÃO EDITAL DE CONVOCAÇÃO PARA A 10ª REUNIÃO ORDINÁRIA O Secretário de Desenvolvimento Econômico, Ciência e Tecnologia, no uso de suas atribuições legais, faz saber que, em cumprimento ao disposto no Art. 15 do Decreto Nº 25.351 de 05 de novembro de 2014, que trata do Regimento Interno do CMCTI, bem como de acordo com a Lei Municipal 9.716 de 04 de março de 2022 que instituiu a Política Municipal de Ciência, Tecnologia e Inovação, ficam convocados através do presente Edital, todos os membros do Conselho Municipal de Ciência, Tecnologia e Inovação, para a 10ª reunião",
+      "funder": "Prefeitura de Jundiaí",
+      "instrument": {
+        "type": "outros",
+        "repayable": false
+      },
+      "channel": "chamada_publica",
+      "status": "unknown",
+      "dates": {
+        "published": "2026-11-25",
+        "deadline": null
+      },
+      "eligibility": {
+        "organization_types": [
+          "startup",
+          "empresa",
+          "pessoa_fisica"
+        ],
+        "geography": [
+          "SP"
+        ]
+      },
+      "themes": [],
+      "funding": {
+        "program_budget": null
+      },
+      "documents": [
+        {
+          "title": "Diário oficial (texto)",
+          "url": "https://data.queridodiario.ok.org.br/3525904/2026-11-25/1a7f94820f470be68d59f206aabd72e31d322c87.txt",
+          "published": "2026-11-25"
+        }
+      ],
+      "changes": [],
+      "change_status": "baseline",
+      "matching": {
+        "eligible": false,
+        "ponte_score": 0,
+        "portfolio_tags": [],
+        "matches": []
+      }
+    },
+    {
       "id": "querido-diario-9f7121524501",
       "source": {
         "id": "querido-diario",
         "name": "Querido Diário · Diários oficiais municipais (inovação)",
         "official": true,
         "url": "https://data.queridodiario.ok.org.br/2915601/2026-11-27/0ed3ad1e698b20809bc777a7a4208aaa459b31a3.pdf",
-        "checked_at": "2026-11-28T23:40:28+00:00",
+        "checked_at": "2026-11-29T19:13:00+00:00",
         "stale": false
       },
       "external_id": null,
@@ -635,7 +689,7 @@
         "name": "Querido Diário · Diários oficiais municipais (inovação)",
         "official": true,
         "url": "https://data.queridodiario.ok.org.br/3118601/2026-11-24/b1b1ce384b715c628761d5e088c1777ef9163e72.pdf",
-        "checked_at": "2026-11-28T23:40:28+00:00",
+        "checked_at": "2026-11-29T19:13:00+00:00",
         "stale": false
       },
       "external_id": null,
