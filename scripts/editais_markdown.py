@@ -5,12 +5,16 @@ Uso:
         --catalogo public/data/funding-opportunities-v2.json \
         --saida public/data/editais --max 30
 
-Para cada chamada aberta (ou de situação desconhecida) com um PDF de edital:
+Para cada chamada aberta (ou de situação desconhecida) com um PDF de edital
+(do catálogo ou, na falta, achado na página oficial da chamada):
 - baixa o PDF para a memória, calcula o SHA-256 e, se o hash é novo, converte
   com o Docling (texto + tabelas + OCR nas páginas que são imagem);
 - grava `<saida>/<id>.md` (com cabeçalho YAML) e atualiza `<saida>/indice.json`;
 - tira do Markdown o prazo de submissão, quando o catálogo não tem prazo;
 - descarta o PDF. Nenhum PDF é gravado em disco nem publicado.
+
+Chamada sem PDF cujo edital é a própria página (FAPESP, Serrapilheira, Funbio)
+vira Markdown a partir do texto principal da página (`formato: html` no índice).
 
 Markdown de chamada que saiu do catálogo é apagado. Cada execução converte no
 máximo `--max` editais (os de prazo mais próximo primeiro); o resto fica para a
@@ -34,6 +38,7 @@ from typing import Callable
 
 from funding_intelligence.adapters.base import BaseAdapter, erro_passageiro
 from funding_intelligence.adapters.generico import extrair_prazo
+from funding_intelligence.edital_na_pagina import destino_meta_refresh, escolher_pdf, links_de_pdf, texto_da_pagina
 
 EDITAL = re.compile(r"\b(edital|chamada|regulamento|carta[\s-]convite)\b", re.I)
 NAO_EDITAL = re.compile(r"faq|manual|tutorial|resultado|plataforma|anexo|aviso|cadastro|formul[aá]rio|errata", re.I)
@@ -142,6 +147,41 @@ def pdf_do_edital(op: dict) -> dict | None:
     return candidatos[0][1]
 
 
+# Fontes cuja página da chamada não leva ao edital (portal em JavaScript, catálogo
+# internacional): buscar nelas só gastaria o tempo da etapa.
+SEM_BUSCA_NA_PAGINA = {"eu-horizon"}
+
+
+def pagina_html(baixador: BaseAdapter, url: str) -> tuple[str, str]:
+    """(endereço final, HTML), seguindo um redirecionamento por <meta refresh>."""
+    html = baixador.request_bytes(url_segura(url)).decode("utf-8", errors="replace")
+    destino = destino_meta_refresh(html, url)
+    if destino and destino != url:
+        url, html = destino, baixador.request_bytes(url_segura(destino)).decode("utf-8", errors="replace")
+    return url, html
+
+
+def buscar_na_pagina(op: dict, baixador: BaseAdapter, compartilhadas: set[str]) -> tuple[str, dict] | None:
+    """O edital achado na página oficial da chamada.
+
+    ("pdf", documento) quando a página tem o link do edital; ("html", {"url",
+    "markdown"}) quando o texto da página é o edital; None quando não há um claro.
+    Página que serve a mais de uma chamada (listagem) só entrega PDF que cite o
+    número do edital, nunca o próprio texto.
+    """
+    url = (op.get("source") or {}).get("url") or ""
+    if not url.startswith(("http://", "https://")):
+        return None
+    final, html = pagina_html(baixador, url)
+    link = escolher_pdf(op.get("title") or "", links_de_pdf(html, final), pagina_compartilhada=url in compartilhadas)
+    if link:
+        return "pdf", {"title": link.texto or "Edital", "url": link.url}
+    if url in compartilhadas:
+        return None
+    markdown = texto_da_pagina(html)
+    return ("html", {"url": final, "markdown": markdown}) if markdown else None
+
+
 def nome_arquivo(op_id: str) -> str:
     seguro = re.sub(r"[^a-z0-9-]+", "-", op_id.lower()).strip("-")
     return (seguro[:120] or hashlib.sha1(op_id.encode()).hexdigest()) + ".md"
@@ -158,7 +198,7 @@ def cabecalho(op: dict, doc: dict, conv, agora: str) -> str:
         "paginas": conv.paginas,
         "paginas_com_ocr": conv.paginas_imagem,
         "convertido_em": agora,
-        "conversor": "docling",
+        "conversor": conv.conversor,
     }
     linhas = ["---"] + [f"{k}: {json.dumps(v, ensure_ascii=False)}" for k, v in campos.items()] + ["---", ""]
     return "\n".join(linhas)
@@ -177,7 +217,7 @@ def main() -> int:
     orcamento = Orcamento(args.limite_minutos, reserva_minutos=args.max_minutos_por_edital)
     hosts_fora = HostsFora()
 
-    from funding_intelligence.markdown_editais import converter_pdf  # Docling só aqui
+    from funding_intelligence.markdown_editais import Conversao, converter_pdf  # Docling só aqui
 
     saida = Path(args.saida)
     saida.mkdir(parents=True, exist_ok=True)
@@ -190,13 +230,69 @@ def main() -> int:
     # Prazo mais próximo primeiro; sem prazo por último.
     ops.sort(key=lambda o: ((o.get("dates") or {}).get("deadline") or "9999", o["id"]))
 
+    contagem_paginas: dict[str, int] = {}
+    for o in catalogo["opportunities"]:
+        u = (o.get("source") or {}).get("url") or ""
+        contagem_paginas[u] = contagem_paginas.get(u, 0) + 1
+    compartilhadas = {u for u, n in contagem_paginas.items() if n > 1}
+
+    def gravar(op: dict, doc: dict, conv, formato: str, inicio: float) -> None:
+        agora = datetime.now(timezone.utc).isoformat(timespec="seconds")
+        arquivo = nome_arquivo(op["id"])
+        (saida / arquivo).write_text(cabecalho(op, doc, conv, agora) + conv.markdown, encoding="utf-8")
+        prazo = extrair_prazo(conv.markdown)
+        indice[op["id"]] = {
+            "arquivo": arquivo,
+            "pdf_oficial": doc["url"],
+            "pdf_sha256": conv.sha256,
+            "formato": formato,
+            "conversor": conv.conversor,
+            "paginas": conv.paginas,
+            "paginas_com_ocr": conv.paginas_imagem,
+            "prazo_no_edital": prazo if prazo and prazo >= "2000-01-01" else None,
+            "convertido_em": agora,
+            "segundos": round(time.monotonic() - inicio, 1),
+        }
+        # Grava o índice a cada edital: execução interrompida (timeout do job)
+        # não perde o registro do que já foi convertido.
+        caminho_indice.write_text(json.dumps(indice, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
+        print(f"convertido {op['id']} ({formato}, {conv.conversor}): {conv.paginas} pág ({conv.paginas_imagem} com OCR), prazo={prazo}")
+
     baixador = Baixador()
-    convertidos = falhas = mantidos = 0
+    convertidos = falhas = mantidos = achados_na_pagina = 0
     for op in ops:
         doc = pdf_do_edital(op)
-        if not doc:
-            continue
         atual = indice.get(op["id"])
+        if not doc:
+            if op.get("channel") != "chamada_publica" or op["source"]["id"] in SEM_BUSCA_NA_PAGINA:
+                continue
+            if convertidos >= args.max or orcamento.esgotado() or hosts_fora.fora(op["source"].get("url") or ""):
+                if atual:
+                    mantidos += 1
+                continue
+            try:
+                achado = buscar_na_pagina(op, baixador, compartilhadas)
+            except Exception as erro:
+                hosts_fora.registrar(op["source"].get("url") or "", erro)
+                if atual:
+                    mantidos += 1  # página fora do ar hoje: fica o Markdown de ontem
+                print(f"::warning::página de {op['id']} não lida: {type(erro).__name__}: {erro}", file=sys.stderr)
+                continue
+            if not achado:
+                continue
+            achados_na_pagina += 1
+            formato, doc = achado
+            if formato == "html":
+                inicio = time.monotonic()
+                sha = hashlib.sha256(doc["markdown"].encode("utf-8")).hexdigest()
+                if atual and atual.get("pdf_sha256") == sha and (saida / atual["arquivo"]).exists():
+                    atual["pdf_oficial"] = doc["url"]
+                    mantidos += 1
+                    continue
+                conv = Conversao(markdown=doc["markdown"], sha256=sha, paginas=0, paginas_imagem=0, conversor="html")
+                gravar(op, doc, conv, "html", inicio)
+                convertidos += 1
+                continue
         if atual and atual.get("pdf_oficial") == doc["url"] and (saida / atual["arquivo"]).exists():
             mantidos += 1
             continue  # mesmo link já convertido; o hash é conferido quando o link muda
@@ -222,25 +318,8 @@ def main() -> int:
             with tempo_maximo(int(args.max_minutos_por_edital * 60)):
                 conv = converter_pdf(pdf, nome=doc["url"].rsplit("/", 1)[-1][:80] or "edital.pdf")
             del pdf  # o PDF não sai da memória
-            agora = datetime.now(timezone.utc).isoformat(timespec="seconds")
-            arquivo = nome_arquivo(op["id"])
-            (saida / arquivo).write_text(cabecalho(op, doc, conv, agora) + conv.markdown, encoding="utf-8")
-            prazo = extrair_prazo(conv.markdown)
-            indice[op["id"]] = {
-                "arquivo": arquivo,
-                "pdf_oficial": doc["url"],
-                "pdf_sha256": conv.sha256,
-                "paginas": conv.paginas,
-                "paginas_com_ocr": conv.paginas_imagem,
-                "prazo_no_edital": prazo if prazo and prazo >= "2000-01-01" else None,
-                "convertido_em": agora,
-                "segundos": round(time.monotonic() - inicio, 1),
-            }
+            gravar(op, doc, conv, "pdf", inicio)
             convertidos += 1
-            # Grava o índice a cada edital: execução interrompida (timeout do job)
-            # não perde o registro do que já foi convertido.
-            caminho_indice.write_text(json.dumps(indice, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
-            print(f"convertido {op['id']}: {conv.paginas} pág ({conv.paginas_imagem} com OCR), prazo={prazo}")
         except Exception as erro:
             falhas += 1
             hosts_fora.registrar(doc["url"], erro)
@@ -253,7 +332,10 @@ def main() -> int:
         del indice[op_id]
 
     caminho_indice.write_text(json.dumps(indice, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
-    print(f"editais em markdown: {convertidos} convertidos, {mantidos} já em dia, {falhas} falhas, {len(indice)} no índice (hoje {hoje})")
+    print(
+        f"editais em markdown: {convertidos} convertidos, {mantidos} já em dia, {falhas} falhas, "
+        f"{achados_na_pagina} achados na página da chamada, {len(indice)} no índice (hoje {hoje})"
+    )
     return 0
 
 
