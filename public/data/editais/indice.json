@@ -39,6 +39,18 @@
   "prazo_no_edital": null,
   "segundos": 53.0
  },
+ "brde-fundo-verde-5b7441dae0db": {
+  "arquivo": "brde-fundo-verde-5b7441dae0db.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-01T03:15:12+00:00",
+  "formato": "pdf",
+  "paginas": 21,
+  "paginas_com_ocr": 1,
+  "pdf_oficial": "https://www.brde.com.br/wp-content/uploads/2026/07/Regulamento-Sprint-Chuvas-do-El-Nino.pdf",
+  "pdf_sha256": "9348fe061a85e4ea67332fe62fa0d4e768f3d51ee7fde0ca03d2491bc4753fad",
+  "prazo_no_edital": "2026-08-31",
+  "segundos": 40.9
+ },
  "brde-fundo-verde-c8e85eaf92ed": {
   "arquivo": "brde-fundo-verde-c8e85eaf92ed.md",
   "convertido_em": "2026-11-25T22:28:42+00:00",
@@ -269,6 +281,18 @@
   "prazo_no_edital": null,
   "segundos": 118.1
  },
+ "embrapii-29645": {
+  "arquivo": "embrapii-29645.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-01T03:02:11+00:00",
+  "formato": "pdf",
+  "paginas": 86,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://storage.googleapis.com/uploads-site-embrapii/2026/11/df833c6c-chamada-interna-03-2026-induz-rev.01.pdf",
+  "pdf_sha256": "3c705fa797eeae78f9dab99a3d4bcbea2b55c82e827dc99fa0e2d420d7c4ae35",
+  "prazo_no_edital": "2029-11-30",
+  "segundos": 106.5
+ },
  "fapac-1-2026": {
   "arquivo": "fapac-1-2026.md",
   "convertido_em": "2026-11-25T01:24:44+00:00",
@@ -479,6 +503,30 @@
   "prazo_no_edital": "2026-12-28",
   "segundos": 133.6
  },
+ "fapema-1-2026": {
+  "arquivo": "fapema-1-2026.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-01T03:13:13+00:00",
+  "formato": "pdf",
+  "paginas": 20,
+  "paginas_com_ocr": 1,
+  "pdf_oficial": "https://www.fapema.br/wp-content/uploads/2026/02/edital01-2026.pdf",
+  "pdf_sha256": "65e67e954ef8617fa06dd69e61a8e23e8755eb69aec154f6c8852c1836d0e7e9",
+  "prazo_no_edital": null,
+  "segundos": 93.2
+ },
+ "fapema-ee201f742749": {
+  "arquivo": "fapema-ee201f742749.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-01T03:17:38+00:00",
+  "formato": "pdf",
+  "paginas": 10,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://www.fapema.br/wp-content/uploads/2026/11/DIRETRIZES-DA-CHAMADA-PUBLICA-DE-COOPERACAO-Assinado.pdf",
+  "pdf_sha256": "28fd24b2507e17ec9f03297e0217dc8db3304eb5c576b9bbc32d0f459c061077",
+  "prazo_no_edital": "2026-11-12",
+  "segundos": 13.8
+ },
  "fapemig-18-2026": {
   "arquivo": "fapemig-18-2026.md",
   "convertido_em": "2026-11-24T20:51:39+00:00",
@@ -589,6 +637,54 @@
   "prazo_no_edital": "2026-12-21",
   "segundos": 262.4
  },
+ "faperr-6abb44eeab4a": {
+  "arquivo": "faperr-6abb44eeab4a.md",
+  "conversor": "html",
+  "convertido_em": "2026-12-01T03:18:39+00:00",
+  "formato": "html",
+  "paginas": 0,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://faperr.rr.gov.br/inscricoes-abertas/",
+  "pdf_sha256": "3d8659286687ace25b347bae088c3cc412c9dbd9441c56fe1761318e0533d872",
+  "prazo_no_edital": null,
+  "segundos": 0.0
+ },
+ "faperr-e2a0e7dfe4c2": {
+  "arquivo": "faperr-e2a0e7dfe4c2.md",
+  "conversor": "html",
+  "convertido_em": "2026-12-01T03:18:43+00:00",
+  "formato": "html",
+  "paginas": 0,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://faperr.rr.gov.br/faperr-realiza-lancamento-de-chamadas-publicas-e-amplia-investimentos-em-inovacao-em-roraima/",
+  "pdf_sha256": "0d91e36c40a863c7a221f267c5fbe2eff340cffbdcbd830e40e6b965e505d209",
+  "prazo_no_edital": null,
+  "segundos": 0.0
+ },
+ "faperr-e3ab555d134b": {
+  "arquivo": "faperr-e3ab555d134b.md",
+  "conversor": "html",
+  "convertido_em": "2026-12-01T03:18:45+00:00",
+  "formato": "html",
+  "paginas": 0,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://faperr.rr.gov.br/roraima-preve-r-204-milhoes-em-investimentos-para-fixacao-de-doutores-e-registra-66-propostas-inscritas-no-profix/",
+  "pdf_sha256": "1921d5da96925f75c31f44278502799dc520d5be93e7c996560e40d9b176f57e",
+  "prazo_no_edital": null,
+  "segundos": 0.0
+ },
+ "fapes-30-2026": {
+  "arquivo": "fapes-30-2026.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-01T03:20:13+00:00",
+  "formato": "pdf",
+  "paginas": 82,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://fapes.es.gov.br/media/Editais/edital_fapes_30_2026_manutencao_de_equipamentos_06nov2026.pdf?v=1793994012000",
+  "pdf_sha256": "98622214904f2152f2cd5502b111b138da5b79579c202915a8881d7b01b4fe5d",
+  "prazo_no_edital": null,
+  "segundos": 82.9
+ },
  "fapes-3b64d80089aa": {
   "arquivo": "fapes-3b64d80089aa.md",
   "convertido_em": "2026-11-26T22:15:05+00:00",
@@ -598,6 +694,18 @@
   "pdf_sha256": "b9af85ece65aaff8542f6d41e97b75a5615557f7dda9fac756ac0ee0d5e66080",
   "prazo_no_edital": null,
   "segundos": 12.0
+ },
+ "fapes-420b39ebabc7": {
+  "arquivo": "fapes-420b39ebabc7.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-01T03:22:11+00:00",
+  "formato": "pdf",
+  "paginas": 53,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://fapes.es.gov.br/media/Portif%C3%B3lios/chamada-sbep-2026-announcement.pdf?v=1791235161000",
+  "pdf_sha256": "13fd25b3f9dae59bbc66f69282096b08370c9f7f36265844aa14daba78e65a85",
+  "prazo_no_edital": "2027-06-14",
+  "segundos": 116.1
  },
  "fapes-9c21ef457c63": {
   "arquivo": "fapes-9c21ef457c63.md",
@@ -619,6 +727,42 @@
   "prazo_no_edital": "2027-06-02",
   "segundos": 9.4
  },
+ "fapesb-19-2024": {
+  "arquivo": "fapesb-19-2024.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-01T03:23:12+00:00",
+  "formato": "pdf",
+  "paginas": 39,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://www.fapesb.ba.gov.br/wp-content/uploads/2019/08/Edital-N-019-2024.pdf",
+  "pdf_sha256": "1fbbe94e1b41b4aba94c808fe183f3ec9a03e298dd61697f5910df269c11f992",
+  "prazo_no_edital": "2025-06-23",
+  "segundos": 42.6
+ },
+ "fapesb-3-2026": {
+  "arquivo": "fapesb-3-2026.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-01T03:24:18+00:00",
+  "formato": "pdf",
+  "paginas": 45,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://www.fapesb.ba.gov.br/wp-content/uploads/2019/08/EDITAL_Pesquisa_Seguranca_Publica__correto___PDF_.pdf",
+  "pdf_sha256": "97b57ea6dcaadebc8fb025e028049e25e0224e3f965d145354d64817d38d1341",
+  "prazo_no_edital": "2026-07-28",
+  "segundos": 42.2
+ },
+ "fapesb-9-2026": {
+  "arquivo": "fapesb-9-2026.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-01T03:24:52+00:00",
+  "formato": "pdf",
+  "paginas": 23,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://www.fapesb.ba.gov.br/wp-content/uploads/2019/08/EDITAL-FAPESB-09.26-VFinal.pdf",
+  "pdf_sha256": "09ce4f907adfa6779a6d4cdc5c0ed6ec73cf10b5c45be1c69a1fa47e013d73cf",
+  "prazo_no_edital": "2026-07-27",
+  "segundos": 22.5
+ },
  "fapesc-587af4a1a3b1": {
   "arquivo": "fapesc-587af4a1a3b1.md",
   "convertido_em": "2026-11-24T23:00:52+00:00",
@@ -628,6 +772,186 @@
   "pdf_sha256": "42fc67fb24399f69f10271bd5c31f756525e35dc8a9517fcdfc6baec7a658582",
   "prazo_no_edital": "2028-06-30",
   "segundos": 477.6
+ },
+ "fapesc-d409d5716b90": {
+  "arquivo": "fapesc-d409d5716b90.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-01T03:14:28+00:00",
+  "formato": "pdf",
+  "paginas": 46,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://fapesc.sc.gov.br/wp-content/uploads/2025/11/documento_do_processo_materializado-3.pdf",
+  "pdf_sha256": "1111409df8f37c0e391e618246330772e6217dd95d13bd3348e0457285d49a8e",
+  "prazo_no_edital": null,
+  "segundos": 70.8
+ },
+ "fapesp-1897964d4b5a": {
+  "arquivo": "fapesp-1897964d4b5a.md",
+  "conversor": "html",
+  "convertido_em": "2026-12-01T02:58:48+00:00",
+  "formato": "html",
+  "paginas": 0,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://fapesp.br/18417/chamada-de-propostas-bolsa-estagio-de-pesquisa-no-exterior-bepe-mestrado-2026",
+  "pdf_sha256": "69d0c64fc40cf2b5e09c0bcfb8778a4fe558f54115af1374407b0ac9d68952a5",
+  "prazo_no_edital": "2026-12-11",
+  "segundos": 0.0
+ },
+ "fapesp-242ea524faa8": {
+  "arquivo": "fapesp-242ea524faa8.md",
+  "conversor": "html",
+  "convertido_em": "2026-12-01T03:11:29+00:00",
+  "formato": "html",
+  "paginas": 0,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://fapesp.br/18455/chamada-de-propostas-fapesp-e-instituto-pasteur-de-montevideo-2026",
+  "pdf_sha256": "51e9ffd1806fe4bb9a3d6787fe54db8fab661a15469fbc427931accaebc51272",
+  "prazo_no_edital": "2027-03-04",
+  "segundos": 0.0
+ },
+ "fapesp-2de0e3a424f7": {
+  "arquivo": "fapesp-2de0e3a424f7.md",
+  "conversor": "html",
+  "convertido_em": "2026-12-01T03:11:33+00:00",
+  "formato": "html",
+  "paginas": 0,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://fapesp.br/18365/chamada-de-propostas-unesco-twasfapesp-para-bolsas-de-pos-doutorado-a-pesquisadores-de-paises-em-desenvolvimento",
+  "pdf_sha256": "b53453dd153c0b32706c200c0c07c29c12e08a22866dad75a9d36f114662e164",
+  "prazo_no_edital": "2027-04-01",
+  "segundos": 0.0
+ },
+ "fapesp-5784444e8627": {
+  "arquivo": "fapesp-5784444e8627.md",
+  "conversor": "html",
+  "convertido_em": "2026-12-01T03:00:23+00:00",
+  "formato": "html",
+  "paginas": 0,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://fapesp.br/18515/chamada-de-propostas-para-o-programa-pipe-jornada-tecnologica-2a-rodada-2026-fase-1",
+  "pdf_sha256": "61112de95ed795e10848401e7442e9271b4865d21661216474c43f3401b67a6a",
+  "prazo_no_edital": "2027-03-29",
+  "segundos": 0.0
+ },
+ "fapesp-5838ead30b3f": {
+  "arquivo": "fapesp-5838ead30b3f.md",
+  "conversor": "html",
+  "convertido_em": "2026-12-01T02:58:46+00:00",
+  "formato": "html",
+  "paginas": 0,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://fapesp.br/18249/chamada-de-propostas-programa-desafios-da-amazonia",
+  "pdf_sha256": "084e5c833bb40a27bbc3df9a6e2e4745ca61bbd3db41d1b26af39ae4f37a2cc2",
+  "prazo_no_edital": "2026-12-08",
+  "segundos": 0.0
+ },
+ "fapesp-68866d5cff16": {
+  "arquivo": "fapesp-68866d5cff16.md",
+  "conversor": "pypdf",
+  "convertido_em": "2026-12-01T03:11:20+00:00",
+  "formato": "pdf",
+  "paginas": 138,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://media.ramprawmaterials.eu/uploads/assets/Call_Text_2026_V1_7_6d346c5478.pdf",
+  "pdf_sha256": "e29649c826ea4ce4fcbda954faf400fe706cdaec20a1fd2e24df7d5cb63a065c",
+  "prazo_no_edital": "2026-09-22",
+  "segundos": 487.9
+ },
+ "fapesp-94e04faf8d5f": {
+  "arquivo": "fapesp-94e04faf8d5f.md",
+  "conversor": "html",
+  "convertido_em": "2026-12-01T03:00:17+00:00",
+  "formato": "html",
+  "paginas": 0,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://fapesp.br/comunicarciencia",
+  "pdf_sha256": "d6573fd7dc090e4e4aae75dc7c0cee8273e32ef67d4d476026cdad133e0b2040",
+  "prazo_no_edital": "2027-01-06",
+  "segundos": 0.0
+ },
+ "fapesp-997c90325549": {
+  "arquivo": "fapesp-997c90325549.md",
+  "conversor": "html",
+  "convertido_em": "2026-12-01T02:58:50+00:00",
+  "formato": "html",
+  "paginas": 0,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://fapesp.br/18416/chamada-de-propostas-bolsa-estagio-de-pesquisa-no-exterior-bepe-iniciacao-cientifica-2026",
+  "pdf_sha256": "657903047e7e15b62196b32eaa64a93522383535cc06a596a9d6dbaeaa2456f4",
+  "prazo_no_edital": "2026-12-11",
+  "segundos": 0.0
+ },
+ "fapesp-ac00d436ac38": {
+  "arquivo": "fapesp-ac00d436ac38.md",
+  "conversor": "html",
+  "convertido_em": "2026-12-01T03:11:23+00:00",
+  "formato": "html",
+  "paginas": 0,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://fapesp.br/18444/chamada-de-propostas-fapespmctimcomcgibr-2026-para-auxilio-a-pesquisa-regular-apr-e-projeto-tematico",
+  "pdf_sha256": "3758e174537faaf6e52b6446e70b0695d2ac161ce74dcc71da11633747491b99",
+  "prazo_no_edital": "2027-02-22",
+  "segundos": 0.0
+ },
+ "fapesp-c09a555c1324": {
+  "arquivo": "fapesp-c09a555c1324.md",
+  "conversor": "html",
+  "convertido_em": "2026-12-01T03:11:28+00:00",
+  "formato": "html",
+  "paginas": 0,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://fapesp.br/18238/chamada-de-propostas-profix-fapespcnpqcapes-20262027-edital-do-programa-fica-sp-fixacao-e-incentivo-a-carreira-academica-em-sao-paulo",
+  "pdf_sha256": "37c2fbd3ea9a34870342c3513e171a3305c03cd75fd3f5f7f5004c8d542f835b",
+  "prazo_no_edital": "2026-09-30",
+  "segundos": 0.0
+ },
+ "fapesp-cf5e1b733de7": {
+  "arquivo": "fapesp-cf5e1b733de7.md",
+  "conversor": "html",
+  "convertido_em": "2026-12-01T03:00:20+00:00",
+  "formato": "html",
+  "paginas": 0,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://fapesp.br/18434/chamada-de-propostas-para-o-programa-pipe-jornada-tecnologica-tecnologias-educacionais-fase-1",
+  "pdf_sha256": "04220c179ae5808e949e57894b988988ce654351a67119be13e8cb549dd7f33f",
+  "prazo_no_edital": "2026-11-12",
+  "segundos": 0.0
+ },
+ "fapesp-d93e118a37b7": {
+  "arquivo": "fapesp-d93e118a37b7.md",
+  "conversor": "html",
+  "convertido_em": "2026-12-01T02:58:42+00:00",
+  "formato": "html",
+  "paginas": 0,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://fapesp.br/18389/call-for-proposals-fapesp-young-investigator-grant-for-international-researchers",
+  "pdf_sha256": "ff1c27b71ed955c5f096b67763e25a58da9631bcf90e91ec5231c8fce65c3376",
+  "prazo_no_edital": "2026-11-19",
+  "segundos": 0.0
+ },
+ "fapesp-e491fa60d5b1": {
+  "arquivo": "fapesp-e491fa60d5b1.md",
+  "conversor": "html",
+  "convertido_em": "2026-12-01T03:11:25+00:00",
+  "formato": "html",
+  "paginas": 0,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://fapesp.br/sprint/chamada2026",
+  "pdf_sha256": "db8c75eed8478973f96d952770b9daa55fabf9ad7146dd059c9f99465be6b50c",
+  "prazo_no_edital": "2026-10-26",
+  "segundos": 0.0
+ },
+ "fapesp-fb339c5ad193": {
+  "arquivo": "fapesp-fb339c5ad193.md",
+  "conversor": "html",
+  "convertido_em": "2026-12-01T03:11:31+00:00",
+  "formato": "html",
+  "paginas": 0,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://fapesp.br/18531/chamada-de-propostas-fapesp-cern-2026",
+  "pdf_sha256": "87d577384b6bb71da0dfecdbb412739bec556d0b5135c10376b97114e81989ca",
+  "prazo_no_edital": "2027-03-30",
+  "segundos": 0.0
  },
  "fapespa-1-2026": {
   "arquivo": "fapespa-1-2026.md",
@@ -799,6 +1123,18 @@
   "prazo_no_edital": "2026-12-01",
   "segundos": 57.1
  },
+ "funbio-6ed6b1e301c1": {
+  "arquivo": "funbio-6ed6b1e301c1.md",
+  "conversor": "html",
+  "convertido_em": "2026-12-01T02:58:43+00:00",
+  "formato": "html",
+  "paginas": 0,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://chamadas.funbio.org.br/articulacao-institucional",
+  "pdf_sha256": "e723e416cd180ceec1d7236e6ea5537d9c6804e3252932e4cb5481a507bccf4f",
+  "prazo_no_edital": "2026-12-04",
+  "segundos": 0.0
+ },
  "fundect-16fe8f910047": {
   "arquivo": "fundect-16fe8f910047.md",
   "convertido_em": "2026-11-29T21:20:42+00:00",
@@ -838,5 +1174,29 @@
   "pdf_sha256": "8d4cb97b4de475a4a8d8f4a4a5fa67c9fd572fa43858852ee4b5d760059b6443",
   "prazo_no_edital": "2027-02-15",
   "segundos": 30.9
+ },
+ "rnp-570af8125d96": {
+  "arquivo": "rnp-570af8125d96.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-01T03:00:15+00:00",
+  "formato": "pdf",
+  "paginas": 16,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://plataforma.rnp.br/arquivos/documents/Chamada Pública LibrasNET.pdf?VersionId=BAoYoAh6BjMuPpuiw_SFiY0Iw2MtkfWv",
+  "pdf_sha256": "fecaceb88001b63613aa2404ad791216ece363b3e9383ea3a70955bfd72926b8",
+  "prazo_no_edital": "2028-01-17",
+  "segundos": 23.7
+ },
+ "serrapilheira-3d7a3be5f598": {
+  "arquivo": "serrapilheira-3d7a3be5f598.md",
+  "conversor": "html",
+  "convertido_em": "2026-12-01T03:00:17+00:00",
+  "formato": "html",
+  "paginas": 0,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://serrapilheira.org/ano/chamada-colaborativa-2026/",
+  "pdf_sha256": "21e47584d75b593a8636d69f55fcdcfbf5ee320851a675aeff3049847f3bdbcd",
+  "prazo_no_edital": "2027-01-08",
+  "segundos": 0.0
  }
 }
