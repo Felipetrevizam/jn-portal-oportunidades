@@ -4,10 +4,10 @@ titulo: "UNESCO-TWAS/FAPESP para Bolsas de Pós-Doutorado a Pesquisadores de Pa�
 fonte: "fapesp"
 pagina_oficial: "https://fapesp.br/18365"
 pdf_oficial: "https://fapesp.br/18365/chamada-de-propostas-unesco-twasfapesp-para-bolsas-de-pos-doutorado-a-pesquisadores-de-paises-em-desenvolvimento"
-pdf_sha256: "b53453dd153c0b32706c200c0c07c29c12e08a22866dad75a9d36f114662e164"
+pdf_sha256: "3fad7a2dfa1b2ea1e7126e5a6ee90bcec9d67d74617ade688f59c49e6c1f2e12"
 paginas: 0
 paginas_com_ocr: 0
-convertido_em: "2026-12-01T03:11:33+00:00"
+convertido_em: "2026-12-02T11:15:35+00:00"
 conversor: "html"
 ---
 - Home
@@ -19,6 +19,8 @@ conversor: "html"
 ## Chamada de Propostas UNESCO-TWAS/FAPESP para Bolsas de Pós-Doutorado a Pesquisadores de Países em Desenvolvimento English version
 
 Sumário Oportunidade de Apoio FAPESP: Bolsa de Pós-Doutorado (PD). Serão contempladas nesta Chamada até 20 bolsas nesta modalidade. Manifestação de Interesse: até 01/11/2026 Abertura do SAGe: 01/12/2026 Prazo de submissão: até 01/04/2027 Data de divulgação dos resultados: a partir de agosto de 2027 Duração da bolsa: 12 meses, improrrogáveis Contato: Chamada-twas@fapesp.br (FAPESP) — fellowships@twas.org (UNESCO-TWAS) Países listados pela TWAS como "países em desenvolvimento": https://twas.org/subset/all-developing-countries
+
+Lista de Potenciais Supervisores da Chamada TWAS-UNESCO/FAPESP
 
 1. Objetivo
 

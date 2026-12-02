@@ -161,6 +161,18 @@
   "prazo_no_edital": "2026-12-14",
   "segundos": 19.8
  },
+ "capes-b98ef3aa2dfb": {
+  "arquivo": "capes-b98ef3aa2dfb.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-02T11:16:14+00:00",
+  "formato": "pdf",
+  "paginas": 18,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2904194_sei_2903303_edital_conjunto_26_2026.pdf/@@display-file/file",
+  "pdf_sha256": "ae4105f2fb1e209cf300fa3a7ba61d74eecfd57d04fddca28d872d4d508af6c3",
+  "prazo_no_edital": "2027-08-16",
+  "segundos": 33.7
+ },
  "capes-be605c9ce72e": {
   "arquivo": "capes-be605c9ce72e.md",
   "convertido_em": "2026-11-24T22:38:47+00:00",
@@ -785,6 +797,18 @@
   "prazo_no_edital": null,
   "segundos": 70.8
  },
+ "fapesp-17648934f35f": {
+  "arquivo": "fapesp-17648934f35f.md",
+  "conversor": "html",
+  "convertido_em": "2026-12-02T11:19:30+00:00",
+  "formato": "html",
+  "paginas": 0,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://fapesp.br/17293/submissoes-fapespnsf-national-science-foundation-estados-unidos",
+  "pdf_sha256": "88a6df37e8d9be3b643e947ad24a51966bcce0ccf28d29b6b4928c5d68c39761",
+  "prazo_no_edital": null,
+  "segundos": 0.0
+ },
  "fapesp-1897964d4b5a": {
   "arquivo": "fapesp-1897964d4b5a.md",
   "conversor": "html",
@@ -812,13 +836,25 @@
  "fapesp-2de0e3a424f7": {
   "arquivo": "fapesp-2de0e3a424f7.md",
   "conversor": "html",
-  "convertido_em": "2026-12-01T03:11:33+00:00",
+  "convertido_em": "2026-12-02T11:15:35+00:00",
   "formato": "html",
   "paginas": 0,
   "paginas_com_ocr": 0,
   "pdf_oficial": "https://fapesp.br/18365/chamada-de-propostas-unesco-twasfapesp-para-bolsas-de-pos-doutorado-a-pesquisadores-de-paises-em-desenvolvimento",
-  "pdf_sha256": "b53453dd153c0b32706c200c0c07c29c12e08a22866dad75a9d36f114662e164",
+  "pdf_sha256": "3fad7a2dfa1b2ea1e7126e5a6ee90bcec9d67d74617ade688f59c49e6c1f2e12",
   "prazo_no_edital": "2027-04-01",
+  "segundos": 0.0
+ },
+ "fapesp-52275773a6a5": {
+  "arquivo": "fapesp-52275773a6a5.md",
+  "conversor": "html",
+  "convertido_em": "2026-12-02T11:19:32+00:00",
+  "formato": "html",
+  "paginas": 0,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://fapesp.br/18378/fapesp-anr-agence-nationale-de-la-recherche-chamada-de-propostas-para-o-programa-generic-call-for-proposals-2027",
+  "pdf_sha256": "bd36e98d4b5f919fffcb5e9a5e2e24aaa0a4dcb8308e9d942dfbdb45a527485b",
+  "prazo_no_edital": "2026-10-14",
   "segundos": 0.0
  },
  "fapesp-5784444e8627": {
@@ -893,6 +929,30 @@
   "prazo_no_edital": "2027-02-22",
   "segundos": 0.0
  },
+ "fapesp-ac332bd20487": {
+  "arquivo": "fapesp-ac332bd20487.md",
+  "conversor": "html",
+  "convertido_em": "2026-12-02T11:19:33+00:00",
+  "formato": "html",
+  "paginas": 0,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://fapesp.br/18349/chamada-de-propostas-para-o-programa-pipe-jornada-tecnologica-industria-do-futuro-fase-1",
+  "pdf_sha256": "927c79cd276c59b8b62f03e7412bd88e448f61280f2e63799da15031cb457d5c",
+  "prazo_no_edital": "2026-12-09",
+  "segundos": 0.0
+ },
+ "fapesp-b02df15412f3": {
+  "arquivo": "fapesp-b02df15412f3.md",
+  "conversor": "html",
+  "convertido_em": "2026-12-02T11:19:35+00:00",
+  "formato": "html",
+  "paginas": 0,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://fapesp.br/18456/chamada-de-propostas-biota-sintese-e-transformacao",
+  "pdf_sha256": "1083c7bf928971b4a930d7ace052bcc85ea04624e307bec9ddd3b373a50b29eb",
+  "prazo_no_edital": "2027-02-22",
+  "segundos": 0.0
+ },
  "fapesp-c09a555c1324": {
   "arquivo": "fapesp-c09a555c1324.md",
   "conversor": "html",
@@ -915,6 +975,18 @@
   "pdf_oficial": "https://fapesp.br/18434/chamada-de-propostas-para-o-programa-pipe-jornada-tecnologica-tecnologias-educacionais-fase-1",
   "pdf_sha256": "04220c179ae5808e949e57894b988988ce654351a67119be13e8cb549dd7f33f",
   "prazo_no_edital": "2026-11-12",
+  "segundos": 0.0
+ },
+ "fapesp-d7d279876c0c": {
+  "arquivo": "fapesp-d7d279876c0c.md",
+  "conversor": "html",
+  "convertido_em": "2026-12-02T11:19:36+00:00",
+  "formato": "html",
+  "paginas": 0,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://fapesp.br/16466/chamada-conjunta-de-propostas-fapespconfaphorizon-europe",
+  "pdf_sha256": "5c971276031c749a2de555937dc789b7053bec3fa0a20bb43d607e4f68372e98",
+  "prazo_no_edital": null,
   "segundos": 0.0
  },
  "fapesp-d93e118a37b7": {
@@ -1043,6 +1115,78 @@
   "prazo_no_edital": "2025-05-20",
   "segundos": 141.7
  },
+ "fapespa-5-2026": {
+  "arquivo": "fapespa-5-2026.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-02T11:20:45+00:00",
+  "formato": "pdf",
+  "paginas": 54,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://www.fapespa.pa.gov.br/wp-content/uploads/2026/04/MINUTA-DO-EDITAL-E-ANEXOS-Projeto-Condicoes-socioeconomicas-de-motoristas-e-entregadores-de-aplicativo-em-Belem.PUBLIC.pdf",
+  "pdf_sha256": "3765115817c0b4d593c82f5a6e2781d7690cd40458d2e26c9854a8a50a288627",
+  "prazo_no_edital": "2026-05-18",
+  "segundos": 66.0
+ },
+ "fapespa-6-2026": {
+  "arquivo": "fapespa-6-2026.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-02T11:21:52+00:00",
+  "formato": "pdf",
+  "paginas": 54,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://www.fapespa.pa.gov.br/wp-content/uploads/2026/04/MINUTA-DO-EDITAL-E-ANEXOS-CHAMAMENTO-PUBLICO-Projeto-Avaliacao-dos-Impactos-Socioeconomicos-do-Programa-CredCidadao.PUBLICACAO.pdf",
+  "pdf_sha256": "d1a160c93913922d7985e2b046003539a86e9c132e957a4e1dafd85680cbaea3",
+  "prazo_no_edital": "2026-05-19",
+  "segundos": 66.0
+ },
+ "fapespa-7-2026": {
+  "arquivo": "fapespa-7-2026.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-02T11:23:05+00:00",
+  "formato": "pdf",
+  "paginas": 51,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://www.fapespa.pa.gov.br/wp-content/uploads/2026/04/MINUTA-DO-EDITAL-E-ANEXOS-CHAMAMENTO-PUBLICO-Projeto-Diagnostico-Socioeconomico-da-Comercializacao-de-Pescado-em-Belem.PUBLICACAO.pdf",
+  "pdf_sha256": "de82bd404b7288dd067a99b2fe429b7f51e66f46df49bc5a3583e6a47b369cbd",
+  "prazo_no_edital": "2026-05-19",
+  "segundos": 71.9
+ },
+ "fapespa-7539f33300ab": {
+  "arquivo": "fapespa-7539f33300ab.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-02T11:23:41+00:00",
+  "formato": "pdf",
+  "paginas": 36,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://www.fapespa.pa.gov.br/wp-content/uploads/2026/09/CHAMADA-No-09.2026-–-PROFIX-CB-CONSOLIDADA.pdf",
+  "pdf_sha256": "0d167e53ec97c95c08c757722195e525a4dfe9bf95139e04285d75e87552dec3",
+  "prazo_no_edital": "2026-09-18",
+  "segundos": 34.6
+ },
+ "fapespa-8-2026": {
+  "arquivo": "fapespa-8-2026.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-02T11:24:18+00:00",
+  "formato": "pdf",
+  "paginas": 31,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://www.fapespa.pa.gov.br/wp-content/uploads/2026/06/CHAMADA-PUBLICA-008-2026.pdf",
+  "pdf_sha256": "b408722d7d1651dd442cb70ef1a3a68d360abd11c1445c7168c0957b6facae97",
+  "prazo_no_edital": "2026-07-27",
+  "segundos": 35.5
+ },
+ "fapespa-c07d45ee3ff4": {
+  "arquivo": "fapespa-c07d45ee3ff4.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-02T11:24:28+00:00",
+  "formato": "pdf",
+  "paginas": 9,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://www.fapespa.pa.gov.br/wp-content/uploads/2026/09/Chamada-023-2026.pdf",
+  "pdf_sha256": "75067e2191d043443245b62a14579c6bb897287fbb247d5ddef2d714bfb1697b",
+  "prazo_no_edital": "2026-09-30",
+  "segundos": 9.3
+ },
  "fapitec-14-2026": {
   "arquivo": "fapitec-14-2026.md",
   "convertido_em": "2026-11-24T22:38:41+00:00",
@@ -1145,6 +1289,18 @@
   "prazo_no_edital": null,
   "segundos": 363.0
  },
+ "fundect-225ee8c5e2aa": {
+  "arquivo": "fundect-225ee8c5e2aa.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-02T11:27:25+00:00",
+  "formato": "pdf",
+  "paginas": 14,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://www.fundect.ms.gov.br/wp-content/uploads/2026/11/Chamada_Fundect_Semadesc_Seaf_08_2026-1.pdf",
+  "pdf_sha256": "8d4cb97b4de475a4a8d8f4a4a5fa67c9fd572fa43858852ee4b5d760059b6443",
+  "prazo_no_edital": "2027-02-15",
+  "segundos": 15.9
+ },
  "fundect-23-2025": {
   "arquivo": "fundect-23-2025.md",
   "convertido_em": "2026-11-29T21:21:29+00:00",
@@ -1175,6 +1331,186 @@
   "prazo_no_edital": "2027-02-15",
   "segundos": 30.9
  },
+ "fundect-9034acc6e349": {
+  "arquivo": "fundect-9034acc6e349.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-02T11:31:47+00:00",
+  "formato": "pdf",
+  "paginas": 12,
+  "paginas_com_ocr": 12,
+  "pdf_oficial": "https://www.fundect.ms.gov.br/wp-content/uploads/2026/07/Chamada-Fundect-n.-132026-PICTEC-6.pdf",
+  "pdf_sha256": "d63848af2e54f04a39044e08e09a2dbe1aa2b673ffb30524fdf89dd3fe766222",
+  "prazo_no_edital": "2026-09-25",
+  "segundos": 253.5
+ },
+ "fundect-c288f1740742": {
+  "arquivo": "fundect-c288f1740742.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-02T11:31:48+00:00",
+  "formato": "pdf",
+  "paginas": 1,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://www.fundect.ms.gov.br/wp-content/uploads/2026/07/DOE-Cancelamento-Fundect-Confap-31-2025.pdf",
+  "pdf_sha256": "562b4184dd378b2e7d7c59bbcac2e014128ddb0bed065ebfbb9edbaa4e4e6893",
+  "prazo_no_edital": "2026-05-27",
+  "segundos": 0.7
+ },
+ "fundect-f4c7a44005f9": {
+  "arquivo": "fundect-f4c7a44005f9.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-02T11:31:51+00:00",
+  "formato": "pdf",
+  "paginas": 1,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://www.fundect.ms.gov.br/wp-content/uploads/2026/07/DOE-Cancelamento-Chamada-Fundect-32-2025.pdf",
+  "pdf_sha256": "9b2fa671a098d9c77675cd9416c19eaa1b8b24352bbbe3d58e872a72dcf3e7fd",
+  "prazo_no_edital": "2026-05-27",
+  "segundos": 0.7
+ },
+ "fundo-amazonia-15530877bb39": {
+  "arquivo": "fundo-amazonia-15530877bb39.md",
+  "conversor": "html",
+  "convertido_em": "2026-12-02T11:31:52+00:00",
+  "formato": "html",
+  "paginas": 0,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://www.fundoamazonia.gov.br/pt/como-apresentar-projetos/chamadas-publicas/amazonia-viva/",
+  "pdf_sha256": "4946fb5dc42a07936f8cdeadfa6529802b136a1b884aeb935c5308c1d21b48d8",
+  "prazo_no_edital": null,
+  "segundos": 0.0
+ },
+ "fundo-amazonia-416d863b30a6": {
+  "arquivo": "fundo-amazonia-416d863b30a6.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-02T11:32:58+00:00",
+  "formato": "pdf",
+  "paginas": 35,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://memorialchicomendes.org.br/wp-content/uploads/2026/01/Edital-MCM-BNDS.pdf",
+  "pdf_sha256": "213ba84658d61e259f3a0fa39d78e211d342e7d17ba580b32f9613d90182de32",
+  "prazo_no_edital": null,
+  "segundos": 64.2
+ },
+ "fundo-amazonia-4404b3019791": {
+  "arquivo": "fundo-amazonia-4404b3019791.md",
+  "conversor": "html",
+  "convertido_em": "2026-12-02T11:33:00+00:00",
+  "formato": "html",
+  "paginas": 0,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://www.fundoamazonia.gov.br/pt/como-apresentar-projetos/chamadas-publicas/prospera-amazonia/",
+  "pdf_sha256": "3602cf8ab0628bc8d89cb43b11d24f996688500e69be4742bbf5e71ffac5f9a1",
+  "prazo_no_edital": null,
+  "segundos": 0.0
+ },
+ "fundo-amazonia-e1d14520b867": {
+  "arquivo": "fundo-amazonia-e1d14520b867.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-02T11:33:16+00:00",
+  "formato": "pdf",
+  "paginas": 13,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://www.fundoamazonia.gov.br/pt/.galleries/documentos/chamadas-publicas/PGTA_maio_2014-Edital.pdf",
+  "pdf_sha256": "2ebf824dcf012fce0a3caf285413ba50df892cf92c02258c89372863f422d20e",
+  "prazo_no_edital": "2014-11-21",
+  "segundos": 11.3
+ },
+ "ics-3886923a55d8": {
+  "arquivo": "ics-3886923a55d8.md",
+  "conversor": "html",
+  "convertido_em": "2026-12-02T11:33:20+00:00",
+  "formato": "html",
+  "paginas": 0,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://climaesociedade.org/veja-a-lista-de-selecionados-na-primeira-fase-do-edital-clima-na-economia/",
+  "pdf_sha256": "0cb090477abb426f841cc8537e35fe4558bd5698d147a845bc8007db92951b1e",
+  "prazo_no_edital": null,
+  "segundos": 0.0
+ },
+ "ics-572d76384aea": {
+  "arquivo": "ics-572d76384aea.md",
+  "conversor": "html",
+  "convertido_em": "2026-12-02T11:33:22+00:00",
+  "formato": "html",
+  "paginas": 0,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://climaesociedade.org/conheca-os-projetos-aprovados-no-edital-sobre-transicao-energetica-e-industrial-verde-e-justa/",
+  "pdf_sha256": "55a11c33a2ec2245b04727b1916172f4e9eb9155076186e6736dbbf75ca80d44",
+  "prazo_no_edital": null,
+  "segundos": 0.0
+ },
+ "inovativa-8a75cb3f7118": {
+  "arquivo": "inovativa-8a75cb3f7118.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-02T11:33:44+00:00",
+  "formato": "pdf",
+  "paginas": 12,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://www.unoesc.edu.br/wp-content/uploads/2025/09/Edital-n.-58-incubacao_2025.pdf",
+  "pdf_sha256": "4728da726bc5fba8b00876ead64c7e8d694b39b23a57348fe3c369fb06f66689",
+  "prazo_no_edital": null,
+  "segundos": 11.9
+ },
+ "inovativa-cbbba87732c9": {
+  "arquivo": "inovativa-cbbba87732c9.md",
+  "conversor": "html",
+  "convertido_em": "2026-12-02T11:33:48+00:00",
+  "formato": "html",
+  "paginas": 0,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://inovativa.online/oportunidades/rreabertura-editais-2025-do-fsa-caixa/",
+  "pdf_sha256": "af31db44c847d7699e1fa59f7ac4f71ff436346e83258e27d20297d5a05aabad",
+  "prazo_no_edital": null,
+  "segundos": 0.0
+ },
+ "itau-social-2c9911a7778b": {
+  "arquivo": "itau-social-2c9911a7778b.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-02T11:34:20+00:00",
+  "formato": "pdf",
+  "paginas": 19,
+  "paginas_com_ocr": 1,
+  "pdf_oficial": "https://www.itausocial.org.br/wp-content/uploads/2026/06/Regulamento-Edital-Educacao-e-Trabalho-2026.pdf",
+  "pdf_sha256": "8f775c8f02779d2cec18d7d62c2ccfd76dfb0dc44a1bc25e56c1cc6d5e2ea62e",
+  "prazo_no_edital": "2026-07-13",
+  "segundos": 30.0
+ },
+ "itau-social-3c0467d28c50": {
+  "arquivo": "itau-social-3c0467d28c50.md",
+  "conversor": "html",
+  "convertido_em": "2026-12-02T11:34:22+00:00",
+  "formato": "html",
+  "paginas": 0,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://www.itausocial.org.br/politica-de-privacidade/",
+  "pdf_sha256": "5516fffb50c0adc32e1a56ac70a7e6431842d4e64e9fb3b7427858ac3f3bf897",
+  "prazo_no_edital": null,
+  "segundos": 0.0
+ },
+ "pdil-orientacoes-elaboracao-e-submissao-propostas-pdil": {
+  "arquivo": "pdil-orientacoes-elaboracao-e-submissao-propostas-pdil.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-02T11:34:56+00:00",
+  "formato": "pdf",
+  "paginas": 14,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://www.gov.br/saude/pt-br/composicao/sectics/publicacoes/orientacoes-elaboracao-e-submissao-propostas-pdil.pdf",
+  "pdf_sha256": "78c83e24ae36ab23c91bc64d10ac010746742c9d8a5754c4325f870eeeff21a9",
+  "prazo_no_edital": null,
+  "segundos": 29.0
+ },
+ "petrobras-socioambiental-435619c6b195": {
+  "arquivo": "petrobras-socioambiental-435619c6b195.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-02T11:35:12+00:00",
+  "formato": "pdf",
+  "paginas": 12,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://petrobras.com.br/documents/2677942/2678303/Socioambiental+-+Edital+Destina%C3%A7%C3%A3o+de+Res%C3%ADduos+2026_OGR+Final+1.pdf/e3e7b384-9c8f-f30f-588f-ce661bf3469d?version=1.0&t=1778856363000&download=true",
+  "pdf_sha256": "33e7524795af108ae6c96763930f496da81f979a506f10565c9ee303e05441aa",
+  "prazo_no_edital": "2026-07-03",
+  "segundos": 14.1
+ },
  "rnp-570af8125d96": {
   "arquivo": "rnp-570af8125d96.md",
   "conversor": "docling",
@@ -1186,6 +1522,18 @@
   "pdf_sha256": "fecaceb88001b63613aa2404ad791216ece363b3e9383ea3a70955bfd72926b8",
   "prazo_no_edital": "2028-01-17",
   "segundos": 23.7
+ },
+ "sct-ce-2-2025": {
+  "arquivo": "sct-ce-2-2025.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-02T11:35:27+00:00",
+  "formato": "pdf",
+  "paginas": 6,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://www.sct.ce.gov.br/wp-content/uploads/sites/34/2019/01/GameJam-FdC2025-1.pdf",
+  "pdf_sha256": "5c54489b100afbe703fb6414071582f7a614a387d14ee3f53c01fb5e1f81bd79",
+  "prazo_no_edital": "2025-09-24",
+  "segundos": 4.6
  },
  "serrapilheira-3d7a3be5f598": {
   "arquivo": "serrapilheira-3d7a3be5f598.md",
