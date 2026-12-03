@@ -1,0 +1,356 @@
+---
+id: "senai-inovacao-db7daf6a7e35"
+titulo: "CHAMADA TÉCNICA SESI – INOVA MES SOLUÇÕES - Modelos Sustentáveis - Edição 2025"
+fonte: "senai-inovacao"
+pagina_oficial: "https://static.portaldaindustria.com.br/media/filer_public/bf/68/bf6866c9-01bc-4d8e-a5f8-8985fe57e71e/chamada_tecnica_inova_mes_estudos_e_pesquisas_modelos_sustentaveis.pdf"
+pdf_oficial: "https://static.portaldaindustria.com.br/media/filer_public/bf/68/bf6866c9-01bc-4d8e-a5f8-8985fe57e71e/chamada_tecnica_inova_mes_estudos_e_pesquisas_modelos_sustentaveis.pdf"
+pdf_sha256: "b90531f478b24417c51bc236df0de41afea5582caf36e437a39e96693c8ca6db"
+paginas: 13
+paginas_com_ocr: 0
+convertido_em: "2026-12-03T15:46:32+00:00"
+conversor: "docling"
+---
+CATEGORIA: INOVA MES
+
+## CHAMADA TÉCNICA: ESTUDOS E PESQUISAS APLICADAS À MODELOS SUSTENTÁVEIS DE SAÚDE SUPLEMENTAR.
+
+O SESI Departamento Nacional (SESI-DN) torna pública a presente Chamada em atendimento ao objetivo e desafio apresentados a seguir.
+
+1. OBJETIVO
+
+Esta Chamada tem por objetivo executar, por meio de recursos não reembolsáveis, projetos destinados ao desenvolvimento de estudos e pesquisas em saúde, mais especificamente sobre a temática de Modelos Sustentáveis de Saúde Suplementar, juntamente com parceiros-chave do ecossistema de inovação, com foco na geração de soluções disruptivas e eficazes.
+
+2. DESAFIO
+
+Contextualização: O sistema de saúde enfrenta desafios crescentes para garantir o atendimento adequado e contínuo aos trabalhadores da indústria acometidos por doenças raras ou que necessitam de tratamentos de alta complexidade. O alto custo das terapias correspondentes, aliado à baixa previsibilidade de demanda e à fragmentação da cobertura, comprometem a sustentabilidade financeira e a equidade no acesso à saúde. Portanto é preciso desenvolver soluções práticas para modelos sustentáveis de saúde do ponto de vista da indústria, além de contribuir com propostas para políticas públicas e parcerias intersetoriais que promovam qualidade e acesso em todo o sistema de saúde. Situação Problema: Como podemos assegurar o atendimento aos trabalhadores da indústria acometidos por doenças raras e/ou com a necessidade de tratamentos de alta complexidade, tendo como foco a sustentabilidade do sistema de saúde?
+
+## Estratégia de Resposta:
+
+Objetivo Geral: Desenvolver um estudo técnico e atuarial para estruturação de um Fundo Garantidor para Doenças Raras e Tratamentos de Alta Complexidade, com foco na sustentabilidade do sistema de saúde e na ampliação e continuidade do acesso para trabalhadores da indústria.
+
+## Objetivos específicos:
+
+- Revisar a literatura existente;
+- Realizar benchmarking com fundos similares nacionais e internacionais;
+- Realizar diagnóstico da situação atual da cobertura e financiamento de doenças raras e tratamentos complexos no Brasil;
+- Realizar estudo prospectivo do cenário de criação e incorporação de medicamentos e tratamentos de altíssimo custo no horizonte de 03 a 05 anos;
+- Mapear as doenças raras e os atendimentos de alta complexidade que acometem a população;
+- Identificar e avaliar os principais impactos das doenças raras e tratamentos de alta complexidade na gestão da saúde corporativa das empresas e da população;
+- Modelar atuarialmente os custos, riscos e provisões técnicas necessárias para a operação do fundo;
+- Identificar potenciais fontes de financiamento e estratégias de captação de recursos;
+- Propor uma estrutura jurídica e institucional adequada para a gestão do fundo (Governança, Gestão e Operação);
+- Propor processo de operacionalização e acesso aos recursos do Fundo restritos às doenças/tratamentos/medicamentos previstos;
+- Propor modelo de governança para inclusão de novas doenças/tratamentos/medicamentos que vierem a ser criadas com base em literatura científica e análise atuarial de impacto financeiro;
+- Propor modelos de compartilhamento de risco com prestadores e farmacêuticas responsáveis pelo tratamento;
+- Propor modelo de governança e transparência dos processos e utilização dos recursos;
+- Definir indicadores de desempenho e mecanismos de monitoramento e avaliação para o modelo de fundo proposto;
+- Simular cenários de sustentabilidade financeira e operacional para o modelo de fundo proposto;
+- Propor um plano de ação para implementação do fundo.
+
+<!-- image -->
+
+<!-- image -->
+
+Foco: Estudo e Pesquisa aplicada.
+
+## Abrangência: Nacional.
+
+3. CONCEITO DE INOVAÇÃO APLICADO
+
+Considera-se inovação o desenvolvimento de produtos (bens) e/ou processos inovadores, novos ou aprimorados, que tenham potencial de escala e gerem impactos positivos mensuráveis nos ambientes de trabalho e para a Saúde e Segurança dos trabalhadores da indústria.
+
+Não são considerados inovações em marketing, os softwares e aplicativos que não proponham desafios tecnológicos, ou que não gerem impacto para a saúde e segurança dos trabalhadores e/ou produtividade da indústria. Salienta-se que também não fazem parte do escopo quaisquer propostas de inovação que possam vir a ferir questões legais ou éticas, principalmente no que diz respeito à dignidade da pessoa humana.
+
+4. RECURSOS DISPONIBILIZADOS PELO SESI-DN NA CHAMADA
+
+Para esta Chamada, o SESI Departamento Nacional irá disponibilizar até R$ 300.000,00 (Trezentos mil reais).
+
+O limite de investimento financeiro por projeto desta Chamada é de até R$ 300.000,00 (Trezentos mil reais).
+
+Para esta Chamada, o SESI Departamento Regional (SESI DR) e/ou Centro de Inovação do SESI (CIS) contribuirão com contrapartidas econômicas e/ou financeiras.
+
+<!-- image -->
+
+<!-- image -->
+
+Já os potenciais parceiros envolvidos contribuirão com contrapartidas econômicas. O regramento das contrapartidas está previsto no item 9 desta Chamada.
+
+5. PÚBLICO-ALVO
+
+Esta Chamada tem como público-alvo as empresas industriais de pequeno, médio e grande porte e/ou empresas contribuintes do SESI.
+
+São consideradas empresas industriais aquelas com CNAE primário da divisão 5 a 43, conforme https://concla.ibge.gov.br/busca-online-cnae.html?view=estrutura).
+
+6. PARTES OBRIGATÓRIAS
+
+Esta chamada considera como partes obrigatórias na execução dos projetos os seguintes atores:
+
+- a. SESI Departamento Nacional como patrocinador e gestor da Chamada;
+- b. SESI Departamento Regional (SESI DR) e/ou Centro de Inovação do SESI (CIS), como gestor e executor dos Projetos;
+
+Nota: Somente os Departamentos Regionais do SESI que atuam como Hub de Inovação em Saúde e/ou Centro de Inovação (CIS) em Saúde e tenham pelo menos 3 (três) empresas aderentes ao Movimento Empresarial pela Saúde (MES) estão elegíveis a esta chamada.
+
+- c. Empresa(s) Industrial (is) ou Contribuinte(s) do SESI, como participante(s) do Projeto.
+7. POTENCIAIS PARCEIROS (OPCIONAIS)
+
+Esta chamada considera como potenciais parceiros na execução dos projetos os seguintes atores do ecossistema envolvido:
+
+- a. Indústrias (além daquelas onde o piloto será experimentado);
+- b. Associações Setoriais;
+- c. Universidades;
+- d. Institutos de Ciência e Tecnologia (ICTs);
+- e. Institutos SENAI de Inovação (ISI) e Institutos SENAI de Tecnologia (IST);
+- f. Startups e Empresas de base tecnológica (*);
+- g. Incubadoras;
+- h. Aceleradoras;
+- i. Fornecedores;
+- j. Operadoras de Saúde;
+- k. Rede de Provedores de Saúde;
+- l. Indústria da Saúde;
+- m. Órgãos do governo.
+
+(*) O enquadramento das startups segue o estabelecido na Lei Complementar nº182, de 1º de junho de 2021 (e suas atualizações) que institui o marco legal das startups e do empreendedorismo inovador; e altera a Lei nº 6.404, de 15 de dezembro de 1976, e a Lei Complementar nº 123,de 14 de dezembro de 2006. A startup deve ter a inovação tecnológica como fundamento de sua estratégia competitiva e competência técnica e tecnológica comprovada. Estão enquadradas empresas de base tecnológica de todos os portes.
+
+<!-- image -->
+
+8. RESPONSABILIDADES E ATRIBUIÇÕES
+- 8.1. SESI DEPARTAMENTO NACIONAL (SESI-DN):
+- a. Disponibilizar a Plataforma Inovação para a Indústria para submissão das propostas de projetos;
+- b. Gerenciar esta Chamada - Estudos e Pesquisas aplicadas à modelos sustentáveis de saúde suplementar;
+- c. Avaliar e selecionar as propostas de projetos seguindo o regramento definido no regulamento da Categoria INOVA MES e nesta Chamada;
+- d. Disponibilizar os recursos financeiros definidos para o desenvolvimento dos projetos aprovados no âmbito da Chamada, seguindo o item 8 - Itens Financiáveis, do Regulamento Geral e Categorias 2025, da Plataforma Inovação para a Indústria, bem como o item IX da Categoria INOVA MES;
+- e. Monitorar a execução física e financeira do Projeto de desenvolvimento;
+- f. Manter o sigilo industrial ou a confidencialidade do projeto, conforme estabelecido no instrumento firmado entre os envolvidos;
+- g. Decidir sobre a aplicação, em abrangência nacional, dos resultados do projeto;
+- h. Decidir sobre a comercialização do resultado do projeto, inclusive quanto a propriedade intelectual, exploração comercial, direito de uso e/ou benefícios comerciais sobre as soluções desenvolvidas.
+- 8.2. SESI DEPARTAMENTO REGIONAL (SESI-DR):
+- a. Realizar o processo de ideação para desenvolvimento do Plano de Projeto;
+- b. Submeter proposta de projeto junto a Plataforma Inovação para a Industria (Plano de Projeto e documentação obrigatória);
+- c. Prover os recursos econômicos e/ou financeiros definidos para o desenvolvimento dos projetos aprovados no âmbito desta Chamada, seguindo o item 8 - Itens Financiáveis, do Regulamento Geral e Categorias 2025, da Plataforma Inovação para a Indústria, bem como o item IX da Categoria INOVA MES;
+- d. Executar os processos de contratação e/ou aquisição dos itens financiados Plataforma Inovação para a Indústria/Regulamento Geral 2025;
+- e. Executar o projeto conforme plano aprovado e a execução das entregas conforme critérios de aceitação estabelecidos pelo SESI-DN;
+- f. Disponibilizar equipe para monitorar a execução dos projetos aprovados em seus aspectos físico e financeiro;
+- g. Manter o sigilo industrial ou a confidencialidade do projeto, conforme estabelecido no instrumento firmado entre os envolvidos;
+- h. Monitorar, junto as participantes, os resultados gerados pelos projetos financiados por meio desta Chamada durante sua execução e, quando solicitado, após encerramento;
+- i. Apresentar, ao final do projeto, relatório de conforme detalhes descritos no desafio desta Chamada/resultados esperados.
+- 8.3. EMPRESA INDUSTRIAL OU CONTRIBUINTE DO SESI:
+- a. Prover recursos econômicos para o desenvolvimento do Projeto aprovado, seguindo o item 8 - Itens Financiáveis, do Regulamento Geral e Categorias 2025, da Plataforma Inovação para a Indústria, bem como o item IX da Categoria INOVA MES;
+- b. Auxiliar as demais partes envolvidas na execução dos projetos aprovados no âmbito desta Chamada;
+- c. Contribuir com o engajamento e adesão dos trabalhadores em participação no projeto, sabendo que a decisão da participação do trabalhador é facultativa;
+- d. Monitorar a execução física e financeira do Projeto de desenvolvimento (quando aplicável);
+- e. Manter o sigilo ou a confidencialidade do projeto, conforme estabelecido no instrumento firmado entre os envolvidos;
+- f. Monitorar os resultados gerados pelos projetos financiados por meio da Plataforma Inovação para a Indústria (quando aplicável);
+- g. Apoiar na consolidação do relatório de encerramento do projeto.
+- 8.4. POTENCIAIS PARCEIROS (OPCIONAIS):
+- a. Prover recursos econômicos para o desenvolvimento do Projeto aprovado (quando aplicável), seguindo o item 8 - Itens Financiáveis, do Regulamento Geral e Categorias 2025, da Plataforma Inovação para a Indústria, bem como o item IX da Categoria INOVA MES;
+- b. Executar o planejamento físico e financeiro do projeto conforme plano de projeto aprovado;
+- c. Apresentar evidências comprobatórias do andamento do projeto referentes às entregas planejadas ao término das atividades realizadas;
+- d. Prestar contas parciais e final do projeto, conforme cronograma estabelecido no plano de projeto aprovado (quando aplicável);
+- e. Responder às pesquisas de monitoramento do projeto;
+
+<!-- image -->
+
+Nota: Quando aplicável, a liberação de recursos, pelo Departamento Regional do SESI, ao longo do projeto, é vinculada as respostas das pesquisas de monitoramento, quando forem aplicadas;
+
+- f. Solicitar autorização do patrocinador para divulgação do projeto e/ou uso das suas marcas;
+- g. Autorizar o patrocinador à utilização de sua logomarca, informações e resultados objetos de acordo em peças de divulgação;
+- h. Manter o sigilo industrial ou a confidencialidade do projeto, conforme estabelecido no instrumento firmado entre os envolvidos;
+- i. Apoiar na consolidação do relatório crítico de encerramento do projeto e apresentar o documento no final do projeto.
+9. CONTRAPARTIDAS
+
+As contrapartidas, por projeto, seguirão o Quadro 1 a seguir:
+
+- Quadro 1: Contrapartidas
+
+| Tipo       | Empresa Industrial ou Contribuinte                         | SESI DN           | SESI DR/CIS                                  | Potenciais Parceiros (Opcional)                            |
+|------------|------------------------------------------------------------|-------------------|----------------------------------------------|------------------------------------------------------------|
+| Financeira | -                                                          | Até R$ 300.000,00 | Mínimo de 10% em relação ao valor do Projeto | -                                                          |
+| Econômica  | Valor em Reais (R$), correspondente a execução do Projeto. | -                 | Mínimo de 10% em relação ao valor do Projeto | Valor em Reais (R$), correspondente a execução do Projeto. |
+
+<!-- image -->
+
+<!-- image -->
+
+Notas:
+
+- a) Contrapartida financeira: são despesas realizadas diretamente na execução das atividades do projeto de inovação, para aquisição de matéria-prima, material de consumo, equipamentos, softwares, contratação de serviços e realização de despesas de viagens, desde que sejam específicas para o desenvolvimento do projeto;
+- b) Contrapartida econômica: são recursos materiais (horas máquinas, instalações já existentes) e recursos humanos (horas técnicas), diretamente envolvidos no desenvolvimento do projeto e cuja participação seja devidamente demonstrada por meio de declarações, termos de uso, cessão, transferência etc;
+- c) A contrapartida do SESI Departamento Nacional é 100% financeira e será de até R$ 300.000,00 (Trezentos mil reais) para esta Chamada. Neste contexto, poderá ser aprovado mais de 01 (um) projeto desde que respeitada a referida disponibilidade orçamentária da Chamada.
+- d) As contrapartidas do SESI Departamento Regional (DR) poderão ser econômica e/ou financeira;
+- e) A contrapartida da Empresa Industrial ou Contribuinte, para esta Chamada em específico, será econômica.
+- f) Outros atores poderão fazer parte da concepção da proposta (Vide itens 7 e 8.4, desta Chamada). Neste caso, para esta chamada em específico, suas contrapartidas poderão ser econômicas.
+10. CRONOGRAMA DA CHAMADA
+
+Esta Chamada, a partir da sua publicação, considerará fluxo contínuo para as etapas de Submissão de Projetos; Avaliação e Seleção de Projetos; e Contratação de Projetos. As inscrições para submissão de projetos poderão ser realizadas a partir da publicação desta Chamada e devem seguir os procedimentos do item 12 - COMO PARTICIPAR - ETAPAS. É importante ressaltar que os projetos serão avaliados por ordem de submissão na Plataforma Inovação para a Indústria e suas contratações estão condicionadas à disponibilidade orçamentária da Chamada, observado o procedimento do item 12.2 desta Chamada.
+
+11. ITENS FINANCIÁVEIS
+
+Nesta chamada, são considerados itens financiáveis todos aqueles previstos como tais na Plataforma Inovação para a Indústria/Regulamento Geral e Categorias - 2025/Item 8.
+
+Nesta Chamada, são considerados itens não financiáveis aqueles previstos na Plataforma Inovação para a Indústria/Regulamento Geral e Categorias - 2025/Item 8, inclusive as Despesas Operacionais e Administrativas (DOA) e Despesas Indiretas (DI).
+
+12. COMO PARTICIPAR - ETAPAS
+
+A participação das partes interessadas nesta Chamada segue as seguintes etapas:
+
+1. Submissão de projetos;
+2. Avaliação e seleção de projetos;
+3. Contratação;
+4. Execução e monitoramento dos projetos;
+5. Desistência, cancelamento e encerramento dos projetos.
+
+<!-- image -->
+
+## 12.1. SUBMISSÃO DE PROJETOS
+
+A etapa de submissão de projetos é subdividida em 3 (três) atividades: Publicação e divulgação da Chamada; Desenvolvimento da proposta de plano de projeto e Inscrição na Plataforma Inovação para a Indústria (Os projetos serão avaliados por ordem de submissão na Plataforma (https://plataforma.editaldeinovacao.com.br/).
+
+## 12.1.1. PUBLICAÇÃO E DIVULGAÇÃO DA CHAMADA
+
+A atividade de publicação da Chamada será realizada pelo SESI-Departamento Nacional (DN) e sua divulgação será realizada na Plataforma Inovação para a Indústria:
+
+[https://www.portaldaindustria.com.br/canais/plataforma-inovacao-para-a-industria/](https://www.portaldaindustria.com.br/canais/plataforma-inovacao-para-a-industria/)
+
+## 12.1.2. DESENVOLVIMENTO DA PROPOSTA DE PLANO DE PROJETO
+
+As atividades correspondentes ao processo de desenvolvimento da proposta de plano de projeto serão realizadas pelo SESI-DR/CIS.
+
+O SESI - DR/CIS é responsável por:
+
+- a) Identificar, selecionar e convidar os potenciais parceiros local para participação do processo de ideação;
+- b) Conduzir o processo de ideação para identificar oportunidades de inovação em resposta ao desafio desta chamada;
+- c) Elaborar a proposta de plano de projeto para desenvolvimento do Sumário Eletrônico da Saúde.
+
+Qualquer potencial parceiro interessado nesta Chamada, também pode entrar em contato com o SESI - DR/CIS.
+
+O SESI-DR/CIS poderá reunir interesses recíprocos entre os potenciais parceiros para elaboração de uma única proposta de projeto.
+
+## 12.1.3. INSCRIÇÃO NA PLATAFORMA DE INOVAÇÂO PARA A INDÚSTRIA
+
+A inscrição, na Plataforma Inovação para a Indústria (http://plataforma.editaldeinovacao.com.br/), consolida a etapa de submissão do projeto e será realizada pelo SESI-DR. Nessa etapa, deverão ser apresentados os seguintes documentos:
+
+- a) Plano de projeto, conforme modelo disponibilizado na Plataforma Inovação para a Indústria ((https://plataforma.editaldeinovacao.com.br/).;
+- b) Comprovante de Inscrição e de Situação Cadastral de Pessoa Jurídica (das partes interessadas), emitido pela Secretaria de Fazenda, por meio do site www.receita.fazenda.gov.br (aplicável a todas as partes envolvidas).
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+- 12.2. AVALIAÇÃO E SELEÇÃO DOS PROJETOS
+
+A partir das inscrições submetidas na Plataforma Inovação para Indústria, o SESIDN, por meio da Superintendência de Saúde da Indústria realizará a análise prévia da documentação apresentada quando da inscrição para fins de pré-seleção dos projetos. Inicialmente, o SESI-DN realizará uma conferência para verificar se todos os requisitos abaixo estão atendidos:
+
+- a) Há recurso disponível na categoria/chamada técnica específica;
+- b) A proposta de projeto está preenchida em sua totalidade e segue o regramento desta chamada técnica, inclusive: Todos os documentos previstos no item 12.1.3 e Contrapartidas, conforme item 9 desta chamada.
+- c) O escopo da proposta de projeto atende aos objetivos da chamada técnica;
+- d) As partes obrigatórias especificadas na chamada técnica compõem a proposta de projeto.
+
+Os projetos serão avaliados por ordem de submissão na Plataforma (https://plataforma.editaldeinovacao.com.br/).
+
+Caso todos os requisitos acima sejam atendidos, os técnicos do SESI-DN habilitarão a proposta de Projeto para a fase de avaliação de viabilidade técnica e econômica. Do contrário, desconsiderarão a proposta ou, quando aplicável, sinalizarão as pendências para o SESI-DR e parceiros tomarem as providências necessárias.
+
+As inscrições que não apresentarem a documentação dentro do prazo estabelecido ou tiverem algum documento considerado como não conforme, serão eliminadas.
+
+As inscrições que tiverem a documentação aprovada, terão o Plano de Projeto avaliado, considerando os critérios previstos nos itens 12.2.1 e 12.2.2 desta Chamada. Os técnicos do SESI-DN farão a análise de viabilidade técnica e econômica, tendo total autonomia para selecionar os projetos apresentados pelo SESI-DR, em todas as fases e está limitada ao orçamento disponível na Categoria, podendo inclusive, optar por não selecionar nenhum projeto.
+
+- 12.2.1. PLANOS DE PROJETOS
+
+Os projetos deverão ser detalhados em um Plano, conforme modelo disponibilizado pelo SESI DN, na Plataforma Inovação para a Indústria, que, dentre outras informações considera a definição de escopo, orçamento, cronogramas (físico, de aquisições, de repasses e de prestação de contas), equipe e suas competências, indicadores e metas para o desenvolvimento proposto.
+
+O escopo das Propostas deve prever o desenvolvimento de uma solução inovadora com alto potencial de impacto econômico e social.
+
+Os projetos deverão ter duração de até 6 (seis) meses.
+
+- 12.2.2. CRITÉRIOS DE AVALIAÇÃO - CLASSIFICATÓRIOS
+
+A avaliação e classificação das propostas serão realizadas de acordo com os critérios estabelecidos no quadro 2 a seguir.
+
+<!-- image -->
+
+<!-- image -->
+
+Quadro 2: Critérios Classificatórios para os Planos de Projetos propostos.
+
+| Critério                                    | Item de análise                                                                                                                            | Detalhes da pontuação                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             | Peso     |
+|---------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------|
+| C1 Aderência e Potencial de Impacto         | Aderência e coerência com o desafio e Capacidade de gerar mudanças relevantes e positivas.                                                 | Alto = 3 pontos: O Plano de Projeto demonstra bom potencial de aplicação para solução do desafio, com pouca ou nenhuma necessidade de modificações. Médio = 2 pontos: O Plano de Projeto demonstra bom potencial de aplicação para solução do desafio, com média necessidade de modificações. Baixo = 1 ponto: O Plano de Projeto demonstra algum potencial de aplicação para solução do desafio, mas com a necessidade de várias modificações. Nenhum = 0 ponto: O Plano de Projeto não demonstra potencial de aplicação para solução do desafio, sendo necessárias alterações que não justificariam os investimentos.                                                                                                                                                                                                                                                                           | P1 = 1,5 |
+| C2 Inovação, Diferenciais e Competitividade | Originalidade, criatividade e destaques em relação à concorrência.                                                                         | Alto = 3 pontos: O Plano de Projeto apresenta uma abordagem altamente original e criativa, com um diferencial significativo em relação às soluções existentes no mercado ou em soluções apresentadas em outras propostas submetidas. Seu caráter inovador é claro e pode ser um fator de disrupção. Médio = 2 pontos: O Plano de Projeto apresenta uma abordagem inovadora, trazendo elementos criativos e diferentes em comparação com soluções convencionais ou soluções existentes em outras propostas submetidas, mas com alguns pontos de similaridade. Baixo = 1 ponto: O Plano de Projeto possui algumas características inovadoras, mas compartilha várias semelhanças com soluções já disponíveis no mercado ou em outras propostas submetidas. Nenhum = 0 ponto: O Plano de Projeto não apresenta elementos inovadores distintos em relação às alternativas já existentes ou propostas. | P2 = 2,0 |
+| C3 Viabilidade de Execução                  | Possibilidade prática de implementaçã o bem- sucedida (Escopo, Aquisições, Qualidade, Orçamento, Cronograma / Prazo, Riscos e Comunicação) | Alto = 3 pontos: O Plano de Projeto demonstra uma abordagem prática e eficaz para ser implementada, considerando recursos disponíveis e potenciais obstáculos. Médio = 2 pontos: O Plano de Projeto apresenta uma abordagem viável, porém pode requerer ajustes para garantir a implementação bem-sucedida. Baixo = 1 ponto: O Plano de Projeto tem alguns desafios significativos em termos de viabilidade, sendo necessário um planejamento detalhado para superar obstáculos. Nenhum = 0 ponto: O Plano de Projeto parece inviável de ser implementada devido a desafios significativos e falta de planejamento.                                                                                                                                                                                                                                                                               | P3 = 3,0 |
+
+<!-- image -->
+
+<!-- image -->
+
+| C4 Abrangência e Escalabilidade                                                            | Capacidade de crescimento sustentável.                                                                                                    | Alto = 3 pontos: O Plano de Projeto demonstra capacidade clara e eficaz de expansão em larga escala, mantendo a eficiência e os resultados. Médio = 2 pontos: O Plano de Projeto possui potencial para escalabilidade, mas podem ser necessárias modificações para garantir a expansão eficiente. Baixo = 1 ponto: O Plano de Projeto apresenta desafios em termos de escalabilidade, com a necessidade de adaptações substanciais para permitir o crescimento. Nenhum = 0 ponto: O Plano de Projeto não parece ter a capacidade de ser escalável em um contexto mais amplo.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      | P4 = 2,0   |
+|--------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------|
+| C5 Capacidade Técnica da Equipe DR/CIS, Empresa e, quando aplicável, Potenciais parceiros. | Conjunto de pessoas envolvidas em um projeto, com habilidades complementa res e boa colaboração. Potencializa- se parcerias estratégicas. | Alto = 3 pontos: A equipe envolvida detém experiência igual ou superior a 5 (cinco) anos em desenvolvimento de projetos no setor no qual o desafio está sendo desenvolvido. Além disso, foi apresentado mais de um atestado de capacidade tecnológica de desenvolvimento de solução digital: i) desenvolvimento imediato de softwares (fábrica de software); ii) sustentação (manutenção evolutiva e corretiva); e iii) suporte. Médio = 2 pontos: A equipe envolvida detém experiência igual ou superior a 3 (três) anos e inferior a 5 (cinco) anos em desenvolvimento de projetos no setor no qual o desafio está sendo desenvolvido. Além disso, foi apresentado um atestado de capacidade tecnológica de desenvolvimento de solução digital: i) desenvolvimento imediato de softwares (fábrica de software); ii) sustentação (manutenção evolutiva e corretiva); e iii) suporte. Baixo = 1 ponto: A equipe envolvida detém experiência igual ou superior a 1 (um) ano e inferior a 3 (três) anos em desenvolvimento de projetos no setor no qual o desafio está sendo desenvolvido. Nenhum = 0 ponto: A equipe envolvida não detém experiência ou detém experiência inferior a 1 (um) ano em desenvolvimento de projetos no setor no qual o desafio está sendo desenvolvido. | P5 = 1,5   |
+
+O SESI-DN poderá, a qualquer tempo, solicitar informações e documentos adicionais e realizar entrevistas com os interessados, em conjunto ou isoladamente, sempre que entender que possam contribuir para a melhor compreensão do plano de projeto proposto.
+
+A pontuação final de cada proposta de Plano de Projeto será aferida, considerando a seguinte fórmula:
+
+<!-- formula-not-decoded -->
+
+<!-- image -->
+
+Os Planos de Projetos em que a NT da proposta for inferior a 2,1 pontos, ou seja, NT inferior a 70% da nota máxima possível, serão desconsiderados.
+
+Os Planos de Projetos em que a NT da proposta for igual ou superior a 2,1 pontos, ou seja, NT igual ou superior a 70% da nota máxima possível, serão consideradas e comporão um ranking que será apresentado em ordem decrescente de pontuação da NT de forma que a proposta de maior pontuação receberá a primeira colocação, a segunda proposta de maior pontuação receberá a segunda colocação e assim sucessivamente.
+
+Se mais de uma proposta de projeto obtiver a mesma pontuação no processo de avaliação, a classificação considerará a seguinte ordem de peso como critério de desempate: C1 (Aderência e Potencial de Impacto); C3 (Viabilidade); C4 (Escalabilidade); C2 (Inovação e Diferenciais); C5 (Equipe).
+
+## 12.2.3. DIVULGAÇÃO DO RESULTADO FINAL DE CLASSIFICAÇÃO
+
+O SESI-DN é responsável por avaliar, selecionar os planos de projetos e por inserir os feedbacks de avaliação na Plataforma, não cabendo qualquer tipo de recurso, nem questionamento em relação a avaliação registrada.
+
+Os planos de projetos selecionados serão divulgados na Plataforma Inovação para a Indústria (http://plataforma.editaldeinovacao.com.br/).
+
+- 12.3. CONTRATAÇÃO
+
+A contratação dos projetos deve ocorrer conforme estabelecido pela Plataforma Inovação para a Indústria/Regulamento Geral 2025/Item 11 - CONTRATAÇÃO DOS PROJETOS, onde, além dos documentos solicitados durante a atividade de Inscrição (Plano de Projeto e CNPJ), está previsto o estabelecimento de um Acordo de Cooperação firmado entre todos envolvidos, bem como a assinatura de um Termo de Confidencialidade (modelo disponível pelo SESI-DN, na Plataforma Inovação para a Indústria).
+
+A contratação de projetos estará condicionada a disponibilidade orçamentária da Categoria e desta Chamada.
+
+13. EXECUÇÃO E MONITORAMENTO DOS PROJETOS
+
+A execução dos projetos deverá ser realizada conforme o cronograma do Plano de Projeto e Acordo de Cooperação aprovados, em consonância com o estabelecido pela Plataforma Inovação para a Indústria/Regulamento Geral e Categorias 2025/Itens: 12 - EXECUÇÃO DOS PROJETOS e 13 - MONITORAMENTO DOS PROJETOS. O monitoramento dos projetos, as prestações de contas e as regras de alteração de rubricas, da equipe técnica do projeto, do cronograma físico, do cronograma financeiro e sobre extensão de prazo do projeto seguirão as diretrizes da Plataforma Inovação para a Industria//Regulamento Geral e Categorias 2025.
+
+<!-- image -->
+
+14. DESISTÊNCIA, CANCELAMENTO E ENCERRAMENTO DE PROJETOS
+
+As desistências, os cancelamentos e os encerramentos de projetos deverão ocorrer conforme estabelecido na Plataforma Inovação para a Indústria/Regulamento Geral 2025/Itens: 11.4 - Desistência dos projetos; 14. CANCELAMENTO DOS PROJETOS e 15. ENCERRAMENTO DOS PROJETOS.
+
+15. PROPRIEDADE INTELECTUAL
+
+Será do SESI-DN todo e qualquer direito autoral, propriedade intelectual, disseminação e/ou royalties relativos a qualquer produto/processo/serviço desenvolvido ou criado no âmbito desta Categoria, de natureza técnica, artística ou intelectual, cabendo a esse órgão qualquer negociação neste sentido, inclusive avaliar concessões de direito de uso da solução desenvolvida pelas partes envolvidas, durante período a ser estabelecido. O SESI-DR (executor do projeto) e as partes envolvidas se obrigam a obter dos seus profissionais a respectiva cessão dos direitos de propriedade intelectual ao SESI-DN.
+
+16. USO DE IMAGEM E SOM
+
+As Empresas participantes nos projetos selecionados autorizam a utilização de sua imagem, nome, voz e de seus integrantes por meio de participação em encontros e depoimentos para fins publicitários, promocionais, comerciais e de divulgação desta Chamada Técnica, sem limitação de exibição territorial ou temporal, sem que isso gere qualquer remuneração ou indenização.
+
+As publicações e qualquer outro meio de divulgação dos projetos aprovados ou produtos/processos e serviços desenvolvidos com o apoio da Plataforma Inovação para a Indústria deverão citar, obrigatoriamente, a participação dos realizadores por meio da frase: "Este produto recebeu o apoio do SESI, por meio da Plataforma Inovação para a Indústria".
+
+17. PROTEÇÃO DOS DADOS PESSOAIS
+
+Os interessados se declaram cientes dos termos da Lei nº 13.709, de 14 de agosto de 2018 (Lei Geral de Proteção de Dados Pessoais - LGPD) e normativos correlatos, e se obrigam a adotar todas as medidas razoáveis para garantir, por si, bem como por seu pessoal, colaboradores, empregados e subcontratados a utilização dos dados protegidos apenas para atender às finalidades desta Chamada e na estrita extensão autorizada em lei.
+
+18. DISPOSIÇÕES GERAIS
+
+Esta Chamada tem como premissa os termos e condições da Plataforma inovação para a indústria/Regulamento geral e categorias - 2025, disponível em: https://www.portaldaindustria.com.br/canais/plataforma-inovacao-para-a-industria/
+
+As dúvidas e omissões advindas desta Chamada serão dirimidas exclusivamente pelo SESI-DN;
+
+<!-- image -->
+
+As partes envolvidas na execução dos projetos oriundos desta Chamada se responsabilizam pela autenticidade das informações apresentadas, concordando com a disponibilização das informações exclusivamente para os parceiros do programa e concordam em manter em sigilo todas as informações tratadas.
+
+A presente Chamada poderá, mediante prévia justificativa, ser alterada, revogada ou anulada, no todo ou em parte, sem que isso implique em direito à indenização ou reclamação de qualquer natureza, desde que antecedente à contratação.
+
+19. CONTATO
+
+Informações e dúvidas sobre esta chamada deverão ser encaminhadas exclusivamente para o e-mail: inovacaosesi@sesicni.com.br
+
+<!-- image -->
