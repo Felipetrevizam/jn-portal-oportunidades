@@ -205,6 +205,18 @@
   "prazo_no_edital": "2027-05-21",
   "segundos": 22.0
  },
+ "cnpq-27-2026": {
+  "arquivo": "cnpq-27-2026.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-04T21:18:24+00:00",
+  "formato": "pdf",
+  "paginas": 22,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-27-2026/Chamada_27_2026___Vulnerabilidades.pdf",
+  "pdf_sha256": "7d479a64c0f919105acc740226f22894a74a2c25693a1d37f9474c57a41df56d",
+  "prazo_no_edital": "2027-04-19",
+  "segundos": 34.1
+ },
  "cnpq-30-2026": {
   "arquivo": "cnpq-30-2026.md",
   "convertido_em": "2026-11-24T22:37:29+00:00",
@@ -318,6 +330,18 @@
   "pdf_sha256": "3c705fa797eeae78f9dab99a3d4bcbea2b55c82e827dc99fa0e2d420d7c4ae35",
   "prazo_no_edital": "2029-11-30",
   "segundos": 106.5
+ },
+ "embrapii-29867": {
+  "arquivo": "embrapii-29867.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-04T21:17:44+00:00",
+  "formato": "pdf",
+  "paginas": 19,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://storage.googleapis.com/uploads-site-embrapii/2026/12/5df11e6b-chamada-publica-01.2026-mec.pdf",
+  "pdf_sha256": "78992b8ce53161a66ba012d4f7bf6f846099b8af75aaa039632c6ffc511c8ee6",
+  "prazo_no_edital": "2027-03-19",
+  "segundos": 26.9
  },
  "fapac-1-2026": {
   "arquivo": "fapac-1-2026.md",
@@ -565,13 +589,15 @@
  },
  "fapemig-19-2026": {
   "arquivo": "fapemig-19-2026.md",
-  "convertido_em": "2026-11-24T22:49:26+00:00",
-  "paginas": 46,
+  "conversor": "docling",
+  "convertido_em": "2026-12-04T21:18:45+00:00",
+  "formato": "pdf",
+  "paginas": 5,
   "paginas_com_ocr": 0,
-  "pdf_oficial": "https://api.site.fapemig.br/wp-content/uploads/2026-11-13__198__13037__chamada-fapemig-19-2026-minas-para-o-mundo-texto-completo__fsYlG2W2.pdf",
-  "pdf_sha256": "d11fd5af47d980cea89ce6950c82816b1a4a69bb04f8bb330dc18f9907e964c3",
-  "prazo_no_edital": "2027-02-12",
-  "segundos": 125.8
+  "pdf_oficial": "https://api.site.fapemig.br/wp-content/uploads/Ato-de-Retificacao-no-1.pdf",
+  "pdf_sha256": "2212a556b4f0e4b804023c8ae67613442990cb10f8fc7cd01eebb67647881fa4",
+  "prazo_no_edital": "2029-06-26",
+  "segundos": 19.1
  },
  "fapemig-20-2024": {
   "arquivo": "fapemig-20-2024.md",
@@ -655,13 +681,51 @@
  },
  "faperj-35-2026": {
   "arquivo": "faperj-35-2026.md",
-  "convertido_em": "2026-11-24T20:56:05+00:00",
+  "conversor": "docling",
+  "convertido_em": "2026-12-04T21:16:28+00:00",
+  "formato": "pdf",
   "paginas": 46,
   "paginas_com_ocr": 0,
-  "pdf_oficial": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_35_2026_–_Programa_de_Atração_de_Grupos_de_Pesquisa_do_Cone_Sul.pdf",
-  "pdf_sha256": "ba220c88dee34830b800fe6c8b8bc29f965313822922805757dd7f664999c634",
+  "pdf_oficial": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_35_2026_–_Programa_de_Atração_de_Grupos_de_Pesquisa_do_Cone_Sul_edital_retificado_em_04_12_2026.pdf",
+  "pdf_sha256": "85200ec20730e3261049383ff7bb616d77c48a1d73f38cff04f3a55ea569dd60",
   "prazo_no_edital": "2026-12-21",
-  "segundos": 262.4
+  "segundos": 74.7
+ },
+ "faperj-36-2026": {
+  "arquivo": "faperj-36-2026.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-04T21:14:11+00:00",
+  "formato": "pdf",
+  "paginas": 24,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_36_2026_–_Bolsa_de_Iniciação_Científica_(IC).pdf",
+  "pdf_sha256": "a109f68ef5725bf171dc7138ba11acb0062bb798c650ca1fea80b3a80b2afc23",
+  "prazo_no_edital": "2026-12-18",
+  "segundos": 28.8
+ },
+ "faperj-37-2026": {
+  "arquivo": "faperj-37-2026.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-04T21:17:13+00:00",
+  "formato": "pdf",
+  "paginas": 31,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_37_2026_–_Bolsa_de_Pós-Doutorado_Sênior_(PDS).pdf",
+  "pdf_sha256": "195d55cf0f76c46e002e2e0523990e4b6793c51d06340de43538450e41fbaca8",
+  "prazo_no_edital": "2027-01-14",
+  "segundos": 36.3
+ },
+ "faperj-38-2026": {
+  "arquivo": "faperj-38-2026.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-04T21:13:34+00:00",
+  "formato": "pdf",
+  "paginas": 18,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_38_2026_–_Programa_Apoio_à_Instituição_Estadual_de_Educação_Superior_a_Distância_e_Divulgação_Científica_–_CECIERJ_–_CEDERJ.pdf",
+  "pdf_sha256": "7ebab5a7d2590a3294a70f31fa51c870b07c4240001f5c87cc9bd50ecb8b72bc",
+  "prazo_no_edital": "2026-12-10",
+  "segundos": 32.1
  },
  "faperr-6abb44eeab4a": {
   "arquivo": "faperr-6abb44eeab4a.md",
@@ -1820,7 +1884,7 @@
   "formato": "pdf",
   "paginas": 7,
   "paginas_com_ocr": 1,
-  "pdf_oficial": "https://serrapilheira.wpenginepowered.com/wp-content/uploads/2022/05/Edital-DC-V2.pdf",
+  "pdf_oficial": "https://serrapilheira.org/wp-content/uploads/2022/05/Edital-DC-V2.pdf",
   "pdf_sha256": "e813c5f4d995efc4c6ac2bb4bb0ba9ca83f05658e03e2208268731bff967f5cd",
   "prazo_no_edital": null,
   "segundos": 35.3
@@ -1828,13 +1892,13 @@
  "serrapilheira-3d7a3be5f598": {
   "arquivo": "serrapilheira-3d7a3be5f598.md",
   "conversor": "html",
-  "convertido_em": "2026-12-01T03:00:17+00:00",
+  "convertido_em": "2026-12-04T21:17:15+00:00",
   "formato": "html",
   "paginas": 0,
   "paginas_com_ocr": 0,
   "pdf_oficial": "https://serrapilheira.org/ano/chamada-colaborativa-2026/",
-  "pdf_sha256": "21e47584d75b593a8636d69f55fcdcfbf5ee320851a675aeff3049847f3bdbcd",
-  "prazo_no_edital": "2027-01-08",
+  "pdf_sha256": "6f9b512940fd5b2f910c4091d8149f98bc23ee017bec2f56e208cba7d0a25ee3",
+  "prazo_no_edital": "2027-01-20",
   "segundos": 0.0
  }
 }

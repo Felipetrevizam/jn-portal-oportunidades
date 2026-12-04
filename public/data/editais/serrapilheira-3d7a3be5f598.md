@@ -4,15 +4,17 @@ titulo: "Todas as chamadas"
 fonte: "serrapilheira"
 pagina_oficial: "https://serrapilheira.org/ano/chamada-colaborativa-2026/"
 pdf_oficial: "https://serrapilheira.org/ano/chamada-colaborativa-2026/"
-pdf_sha256: "21e47584d75b593a8636d69f55fcdcfbf5ee320851a675aeff3049847f3bdbcd"
+pdf_sha256: "6f9b512940fd5b2f910c4091d8149f98bc23ee017bec2f56e208cba7d0a25ee3"
 paginas: 0
 paginas_com_ocr: 0
-convertido_em: "2026-12-01T03:00:17+00:00"
+convertido_em: "2026-12-04T21:17:15+00:00"
 conversor: "html"
 ---
 # CHAMADA COLABORATIVA
 
 ## 1ª chamada pública de colaboração
+
+## Atualização do texto: 4 de dezembro de 2026
 
 ### Edital
 
@@ -24,13 +26,13 @@ A chamada destina-se ao financiamento de colaborações entre cientistas, jornal
 
 Lançamento da chamada pública e início do prazo para envio de propostas 27 de novembro de 2026
 
-Prazo final para envio de propostas 8 de janeiro de 2027 às 15h (horário de Brasília)
+Prazo final para envio de propostas 20 de janeiro de 2027 às 15h (horário de Brasília)
 
-Divulgação dos projetos aprovados na pré-seleção (Fase 1) 21 de janeiro de 2027
+Divulgação dos projetos aprovados na pré-seleção (Fase 1) 26 de janeiro de 2027
 
 Sorteio e divulgação dos projetos contemplados (Fase 2) 28 de janeiro de 2027
 
-Inscrições de 27 de novembro de 2026 a 8 de janeiro de 2027
+Inscrições de 27 de novembro de 2026 a 20 de janeiro de 2027
 
 #### Apoio e orçamento
 
@@ -52,6 +54,8 @@ As propostas devem ser submetidas, em conjunto, por grupos de 2 ou 3 grantees Se
 
 Grantees que já tenham colaborado anteriormente de alguma forma – publicações em conjunto, orientações, matérias, ensaios, projetos apoiados – não podem ser proponentes de uma mesma submissão a essa chamada.
 
+Cada proposta deve ter pelo menos um proponente que seja pesquisador em uma instituição de pesquisa no Brasil.
+
 Dos 12 apoios, 6 serão reservados para propostas que incluam grantees de chamadas recentes , i.e. aqueles contemplados nas seguintes chamadas: Chamada 8/2024, Chamada 9/2025, Chamada de pós-docs negros e indígenas em ecologia 3/2024 e 4/2025. Os outros 6 apoios serão reservados para propostas que não incluam grantees das chamadas listadas acima, incluindo apenas grantees de chamadas anteriores .
 
 #### Que propostas serão financiadas?
@@ -62,7 +66,7 @@ Modalidade Pesquisa Interdisciplinar
 
 Propostas de colaboração entre pesquisadores, com o propósito de iniciar contato e desenvolver possíveis projetos futuros.
 
-As propostas devem ser interdisciplinares, reunindo cientistas de pelo menos duas áreas distintas, dentre as áreas do escopo de atuação do Serrapilheira (ciências da vida, geociências, química, física, matemática ou ciência da computação).
+As propostas devem ser interdisciplinares, reunindo cientistas de pelo menos duas áreas distintas, dentre as áreas do escopo de atuação do Serrapilheira (ciências da vida, geociências, química, física, matemática ou ciência da computação). Para efeitos desta chamada, as áreas são ciências da vida, geociências, química, física, matemática ou ciência da computação. Subcampos das respectivas áreas não são consideradas áreas diferentes.
 
 Os recursos poderão ser utilizados, por exemplo, para transporte e hospedagem em visitas entre os laboratórios, retiros de colaboração ou para estudos piloto. Estas são apenas sugestões: os recursos dotados poderão ser utilizados como julgarem melhor para o desenvolvimento da colaboração.
 
@@ -191,6 +195,114 @@ De forma a preservar os critérios de isenção e isonomia que norteiam a análi
 A deliberada não observância dessa regra de impedimento, por qualquer pessoa que se habilite para as chamadas do Serrapilheira, dará ao instituto, a seu exclusivo critério de conveniência e tempo, o direito de exclusão do beneficiário da chamada, com a consequente rescisão contratual e cancelamento das obrigações dele decorrentes, inclusive as pecuniárias, sem que isso caracterize rescisão contratual imotivada.
 
 Exceções às regras aqui previstas devem ser decididas pelo Conselho de Administração do Serrapilheira.
+
+#### Perguntas frequentes
+
+Este FAQ reúne informações da chamada e esclarecimentos sobre o objetivo das colaborações, a elegibilidade, as modalidades, o uso dos recursos e o processo de seleção.
+
+Qual é o objetivo da chamada?
+
+A chamada busca aproximar pessoas da rede do Serrapilheira e apoiar colaborações em diferentes formatos. A proposta é criar conexões, permitir que os participantes trabalhem juntos e abrir caminho para ideias e parcerias futuras.
+
+Quais modalidades são apoiadas?
+
+Há três modalidades: Pesquisa Interdisciplinar, Divulgação Científica e Intercâmbio de Estudantes. Cada proposta deve escolher uma delas no formulário.
+
+O que se espera de cada modalidade?
+
+Pesquisa Interdisciplinar: colaboração entre cientistas de pelo menos duas áreas distintas do escopo do Serrapilheira — ciências da vida, geociências, química, física, matemática ou ciência da computação — para iniciar uma colaboração e explorar possíveis projetos futuros.
+
+Divulgação Científica: parceria entre pesquisadores e jornalistas ou divulgadores para desenvolver conteúdo sobre ciência fundamental, em qualquer formato ou para qualquer audiência, como textos, vídeos, podcasts, redes sociais ou arte.
+
+Intercâmbio de Estudantes: estadia de curta duração de estudante egresso de cursos de Formação em laboratório de pesquisador apoiado pelo Serrapilheira.
+
+Se a minha proposta na modalidade Pesquisa Interdisciplinar tem 3 proponentes, eles precisam ser de 3 áreas diferentes?
+
+Não, precisa incluir pelo menos duas áreas.
+
+Sou da cosmologia e quero colaborar com alguém da física de partículas. Esta colaboração é elegível na modalidade Pesquisa Interdisciplinar?
+
+Não, para efeitos desta chamada, as áreas são ciências da vida, geociências, química, física, matemática ou ciência da computação. Subcampos da física (ou de qualquer outra área) não são consideradas áreas diferentes. A interdisciplinaridade precisa ser mais distante.
+
+É necessário que a colaboração resulte em uma descoberta científica ou em um produto de impacto?
+
+Não há expectativa de resultado científico ao final do apoio. A intenção é que os participantes se encontrem, ou que haja experiência de formação para estudantes ou membros da equipe, desenvolvam uma ideia em conjunto e considerem possibilidades para o futuro.
+
+É necessário a entrega de um relatório curto das atividades realizadas ao fim do projeto.
+
+Quero colaborar com alguém da mesma área de atuação, mas a nossa formação é em áreas diferentes, esta colaboração é elegível na modalidade Pesquisa Interdisciplinar?
+
+Não, a área relevante para a chamada é a área de atuação atual na pesquisa, não a área de formação.
+
+Somos dois pesquisadores e gostaríamos de submeter um projeto na modalidade Divulgação Científica? Esta colaboração é elegível nessa modalidade?
+
+Não, propostas na categoria Divulgação Científica devem incluir um divulgador científico ou jornalista. No mesmo sentido, propostas na categoria Pesquisa Interdisciplinar podem incluir apenas pesquisadores, e egressos dos cursos de Formação só podem concorrer na modalidade Intercâmbio de Estudantes.
+
+Quem pode submeter uma proposta?
+
+As propostas devem ser submetidas em conjunto por grupos de duas ou três pessoas que sejam grantees do Serrapilheira. Podem participar grantees atuais e de chamadas anteriores, inclusive aqueles cujos contratos já foram encerrados.
+
+É possível participar se eu estiver fora do Brasil?
+
+Sim. A chamada não exige que todos os participantes estejam no Brasil. Porém, é necessário que ao menos um proponente esteja no Brasil e possa operar os recursos por meio de fundação de apoio.
+
+Posso participar de uma proposta como proponente e de outra como colaborador?
+
+Não. Cada pessoa só pode participar de uma proposta, mesmo que não apareça como proponente no formulário de outra candidatura.
+
+Pessoas que já colaboraram podem submeter uma proposta juntas?
+
+Não. Grantees que já tenham colaborado entre si não podem ser proponentes da mesma proposta nesta chamada. A regra inclui colaborações anteriores de diferentes tipos, como publicações, orientações, matérias, ensaios ou projetos apoiados.
+
+Como funciona a reserva de vagas para grantees de chamadas recentes?
+
+Dos 12 apoios previstos, seis serão reservados a propostas que incluam grantees de chamadas recentes: Chamada 8/2024, Chamada 9/2025 e chamadas de pós-docs negros e indígenas em ecologia 3/2024 e 4/2025. Os outros seis serão reservados a propostas sem participantes dessas chamadas, formadas apenas por grantees de chamadas anteriores.
+
+Qual é o valor disponível e por quanto tempo?
+
+O orçamento total da chamada é de R$ 300 mil, distribuído em 12 apoios. Cada proposta pode solicitar de R$ 10 mil a R$ 25 mil, para um contrato com duração de 12 meses. O valor solicitado deve ser proporcional às atividades previstas.
+
+Por que o valor do apoio é menor do que o de um grant de pesquisa?
+
+Esta chamada não foi desenhada para financiar uma pesquisa de longo prazo nem para garantir, por si só, resultados científicos de grande impacto. O apoio funciona como um impulso para criar ou amadurecer uma colaboração: pode viabilizar encontros, atividades iniciais, produção de conteúdo ou intercâmbios e ajudar os participantes a desenvolver ideias e parcerias futuras.
+
+Como os recursos podem ser usados?
+
+Entre os exemplos da chamada estão transporte e hospedagem para visitas a laboratórios, retiros de colaboração, estudos piloto, acompanhamento de trabalho de campo, produção de conteúdo e apoio a estadias de estudantes. Os exemplos não são exaustivos; os recursos devem estar relacionados ao desenvolvimento da proposta.
+
+É preciso apresentar um orçamento detalhado na inscrição?
+
+O formulário pede o valor solicitado e uma descrição de como os recursos serão usados, mas não prevê um orçamento detalhado. A proposta deve ter até 3.000 caracteres, com espaços, e explicar a motivação e as atividades pretendidas. Também é preciso descrever, em até 1.000 caracteres, como surgiu a ideia e a disposição para colaborar.
+
+Como e até quando posso me inscrever?
+
+As propostas devem ser enviadas pelo portal do Serrapilheira no sistema Fluxx até 8 de janeiro de 2027, às 15h (horário de Brasília). A inscrição exige os nomes dos proponentes, o valor solicitado, a modalidade, a descrição da proposta e a explicação de como a colaboração surgiu.
+
+Como funciona o processo de seleção?
+
+A seleção tem duas etapas. Na Etapa 1, a equipe executiva do Serrapilheira verifica a elegibilidade e avalia se a proposta atende aos critérios de qualidade e escopo da modalidade. Especialistas podem apoiar essa análise quando necessário. Todas as propostas aprovadas nessa etapa seguem para a Etapa 2, que consiste em sorteio; não há limite de propostas que avançam para essa etapa.
+
+O que é a randomização parcial?
+
+É um processo em que primeiro se verifica se as propostas são elegíveis e atendem aos critérios mínimos de qualidade e escopo. Entre as propostas aprovadas nessa análise, o financiamento é definido por sorteio. A chamada usa esse método porque reúne propostas de áreas e objetivos muito diferentes, que podem ser difíceis de comparar e ordenar entre si.
+
+Como será feito o sorteio?
+
+O Research on Research Institute (RoRI), parceiro do Serrapilheira nesta chamada, realizará o sorteio. Será utilizado o Request ID gerado pelo Fluxx. O sorteio será feito on-line, ao vivo e gravado, com um script que ficará disponível publicamente. As propostas serão separadas por modalidade e por grupo de chamadas recentes ou anteriores. Serão sorteadas primeiro as seis vagas reservadas às chamadas recentes e depois as seis reservadas às chamadas anteriores, alternando entre as três modalidades conforme a ordem descrita na chamada.
+
+O questionário sobre loterias é obrigatório? As respostas afetam a seleção?
+
+Não. O questionário é voluntário. As respostas não serão consideradas na Etapa 1 e não afetarão a seleção. As respostas serão anonimizadas e compartilhadas com pesquisadores do RoRI e da Universidade de Sheffield; as propostas em si não serão compartilhadas. Os participantes também poderão receber outro questionário após a divulgação do resultado.
+
+Quando o projeto deve ser concluído e o relatório entregue?
+
+Os contratos terão duração de 12 meses. Ao final do projeto, os contemplados deverão entregar um relatório das atividades realizadas.
+
+Como posso tirar outras dúvidas?
+
+Entre em contato com a equipe do Serrapilheira pelos e-mails kleber@serrapilheira.org ou michel@serrapilheira.org.
+
+Acesse o formulário no Fluxx e a página da chamada .
 
 #### Nesta chamada
 
