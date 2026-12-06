@@ -4,24 +4,24 @@
     "name": "Querido Diário · Diários oficiais municipais (inovação)",
     "url": "https://queridodiario.ok.org.br/"
   },
-  "checked_at": "2026-11-29T19:13:00+00:00",
+  "checked_at": "2026-12-06T20:32:17+00:00",
   "status": "healthy",
   "error": null,
   "opportunities": [
     {
-      "id": "querido-diario-a84d4da61c08",
+      "id": "querido-diario-2cd2c41e121a",
       "source": {
         "id": "querido-diario",
         "name": "Querido Diário · Diários oficiais municipais (inovação)",
         "official": true,
-        "url": "https://data.queridodiario.ok.org.br/2904506/2026-11-25/54a1c128836ddd1e82a9cc95b6bd3fd0c633e781.pdf",
-        "checked_at": "2026-11-29T19:13:00+00:00",
+        "url": "https://data.queridodiario.ok.org.br/2611101/2026-12-02/3c0564fbdcfb748da31eecf55e850faf01b953e3.pdf",
+        "checked_at": "2026-12-06T20:32:17+00:00",
         "stale": false
       },
       "external_id": null,
-      "title": "Brotas de Macaúbas/BA – disseminar e premiar experiências bem-sucedidas desenvolvidas nas unidades escolares da rede pública municipal, estimulando o desenvolvimento de práticas de ens",
-      "description": "disseminar e premiar experiências bem-sucedidas desenvolvidas nas unidades escolares da rede pública municipal, estimulando o desenvolvimento de práticas de ensino e aprendizagem que promovam uma cultura de avanço e inovação na educação de Brotas de Macaúbas. 3.3. Conforme estabelecido no Edital SME nº 01/2026, a iniciativa também busca apoiar experiências pedagógicas inovadoras que contemplem a diversidade cultural e a inclusão educacional; estimular a gestão democrática nas unidades escolares, com foco na melhoria dos resultados das aprendizagens; fortalecer o envolvimento e o compromisso",
-      "funder": "Prefeitura de Brotas de Macaúbas",
+      "title": "Petrolina/PE – 5.175 | Ano 16 02 de dezembro de 2026 Página 36 Certificação Digital: UGY9HCOX-70OIN59Q-YIEQNADM-FKB4LWZK Versão eletrônica disponível em: http://petrolina.pe.g",
+      "description": "5.175 | Ano 16 02 de dezembro de 2026 Página 36 Certificação Digital: UGY9HCOX-70OIN59Q-YIEQNADM-FKB4LWZK Versão eletrônica disponível em: http://petrolina.pe.gov.br EDITAL DE CHAMADA PÚBLICA Nº 002/2026 CONVOCAÇÃO PARA CHAMADA PÚBLICA DE AGRICULTORES FAMILIARES LOCAIS CADASTRADOS NO PRONAF PARA APRESENTAR PROPOSTAS DE FORNECIMENTO DE ALIMENTOS AO PAA Edital de Chamada Pública nº 002/2026, Processo Administrativo n° 399/2026, para seleção de Agricultor Familiar e Empreendedor Rural, e demais beneficiários que se enquadrem nas disposições da Lei Municipal 3.895 de",
+      "funder": "Prefeitura de Petrolina",
       "instrument": {
         "type": "outros",
         "repayable": false
@@ -29,7 +29,7 @@
       "channel": "chamada_publica",
       "status": "unknown",
       "dates": {
-        "published": "2026-11-25",
+        "published": "2026-12-02",
         "deadline": null
       },
       "eligibility": {
@@ -39,295 +39,10 @@
           "pessoa_fisica"
         ],
         "geography": [
-          "BA"
+          "PE"
         ]
       },
       "themes": [
-        "cultura",
-        "educacao"
-      ],
-      "funding": {
-        "program_budget": null
-      },
-      "documents": [
-        {
-          "title": "Diário oficial (texto)",
-          "url": "https://data.queridodiario.ok.org.br/2904506/2026-11-25/54a1c128836ddd1e82a9cc95b6bd3fd0c633e781.txt",
-          "published": "2026-11-25"
-        }
-      ],
-      "changes": [],
-      "change_status": "baseline",
-      "matching": {
-        "eligible": false,
-        "ponte_score": 0,
-        "portfolio_tags": [],
-        "matches": []
-      }
-    },
-    {
-      "id": "querido-diario-007bf1d2a792",
-      "source": {
-        "id": "querido-diario",
-        "name": "Querido Diário · Diários oficiais municipais (inovação)",
-        "official": true,
-        "url": "https://data.queridodiario.ok.org.br/3554102/2026-11-23/4dca892c7ddcdc1ac28e5ada3b156ccf040b8346.pdf",
-        "checked_at": "2026-11-29T19:13:00+00:00",
-        "stale": false
-      },
-      "external_id": null,
-      "title": "Taubaté/SP – Institucionais - SEGOV 3 Secretaria de Gabinete - SEGP 3 Secretaria de Gabinete e Relações Institucionais - SEGAB 3 Secretaria de Governo e Comunicação - SEGOV",
-      "description": "Institucionais - SEGOV 3 Secretaria de Gabinete - SEGP 3 Secretaria de Gabinete e Relações Institucionais - SEGAB 3 Secretaria de Governo e Comunicação - SEGOV 3 Secretaria de Desenvolvimento, Inovação, Agricultura e Turismo - SEDINT 4 Edital 4 Secretaria de Desenvolvimento e Inclusão Social - SEDIS 5 Secretaria de Meio Ambiente e do Bem-Estar Animal",
-      "funder": "Prefeitura de Taubaté",
-      "instrument": {
-        "type": "outros",
-        "repayable": false
-      },
-      "channel": "chamada_publica",
-      "status": "unknown",
-      "dates": {
-        "published": "2026-11-23",
-        "deadline": null
-      },
-      "eligibility": {
-        "organization_types": [
-          "startup",
-          "empresa",
-          "pessoa_fisica"
-        ],
-        "geography": [
-          "SP"
-        ]
-      },
-      "themes": [
-        "sustentabilidade",
-        "cultura"
-      ],
-      "funding": {
-        "program_budget": null
-      },
-      "documents": [
-        {
-          "title": "Diário oficial (texto)",
-          "url": "https://data.queridodiario.ok.org.br/3554102/2026-11-23/4dca892c7ddcdc1ac28e5ada3b156ccf040b8346.txt",
-          "published": "2026-11-23"
-        }
-      ],
-      "changes": [],
-      "change_status": "baseline",
-      "matching": {
-        "eligible": false,
-        "ponte_score": 0,
-        "portfolio_tags": [],
-        "matches": []
-      }
-    },
-    {
-      "id": "querido-diario-d5d56512792c",
-      "source": {
-        "id": "querido-diario",
-        "name": "Querido Diário · Diários oficiais municipais (inovação)",
-        "official": true,
-        "url": "https://data.queridodiario.ok.org.br/3528007/2026-11-23/2d07f1f7f98f8d33e3b2ec6a0179cd845586b105.pdf",
-        "checked_at": "2026-11-29T19:13:00+00:00",
-        "stale": false
-      },
-      "external_id": null,
-      "title": "Macatuba/SP – Tecnologia da Informação: José Augusto Pavani ESTADO DE SÃO PAULO MUNICÍPIO DE MACATUBA PROCURADORIA DO MUNICÍPIO EDITAL DE ABERTURA DE SELEÇÃO PÚBLICA Nº 001/2",
-      "description": "Tecnologia da Informação: José Augusto Pavani ESTADO DE SÃO PAULO MUNICÍPIO DE MACATUBA PROCURADORIA DO MUNICÍPIO EDITAL DE ABERTURA DE SELEÇÃO PÚBLICA Nº 001/2026 - PROGRAMA DESENVOLVE RENDA - SEDECON O MUNICÍPIO DE MACATUBA, através da SECRETARIA DE DESENVOLVIMENTO ECONÔMICO, INOVAÇÃO E SUSTENTABILIDADE – SEDECON, em conformidade com o disposto na Lei Municipal nº 3.216, de 27/10/2023, FAZ SABER que, visando minimizar o desemprego e apoiar a empregabilidade de pessoas socialmente vulneráveis no Município, realizará seleção pública de bolsistas no âmbito do “Programa",
-      "funder": "Prefeitura de Macatuba",
-      "instrument": {
-        "type": "outros",
-        "repayable": false
-      },
-      "channel": "chamada_publica",
-      "status": "unknown",
-      "dates": {
-        "published": "2026-11-23",
-        "deadline": null
-      },
-      "eligibility": {
-        "organization_types": [
-          "startup",
-          "empresa",
-          "pessoa_fisica"
-        ],
-        "geography": [
-          "SP"
-        ]
-      },
-      "themes": [
-        "sustentabilidade"
-      ],
-      "funding": {
-        "program_budget": null
-      },
-      "documents": [
-        {
-          "title": "Diário oficial (texto)",
-          "url": "https://data.queridodiario.ok.org.br/3528007/2026-11-23/2d07f1f7f98f8d33e3b2ec6a0179cd845586b105.txt",
-          "published": "2026-11-23"
-        }
-      ],
-      "changes": [],
-      "change_status": "baseline",
-      "matching": {
-        "eligible": false,
-        "ponte_score": 0,
-        "portfolio_tags": [],
-        "matches": []
-      }
-    },
-    {
-      "id": "querido-diario-007bf1d2a792",
-      "source": {
-        "id": "querido-diario",
-        "name": "Querido Diário · Diários oficiais municipais (inovação)",
-        "official": true,
-        "url": "https://data.queridodiario.ok.org.br/3554102/2026-11-23/4dca892c7ddcdc1ac28e5ada3b156ccf040b8346.pdf",
-        "checked_at": "2026-11-29T19:13:00+00:00",
-        "stale": false
-      },
-      "external_id": null,
-      "title": "Taubaté/SP – autenticidade, validade jurídica e integridade. 3/30 Município de Taubaté - SP https://taubate.sp.gov.br/ | Av. Tiradentes, 520 – Centro | Tel.: (12) 3625-5000",
-      "description": "autenticidade, validade jurídica e integridade. 3/30 Município de Taubaté - SP https://taubate.sp.gov.br/ | Av. Tiradentes, 520 – Centro | Tel.: (12) 3625-5000 IMPRENSA OFICIAL Secretaria de Desenvolvimento, Inovação, Agricultura e Turismo - SEDINT Prefeitura Municipal de Taubaté Estado de São Paulo EDITAL DE CONVOCAÇÃO – MERCADO MUNICIPAL Prezados(as) senhores(as), Considerando as convocações entregues para participar das reuniões com as orientações sobre o RECADASTRAMENTO 2026 DO MERCADO MUNICIPAL, Considerando que alguns permissionários não estiveram presentes e não apresentaram",
-      "funder": "Prefeitura de Taubaté",
-      "instrument": {
-        "type": "outros",
-        "repayable": false
-      },
-      "channel": "chamada_publica",
-      "status": "unknown",
-      "dates": {
-        "published": "2026-11-23",
-        "deadline": null
-      },
-      "eligibility": {
-        "organization_types": [
-          "startup",
-          "empresa",
-          "pessoa_fisica"
-        ],
-        "geography": [
-          "SP"
-        ]
-      },
-      "themes": [
-        "cultura"
-      ],
-      "funding": {
-        "program_budget": null
-      },
-      "documents": [
-        {
-          "title": "Diário oficial (texto)",
-          "url": "https://data.queridodiario.ok.org.br/3554102/2026-11-23/4dca892c7ddcdc1ac28e5ada3b156ccf040b8346.txt",
-          "published": "2026-11-23"
-        }
-      ],
-      "changes": [],
-      "change_status": "baseline",
-      "matching": {
-        "eligible": false,
-        "ponte_score": 0,
-        "portfolio_tags": [],
-        "matches": []
-      }
-    },
-    {
-      "id": "querido-diario-c68e36fa47d7",
-      "source": {
-        "id": "querido-diario",
-        "name": "Querido Diário · Diários oficiais municipais (inovação)",
-        "official": true,
-        "url": "https://data.queridodiario.ok.org.br/4125605/2026-11-25/934fbbbad3eed0b788d96a9b7687eaf0e2c627b8.pdf",
-        "checked_at": "2026-11-29T19:13:00+00:00",
-        "stale": false
-      },
-      "external_id": null,
-      "title": "São Mateus do Sul/PR – kgmid=%2Fg%2F11l5fhd20q EDITAL Nº 003/2026 RESULTADO PRELIMINAR DA 1ª ETAPA (HABILITAÇÃO) PROGRAMA DE INCUBAÇÃO DA INCUBADORA DE STARTUPS INOVA_SÃO MATEUS DO SU",
-      "description": "kgmid=%2Fg%2F11l5fhd20q EDITAL Nº 003/2026 RESULTADO PRELIMINAR DA 1ª ETAPA (HABILITAÇÃO) PROGRAMA DE INCUBAÇÃO DA INCUBADORA DE STARTUPS INOVA_SÃO MATEUS DO SUL O Município de São Mateus do Sul, através da Secretaria de Desenvolvimento Econômico, Cultura e Turismo na pessoa do Secretário Municipal Sr. Carlos Roberto Chaves, em conformidade com suas atribuições legais, TORNA PÚBLICO o resultado da 1ª Etapa (Habilitação) do PROGRAMA DE INCUBAÇÃO DA INCUBADORA DE STARTUPS INOVA_SÃO MATEUS DO SUL, nos termos do item 8.7 e subitens do EDITAL DE CHAMAMENTO PÚBLICO Nº 001/2025",
-      "funder": "Prefeitura de São Mateus do Sul",
-      "instrument": {
-        "type": "outros",
-        "repayable": false
-      },
-      "channel": "chamada_publica",
-      "status": "unknown",
-      "dates": {
-        "published": "2026-11-25",
-        "deadline": null
-      },
-      "eligibility": {
-        "organization_types": [
-          "startup",
-          "empresa",
-          "pessoa_fisica"
-        ],
-        "geography": [
-          "PR"
-        ]
-      },
-      "themes": [
-        "cultura"
-      ],
-      "funding": {
-        "program_budget": null
-      },
-      "documents": [
-        {
-          "title": "Diário oficial (texto)",
-          "url": "https://data.queridodiario.ok.org.br/4125605/2026-11-25/934fbbbad3eed0b788d96a9b7687eaf0e2c627b8.txt",
-          "published": "2026-11-25"
-        }
-      ],
-      "changes": [],
-      "change_status": "baseline",
-      "matching": {
-        "eligible": false,
-        "ponte_score": 0,
-        "portfolio_tags": [],
-        "matches": []
-      }
-    },
-    {
-      "id": "querido-diario-1b733dfdd01c",
-      "source": {
-        "id": "querido-diario",
-        "name": "Querido Diário · Diários oficiais municipais (inovação)",
-        "official": true,
-        "url": "https://data.queridodiario.ok.org.br/4106902/2026-11-25/bd475f486e6b12d4b6fc6df3ff5a368e5849fe4d.pdf",
-        "checked_at": "2026-11-29T19:13:00+00:00",
-        "stale": false
-      },
-      "external_id": null,
-      "title": "Curitiba/PR – MICROEMPREENDEDORES INDIVIDUAIS – ME/EPP/MEI. ENVIO DE PROPOSTA: a partir da publicação do edital, ou seja, do dia 25/11/2026 até às 09h00min. do dia 09/12/2026",
-      "description": "MICROEMPREENDEDORES INDIVIDUAIS – ME/EPP/MEI. ENVIO DE PROPOSTA: a partir da publicação do edital, ou seja, do dia 25/11/2026 até às 09h00min. do dia 09/12/2026. ENVIO DE LANCES: 09/12/2026 – 09h10min.às 09h50min. SECRETARIA MUNICIPAL DO MEIO AMBIENTE - SMMA SECRETARIA MUNICIPAL DA SAÚDE - SMS DIÁRIO OFICIAL ELETRÔNICO ATOS DO MUNICÍPIO DE CURITIBA Nº 218 - ANO XV CURITIBA, QUARTA-FEIRA, 25 DE NOVEMBRO DE 2026 Página 4 AS PROPOSTAS DEVERÃO SER ENCAMINHADAS VIA INTERNET CONFORME PREVISTO ACIMA. O EDITAL ESTÁ À DISPOSIÇÃO DOS INTERESSADOS NO PORTAL DE COMPRAS DA PREFEITURA MUNICIPAL DE CURITIBA",
-      "funder": "Prefeitura de Curitiba",
-      "instrument": {
-        "type": "outros",
-        "repayable": false
-      },
-      "channel": "chamada_publica",
-      "status": "closed",
-      "dates": {
-        "published": "2026-11-25",
-        "deadline": "2026-11-25",
-        "closed": "2026-11-25"
-      },
-      "eligibility": {
-        "organization_types": [
-          "startup",
-          "empresa",
-          "pessoa_fisica"
-        ],
-        "geography": [
-          "PR"
-        ]
-      },
-      "themes": [
-        "sustentabilidade",
-        "saude",
         "empreendedorismo"
       ],
       "funding": {
@@ -336,8 +51,8 @@
       "documents": [
         {
           "title": "Diário oficial (texto)",
-          "url": "https://data.queridodiario.ok.org.br/4106902/2026-11-25/bd475f486e6b12d4b6fc6df3ff5a368e5849fe4d.txt",
-          "published": "2026-11-25"
+          "url": "https://data.queridodiario.ok.org.br/2611101/2026-12-02/3c0564fbdcfb748da31eecf55e850faf01b953e3.txt",
+          "published": "2026-12-02"
         }
       ],
       "changes": [],
@@ -350,19 +65,19 @@
       }
     },
     {
-      "id": "querido-diario-d5d56512792c",
+      "id": "querido-diario-6bc1dec641d3",
       "source": {
         "id": "querido-diario",
         "name": "Querido Diário · Diários oficiais municipais (inovação)",
         "official": true,
-        "url": "https://data.queridodiario.ok.org.br/3528007/2026-11-23/2d07f1f7f98f8d33e3b2ec6a0179cd845586b105.pdf",
-        "checked_at": "2026-11-29T19:13:00+00:00",
+        "url": "https://data.queridodiario.ok.org.br/4205407/2026-12-01/b4860bf7a6a5249ad531183a172388138b04fb32.pdf",
+        "checked_at": "2026-12-06T20:32:17+00:00",
         "stale": false
       },
       "external_id": null,
-      "title": "Macatuba/SP – DO MUNICÍPIO EDITAL DE ABERTURA DE SELEÇÃO PÚBLICA Nº 001/2026 - PROGRAMA DESENVOLVE RENDA - SEDECON O MUNICÍPIO DE MACATUBA, através da SECRETARIA DE DESENVOLV",
-      "description": "DO MUNICÍPIO EDITAL DE ABERTURA DE SELEÇÃO PÚBLICA Nº 001/2026 - PROGRAMA DESENVOLVE RENDA - SEDECON O MUNICÍPIO DE MACATUBA, através da SECRETARIA DE DESENVOLVIMENTO ECONÔMICO, INOVAÇÃO E SUSTENTABILIDADE – SEDECON, em conformidade com o disposto na Lei Municipal nº 3.216, de 27/10/2023, FAZ SABER que, visando minimizar o desemprego e apoiar a empregabilidade de pessoas socialmente vulneráveis no Município, realizará seleção pública de bolsistas no âmbito do “Programa Desenvolve Renda”, para reenchimento das vagas remanescentes previstas neste Edital e das que vierem",
-      "funder": "Prefeitura de Macatuba",
+      "title": "Florianópolis/SC – 4313 de 01/12/2026, pág. 114 Publicação Nº 9008596 - RETIFICAÇÃO AO EDITAL N. 170.000/SMLCP/2026 ​TERMO DE RETIFICAÇÃO AO EDITAL DE​ ​CHAMADA PÚBLICA Nº 170.000",
+      "description": "4313 de 01/12/2026, pág. 114 Publicação Nº 9008596 - RETIFICAÇÃO AO EDITAL N. 170.000/SMLCP/2026 ​TERMO DE RETIFICAÇÃO AO EDITAL DE​ ​CHAMADA PÚBLICA Nº 170.000/​​SMLCP/​​2026​ ​DOAÇÃO DE SOLUÇÕES TECNOLÓGICAS COM ÔNUS OU ENCARGO​ ​(PMF I 00293652/2026)​ ​O​ ​MUNICÍPIO​ ​DE​ ​FLORIANÓPOLIS,​ ​por​ ​meio​ ​da​ ​SECRETARIA​ ​MUNICIPAL​ ​DE​ ​SEGURANÇA​​E​​ORDEM​​PÚBLICA​​–​​SMSOP,​​torna​​pública​​a​​presente​​RETIFICAÇÃO​​ao​ ​Edital​ ​de​ ​Chamada​ ​Pública​ ​nº​ ​170.000/​​SMLCP/​​2026,​ ​regido​ ​pelo​ ​Decreto​ ​Municipal​ ​nº​ ​22.839/2021,​ ​publicado​ ​em​ ​26​ ​de​ ​novembro​ ​de​ ​2026",
+      "funder": "Prefeitura de Florianópolis",
       "instrument": {
         "type": "outros",
         "repayable": false
@@ -370,7 +85,7 @@
       "channel": "chamada_publica",
       "status": "unknown",
       "dates": {
-        "published": "2026-11-23",
+        "published": "2026-12-01",
         "deadline": null
       },
       "eligibility": {
@@ -380,20 +95,18 @@
           "pessoa_fisica"
         ],
         "geography": [
-          "SP"
+          "SC"
         ]
       },
-      "themes": [
-        "sustentabilidade"
-      ],
+      "themes": [],
       "funding": {
         "program_budget": null
       },
       "documents": [
         {
           "title": "Diário oficial (texto)",
-          "url": "https://data.queridodiario.ok.org.br/3528007/2026-11-23/2d07f1f7f98f8d33e3b2ec6a0179cd845586b105.txt",
-          "published": "2026-11-23"
+          "url": "https://data.queridodiario.ok.org.br/4205407/2026-12-01/b4860bf7a6a5249ad531183a172388138b04fb32.txt",
+          "published": "2026-12-01"
         }
       ],
       "changes": [],
@@ -406,18 +119,18 @@
       }
     },
     {
-      "id": "querido-diario-a09e487f6f02",
+      "id": "querido-diario-e3da1597e464",
       "source": {
         "id": "querido-diario",
         "name": "Querido Diário · Diários oficiais municipais (inovação)",
         "official": true,
-        "url": "https://data.queridodiario.ok.org.br/3554102/2026-11-24/108c0898bec850e48c57502c66c5df4deb9d19ca.pdf",
-        "checked_at": "2026-11-29T19:13:00+00:00",
+        "url": "https://data.queridodiario.ok.org.br/3554102/2026-12-01/38c8751e562e54764157d2d229adb4d30bea168a.pdf",
+        "checked_at": "2026-12-06T20:32:17+00:00",
         "stale": false
       },
       "external_id": null,
-      "title": "Taubaté/SP – Centro | Tel.: (12) 3625-5000 IMPRENSA OFICIAL Secretaria de Cultura e Economia Criativa - SECEC Prefeitura Municipal de Taubaté Estado de São Paulo EDITAL DE S",
-      "description": "Centro | Tel.: (12) 3625-5000 IMPRENSA OFICIAL Secretaria de Cultura e Economia Criativa - SECEC Prefeitura Municipal de Taubaté Estado de São Paulo EDITAL DE SELEÇAO PÚBLICA Nº 32/2026 A PREFEITURA MUNICIPAL DE TAUBATÉ, por meio da Secretaria de Desenvolvimento Econômico, Inovação, Agricultura e Turismo e da Secretaria de Cultura e Economia Criativa, torna público o presente EDITAL DE SELEÇÃO PÚBLICA, destinado à seleção de comerciantes do ramo de gastronomia para o preenchimento das vagas remanescentes destinadas a comercialização de alimentos e bebidas em barracas",
+      "title": "Taubaté/SP – AVENIDA TIRADENTES,520-CEP 12030-180 – TELEFONE-PABX (12) 3131-6525 Prefeitura Municipal de Taubaté Estado de São Paulo EDITAL DE RETIFICAÇÃO Nº 1, DE 01 DE DEZ",
+      "description": "AVENIDA TIRADENTES,520-CEP 12030-180 – TELEFONE-PABX (12) 3131-6525 Prefeitura Municipal de Taubaté Estado de São Paulo EDITAL DE RETIFICAÇÃO Nº 1, DE 01 DE DEZEMBRO DE 2026 RETIFICA O EDITAL DE CHAMAMENTO PÚBLICO Nº. 28/26. O Secretário de Desenvolvimento Econômico, Inovação, Agricultura e Turismo, sr. Alexandre Miné Calil no uso de suas atribuições e considerando o Edital de Chamamento Público nº 28/26; resolve: I – Fazer constar a atualização do cronograma : Onde se lê: Art. 4º do anexo XII O cronograma referencial do Procedimento observará, preferencialmente",
       "funder": "Prefeitura de Taubaté",
       "instrument": {
         "type": "outros",
@@ -426,7 +139,7 @@
       "channel": "chamada_publica",
       "status": "unknown",
       "dates": {
-        "published": "2026-11-24",
+        "published": "2026-12-01",
         "deadline": null
       },
       "eligibility": {
@@ -448,8 +161,8 @@
       "documents": [
         {
           "title": "Diário oficial (texto)",
-          "url": "https://data.queridodiario.ok.org.br/3554102/2026-11-24/108c0898bec850e48c57502c66c5df4deb9d19ca.txt",
-          "published": "2026-11-24"
+          "url": "https://data.queridodiario.ok.org.br/3554102/2026-12-01/38c8751e562e54764157d2d229adb4d30bea168a.txt",
+          "published": "2026-12-01"
         }
       ],
       "changes": [],
@@ -462,19 +175,19 @@
       }
     },
     {
-      "id": "querido-diario-1d7fb7ee9e6b",
+      "id": "querido-diario-f1594ee72c2c",
       "source": {
         "id": "querido-diario",
         "name": "Querido Diário · Diários oficiais municipais (inovação)",
         "official": true,
-        "url": "https://data.queridodiario.ok.org.br/4311809/2026-11-27/5a757a1acf0b5ec6eb85180c9836184d12fe8415.pdf",
-        "checked_at": "2026-11-29T19:13:00+00:00",
+        "url": "https://data.queridodiario.ok.org.br/3534401/2026-12-03/d3608942748649eb00aeb9930b76e866cc24fd1d.pdf",
+        "checked_at": "2026-12-06T20:32:17+00:00",
         "stale": false
       },
       "external_id": null,
-      "title": "Marau/RS – validade jurídica e integridade. PODER EXECUTIVO Poder Executivo Editais Editais PREFEITURA MUNICIPAL DE MARAU DIVULGAÇÃO DA RELAÇÃO INICIAL DOS PLANOS DE NEGÓC",
-      "description": "validade jurídica e integridade. PODER EXECUTIVO Poder Executivo Editais Editais PREFEITURA MUNICIPAL DE MARAU DIVULGAÇÃO DA RELAÇÃO INICIAL DOS PLANOS DE NEGÓCIO HABILITADOS DE ACORDO COM O EDITAL 03/2026 DA SECRETARIA MUNICIPAL DE INOVAÇÃO, TRABALHO E DESENVOLVIMENTO ECONÔMICO O Município de Marau comunica aos interessados que, de acordo com o CHAMAMENTO PÚBLICO para seleção de Planos de Negócios destinados à instalação de Empreendimentos Industriais no Distrito Industrial Angelino Pilatti, localizado neste Município e conforme estabelecido no edital referido acima que foi publicado dia",
-      "funder": "Prefeitura de Marau",
+      "title": "Osasco/SP – DISPOSIÇÕES FINAIS 12.1. A inscrição implica ciência do conteúdo do edital e dos anexos, sem renúncia ao direito de recurso e às garantias legais. 12.2. Os caso",
+      "description": "DISPOSIÇÕES FINAIS 12.1. A inscrição implica ciência do conteúdo do edital e dos anexos, sem renúncia ao direito de recurso e às garantias legais. 12.2. Os casos omissos serão decididos motivadamente pela autoridade competente, com consulta à unidade jurídica quando necessário, sendo vedada inovação de valores ou sanções sem base legal. 12.3. A Secretaria poderá suspender ou adequar a agenda para resguardar segurança e interesse público, com publicidade, motivação e aplicação das regras de devolução/remarcação cabíveis. 12.4. Integram este edital: Anexo I – Calendário de ocupação e reserva",
+      "funder": "Prefeitura de Osasco",
       "instrument": {
         "type": "outros",
         "repayable": false
@@ -482,7 +195,173 @@
       "channel": "chamada_publica",
       "status": "unknown",
       "dates": {
-        "published": "2026-11-27",
+        "published": "2026-12-03",
+        "deadline": null
+      },
+      "eligibility": {
+        "organization_types": [
+          "startup",
+          "empresa",
+          "pessoa_fisica"
+        ],
+        "geography": [
+          "SP"
+        ]
+      },
+      "themes": [],
+      "funding": {
+        "program_budget": null
+      },
+      "documents": [
+        {
+          "title": "Diário oficial (texto)",
+          "url": "https://data.queridodiario.ok.org.br/3534401/2026-12-03/d3608942748649eb00aeb9930b76e866cc24fd1d.txt",
+          "published": "2026-12-03"
+        }
+      ],
+      "changes": [],
+      "change_status": "baseline",
+      "matching": {
+        "eligible": false,
+        "ponte_score": 0,
+        "portfolio_tags": [],
+        "matches": []
+      }
+    },
+    {
+      "id": "querido-diario-ade4c253189c",
+      "source": {
+        "id": "querido-diario",
+        "name": "Querido Diário · Diários oficiais municipais (inovação)",
+        "official": true,
+        "url": "https://data.queridodiario.ok.org.br/3554102/2026-12-02/114accd0696af1adf47d72099a2cd5b2c8d1bd23.pdf",
+        "checked_at": "2026-12-06T20:32:17+00:00",
+        "stale": false
+      },
+      "external_id": null,
+      "title": "Taubaté/SP – Institucionais - SEGAB 4 Portaria 4 Portaria SEGAB 5 Secretaria de Governo e Comunicação - SEGOV 6 Secretaria de Desenvolvimento, Inovação, Agricultura e Turism",
+      "description": "Institucionais - SEGAB 4 Portaria 4 Portaria SEGAB 5 Secretaria de Governo e Comunicação - SEGOV 6 Secretaria de Desenvolvimento, Inovação, Agricultura e Turismo - SEDINT 7 EDITAL DE CONVOCAÇÃO FINAL PARA RECADASTRAMENTO E REGULARIZAÇÃO – MERCADO MUNICIPA 7 Secretaria de Desenvolvimento e Inclusão Social - SEDIS",
+      "funder": "Prefeitura de Taubaté",
+      "instrument": {
+        "type": "outros",
+        "repayable": false
+      },
+      "channel": "chamada_publica",
+      "status": "unknown",
+      "dates": {
+        "published": "2026-12-02",
+        "deadline": null
+      },
+      "eligibility": {
+        "organization_types": [
+          "startup",
+          "empresa",
+          "pessoa_fisica"
+        ],
+        "geography": [
+          "SP"
+        ]
+      },
+      "themes": [
+        "cultura"
+      ],
+      "funding": {
+        "program_budget": null
+      },
+      "documents": [
+        {
+          "title": "Diário oficial (texto)",
+          "url": "https://data.queridodiario.ok.org.br/3554102/2026-12-02/114accd0696af1adf47d72099a2cd5b2c8d1bd23.txt",
+          "published": "2026-12-02"
+        }
+      ],
+      "changes": [],
+      "change_status": "baseline",
+      "matching": {
+        "eligible": false,
+        "ponte_score": 0,
+        "portfolio_tags": [],
+        "matches": []
+      }
+    },
+    {
+      "id": "querido-diario-ade4c253189c",
+      "source": {
+        "id": "querido-diario",
+        "name": "Querido Diário · Diários oficiais municipais (inovação)",
+        "official": true,
+        "url": "https://data.queridodiario.ok.org.br/3554102/2026-12-02/114accd0696af1adf47d72099a2cd5b2c8d1bd23.pdf",
+        "checked_at": "2026-12-06T20:32:17+00:00",
+        "stale": false
+      },
+      "external_id": null,
+      "title": "Taubaté/SP – jurídica e integridade. 6/79 Município de Taubaté - SP https://taubate.sp.gov.br/ | Av. Tiradentes, 520 – Centro | Tel.: (12) 3625-5000 IMPRENSA OFICIAL Secreta",
+      "description": "jurídica e integridade. 6/79 Município de Taubaté - SP https://taubate.sp.gov.br/ | Av. Tiradentes, 520 – Centro | Tel.: (12) 3625-5000 IMPRENSA OFICIAL Secretaria de Desenvolvimento, Inovação, Agricultura e Turismo - SEDINT Prefeitura Municipal de Taubaté Estado de São Paulo EDITAL DE CONVOCAÇÃO FINAL PARA RECADASTRAMENTO E REGULARIZAÇÃO – MERCADO MUNICIPAL A SECRETARIA DE DESENVOLVIMENTO ECONÔMICO, INOVAÇÃO, AGRICULTURA E TURISMO, no exercício de suas atribuições administrativas, torna pública a presente CONVOCAÇÃO FINAL dos permissionários e ocupantes de espaços do Mercado Municipal",
+      "funder": "Prefeitura de Taubaté",
+      "instrument": {
+        "type": "outros",
+        "repayable": false
+      },
+      "channel": "chamada_publica",
+      "status": "unknown",
+      "dates": {
+        "published": "2026-12-02",
+        "deadline": null
+      },
+      "eligibility": {
+        "organization_types": [
+          "startup",
+          "empresa",
+          "pessoa_fisica"
+        ],
+        "geography": [
+          "SP"
+        ]
+      },
+      "themes": [
+        "cultura"
+      ],
+      "funding": {
+        "program_budget": null
+      },
+      "documents": [
+        {
+          "title": "Diário oficial (texto)",
+          "url": "https://data.queridodiario.ok.org.br/3554102/2026-12-02/114accd0696af1adf47d72099a2cd5b2c8d1bd23.txt",
+          "published": "2026-12-02"
+        }
+      ],
+      "changes": [],
+      "change_status": "baseline",
+      "matching": {
+        "eligible": false,
+        "ponte_score": 0,
+        "portfolio_tags": [],
+        "matches": []
+      }
+    },
+    {
+      "id": "querido-diario-3005f02902ef",
+      "source": {
+        "id": "querido-diario",
+        "name": "Querido Diário · Diários oficiais municipais (inovação)",
+        "official": true,
+        "url": "https://data.queridodiario.ok.org.br/4306403/2026-12-01/fe5516139b0bdbb346b38e445f1445ad8aedcea0.pdf",
+        "checked_at": "2026-12-06T20:32:17+00:00",
+        "stale": false
+      },
+      "external_id": null,
+      "title": "Dois Irmãos/RS – Publicação da Lista Preliminar de Selecionados 22/01/2027 Período para interposição de recursos 25, 26, 27, 28 e 29 de janeiro de 2027 Publicação do resultado d",
+      "description": "Publicação da Lista Preliminar de Selecionados 22/01/2027 Período para interposição de recursos 25, 26, 27, 28 e 29 de janeiro de 2027 Publicação do resultado dos recursos, da Lista Definitiva de Selecionados com a Convocação para Matrícula 04/02/2027 Período para matrícula no curso de Gestão da Inovação 05, 10 e 11 de fevereiro de 2027 Período para matrícula nos demais cursos 15, 16, 17, 18, 19, 22, 23, 24, 25 e 26 de fevereiro de 2027 Todas as comunicações e procedimentos presenciais do presente edital estão previstos para acontecer em dias úteis e nos horários de expediente adotados pelo Município",
+      "funder": "Prefeitura de Dois Irmãos",
+      "instrument": {
+        "type": "outros",
+        "repayable": false
+      },
+      "channel": "chamada_publica",
+      "status": "unknown",
+      "dates": {
+        "published": "2026-12-01",
         "deadline": null
       },
       "eligibility": {
@@ -502,8 +381,8 @@
       "documents": [
         {
           "title": "Diário oficial (texto)",
-          "url": "https://data.queridodiario.ok.org.br/4311809/2026-11-27/5a757a1acf0b5ec6eb85180c9836184d12fe8415.txt",
-          "published": "2026-11-27"
+          "url": "https://data.queridodiario.ok.org.br/4306403/2026-12-01/fe5516139b0bdbb346b38e445f1445ad8aedcea0.txt",
+          "published": "2026-12-01"
         }
       ],
       "changes": [],
@@ -516,18 +395,180 @@
       }
     },
     {
-      "id": "querido-diario-0d860593afc2",
+      "id": "querido-diario-463d6b06a061",
       "source": {
         "id": "querido-diario",
         "name": "Querido Diário · Diários oficiais municipais (inovação)",
         "official": true,
-        "url": "https://data.queridodiario.ok.org.br/4106902/2026-11-23/08efa433ae2868c7fd90db1a67bafc2eae0e280c.pdf",
-        "checked_at": "2026-11-29T19:13:00+00:00",
+        "url": "https://data.queridodiario.ok.org.br/2305233/2026-12-01/3e42dfe7e88f3cdef8340b88dd57837a34a91a2b.pdf",
+        "checked_at": "2026-12-06T20:32:17+00:00",
         "stale": false
       },
       "external_id": null,
-      "title": "Curitiba/PR – Educação em Direitos Humanos e violência: fluxo de atendimento, sinais de alerta e acolhimento; Crianças (foco em prevenção). A ata de julgamento, fica à dispos",
-      "description": "Educação em Direitos Humanos e violência: fluxo de atendimento, sinais de alerta e acolhimento; Crianças (foco em prevenção). A ata de julgamento, fica à disposição dos interessados, na Comissão Permanente de Contratação para Editais de Chamamento Público para Credenciamento, da Secretaria Municipal da Educação, no âmbito da Coordenadoria de Formação e Inovação, sediada na Av. João Gualberto, n.º 623, 7.º andar, Torre B. Secretaria Municipal da Educação, 19 de novembro de 2026. Paulo Afonso Schmidt : Secretário Municipal da Educação PORTARIA Nº 285 O SECRETÁRIO MUNICIPAL DE SEGURANÇA",
+      "title": "Horizonte/CE – trabalho apresentado pela humaniza não consta a obrigatoriedade do diagnóstico situacional. b) Não apresentou a premiação por inovação- Critério c1(11.2.1.3) do",
+      "description": "trabalho apresentado pela humaniza não consta a obrigatoriedade do diagnóstico situacional. b) Não apresentou a premiação por inovação- Critério c1(11.2.1.3) do edital. CENTRO DE PESQUISAS EM DOENÇAS HEPATO RENAIS DO CEARÁ – CEPHRECE: a) Apresentado atestado de capacidade técnico em cópias, e somente 01 referente ao município de Eusébio que foi apresentado com assinatura eletrônica (sem autenti cidade) b) Verificação da premiação relacionada a INOVAÇÃO não restou evidenciado que o prêmio foi recebido pela CEPRECE ou pela unidade gerenciada por ele; DIÁRIO OFICIAL MUNICÍPIO",
+      "funder": "Prefeitura de Horizonte",
+      "instrument": {
+        "type": "outros",
+        "repayable": false
+      },
+      "channel": "chamada_publica",
+      "status": "unknown",
+      "dates": {
+        "published": "2026-12-01",
+        "deadline": null
+      },
+      "eligibility": {
+        "organization_types": [
+          "startup",
+          "empresa",
+          "pessoa_fisica"
+        ],
+        "geography": [
+          "CE"
+        ]
+      },
+      "themes": [],
+      "funding": {
+        "program_budget": null
+      },
+      "documents": [
+        {
+          "title": "Diário oficial (texto)",
+          "url": "https://data.queridodiario.ok.org.br/2305233/2026-12-01/3e42dfe7e88f3cdef8340b88dd57837a34a91a2b.txt",
+          "published": "2026-12-01"
+        }
+      ],
+      "changes": [],
+      "change_status": "baseline",
+      "matching": {
+        "eligible": false,
+        "ponte_score": 0,
+        "portfolio_tags": [],
+        "matches": []
+      }
+    },
+    {
+      "id": "querido-diario-ff8caa1f3934",
+      "source": {
+        "id": "querido-diario",
+        "name": "Querido Diário · Diários oficiais municipais (inovação)",
+        "official": true,
+        "url": "https://data.queridodiario.ok.org.br/4311809/2026-12-01/aaefc6fb701bbf79b469f422fc2171540cda4fa0.pdf",
+        "checked_at": "2026-12-06T20:32:17+00:00",
+        "stale": false
+      },
+      "external_id": null,
+      "title": "Marau/RS – novembro de 2026 Editais Editais PREFEITURA MUNICIPAL DE MARAU DIVULGAÇÃO DA RELAÇÃO INICIAL DOS PLANOS DE NEGÓCIO HABILITADOS DE ACORDO COM O EDITAL 05/2026 DA",
+      "description": "novembro de 2026 Editais Editais PREFEITURA MUNICIPAL DE MARAU DIVULGAÇÃO DA RELAÇÃO INICIAL DOS PLANOS DE NEGÓCIO HABILITADOS DE ACORDO COM O EDITAL 05/2026 DA SECRETARIA MUNICIPAL DE INOVAÇÃO, TRABALHO E DESENVOLVIMENTO ECONÔMICO O Município de Marau comunica aos interessados que, de acordo com o EDITAL DE CHAMAMENTO PÚBLICO 05/2026 para seleção de Planos de Negócio destinados à instalação de Empreendimentos Industriais no Distrito Industrial Angelino Pilatti, localizado",
+      "funder": "Prefeitura de Marau",
+      "instrument": {
+        "type": "outros",
+        "repayable": false
+      },
+      "channel": "chamada_publica",
+      "status": "unknown",
+      "dates": {
+        "published": "2026-12-01",
+        "deadline": null
+      },
+      "eligibility": {
+        "organization_types": [
+          "startup",
+          "empresa",
+          "pessoa_fisica"
+        ],
+        "geography": [
+          "RS"
+        ]
+      },
+      "themes": [],
+      "funding": {
+        "program_budget": null
+      },
+      "documents": [
+        {
+          "title": "Diário oficial (texto)",
+          "url": "https://data.queridodiario.ok.org.br/4311809/2026-12-01/aaefc6fb701bbf79b469f422fc2171540cda4fa0.txt",
+          "published": "2026-12-01"
+        }
+      ],
+      "changes": [],
+      "change_status": "baseline",
+      "matching": {
+        "eligible": false,
+        "ponte_score": 0,
+        "portfolio_tags": [],
+        "matches": []
+      }
+    },
+    {
+      "id": "querido-diario-ff8caa1f3934",
+      "source": {
+        "id": "querido-diario",
+        "name": "Querido Diário · Diários oficiais municipais (inovação)",
+        "official": true,
+        "url": "https://data.queridodiario.ok.org.br/4311809/2026-12-01/aaefc6fb701bbf79b469f422fc2171540cda4fa0.pdf",
+        "checked_at": "2026-12-06T20:32:17+00:00",
+        "stale": false
+      },
+      "external_id": null,
+      "title": "Marau/RS – Prefeito Municipal de Marau em exercício PREFEITURA MUNICIPAL DE MARAU DIVULGAÇÃO DA RELAÇÃO INICIAL DOS PLANOS DE NEGÓCIO HABILITADOS DE ACORDO COM O EDITAL 05",
+      "description": "Prefeito Municipal de Marau em exercício PREFEITURA MUNICIPAL DE MARAU DIVULGAÇÃO DA RELAÇÃO INICIAL DOS PLANOS DE NEGÓCIO HABILITADOS DE ACORDO COM O EDITAL 05/2026 DA SECRETARIA MUNICIPAL DE INOVAÇÃO, TRABALHO E DESENVOLVIMENTO ECONÔMICO O Município de Marau comunica aos interessados que, de acordo com o EDITAL DE CHAMAMENTO PÚBLICO 05/2026 para seleção de Planos de Negócio destinados à instalação de Empreendimentos Industriais no Distrito Industrial Angelino Pilatti, localizado",
+      "funder": "Prefeitura de Marau",
+      "instrument": {
+        "type": "outros",
+        "repayable": false
+      },
+      "channel": "chamada_publica",
+      "status": "unknown",
+      "dates": {
+        "published": "2026-12-01",
+        "deadline": null
+      },
+      "eligibility": {
+        "organization_types": [
+          "startup",
+          "empresa",
+          "pessoa_fisica"
+        ],
+        "geography": [
+          "RS"
+        ]
+      },
+      "themes": [],
+      "funding": {
+        "program_budget": null
+      },
+      "documents": [
+        {
+          "title": "Diário oficial (texto)",
+          "url": "https://data.queridodiario.ok.org.br/4311809/2026-12-01/aaefc6fb701bbf79b469f422fc2171540cda4fa0.txt",
+          "published": "2026-12-01"
+        }
+      ],
+      "changes": [],
+      "change_status": "baseline",
+      "matching": {
+        "eligible": false,
+        "ponte_score": 0,
+        "portfolio_tags": [],
+        "matches": []
+      }
+    },
+    {
+      "id": "querido-diario-e066ad489687",
+      "source": {
+        "id": "querido-diario",
+        "name": "Querido Diário · Diários oficiais municipais (inovação)",
+        "official": true,
+        "url": "https://data.queridodiario.ok.org.br/4106902/2026-12-03/1e8cf22a7ebad5c8ce65a46587b494dcd58d592e.pdf",
+        "checked_at": "2026-12-06T20:32:17+00:00",
+        "stale": false
+      },
+      "external_id": null,
+      "title": "Curitiba/PR – DESENVOLVIMENTO HUMANO - SMDH INSTITUTO MUNICIPAL DE TURISMO - CURITIBA TURISMO INSTITUTO DE PESQUISA E PLANEJAMENTO URBANO DE CURITIBA - IPPUC EDITAL PROCEDIME",
+      "description": "DESENVOLVIMENTO HUMANO - SMDH INSTITUTO MUNICIPAL DE TURISMO - CURITIBA TURISMO INSTITUTO DE PESQUISA E PLANEJAMENTO URBANO DE CURITIBA - IPPUC EDITAL PROCEDIMENTO DE CRESCIMENTO HORIZONTAL Nº 1 A SECRETÁRIA MUNICIPAL DE GESTÃO DE PESSOAL, no uso das competências que lhe foram delegadas pelo Decreto Municipal nº 41, de 2 de janeiro de 2025, e considerando o disposto no Decreto Municipal nº 1.956, de 26 de novembro de 2026, RESOLVE Tornar público o Edital Normativo do Procedimento de Crescimento Horizontal do ano de 2026 para os servidores integrantes dos cargos regidos pela Lei Municipal nº 16",
       "funder": "Prefeitura de Curitiba",
       "instrument": {
         "type": "outros",
@@ -536,7 +577,226 @@
       "channel": "chamada_publica",
       "status": "unknown",
       "dates": {
-        "published": "2026-11-23",
+        "published": "2026-12-03",
+        "deadline": null
+      },
+      "eligibility": {
+        "organization_types": [
+          "startup",
+          "empresa",
+          "pessoa_fisica"
+        ],
+        "geography": [
+          "PR"
+        ]
+      },
+      "themes": [],
+      "funding": {
+        "program_budget": null
+      },
+      "documents": [
+        {
+          "title": "Diário oficial (texto)",
+          "url": "https://data.queridodiario.ok.org.br/4106902/2026-12-03/1e8cf22a7ebad5c8ce65a46587b494dcd58d592e.txt",
+          "published": "2026-12-03"
+        }
+      ],
+      "changes": [],
+      "change_status": "baseline",
+      "matching": {
+        "eligible": false,
+        "ponte_score": 0,
+        "portfolio_tags": [],
+        "matches": []
+      }
+    },
+    {
+      "id": "querido-diario-ff8caa1f3934",
+      "source": {
+        "id": "querido-diario",
+        "name": "Querido Diário · Diários oficiais municipais (inovação)",
+        "official": true,
+        "url": "https://data.queridodiario.ok.org.br/4311809/2026-12-01/aaefc6fb701bbf79b469f422fc2171540cda4fa0.pdf",
+        "checked_at": "2026-12-06T20:32:17+00:00",
+        "stale": false
+      },
+      "external_id": null,
+      "title": "Marau/RS – Editais Editais PREFEITURA MUNICIPAL DE MARAU DIVULGAÇÃO DA RELAÇÃO INICIAL DOS PLANOS DE NEGÓCIO HABILITADOS DE ACORDO COM O EDITAL 05/2026 DA SECRETARIA MUNI",
+      "description": "Editais Editais PREFEITURA MUNICIPAL DE MARAU DIVULGAÇÃO DA RELAÇÃO INICIAL DOS PLANOS DE NEGÓCIO HABILITADOS DE ACORDO COM O EDITAL 05/2026 DA SECRETARIA MUNICIPAL DE INOVAÇÃO, TRABALHO E DESENVOLVIMENTO ECONÔMICO O Município de Marau comunica aos interessados que, de acordo com o EDITAL DE CHAMAMENTO PÚBLICO 05/2026 para seleção de Planos de Negócio destinados à instalação de Empreendimentos Industriais no Distrito Industrial Angelino Pilatti, localizado neste Município e conforme estabelecido no referido edital publicado",
+      "funder": "Prefeitura de Marau",
+      "instrument": {
+        "type": "outros",
+        "repayable": false
+      },
+      "channel": "chamada_publica",
+      "status": "unknown",
+      "dates": {
+        "published": "2026-12-01",
+        "deadline": null
+      },
+      "eligibility": {
+        "organization_types": [
+          "startup",
+          "empresa",
+          "pessoa_fisica"
+        ],
+        "geography": [
+          "RS"
+        ]
+      },
+      "themes": [],
+      "funding": {
+        "program_budget": null
+      },
+      "documents": [
+        {
+          "title": "Diário oficial (texto)",
+          "url": "https://data.queridodiario.ok.org.br/4311809/2026-12-01/aaefc6fb701bbf79b469f422fc2171540cda4fa0.txt",
+          "published": "2026-12-01"
+        }
+      ],
+      "changes": [],
+      "change_status": "baseline",
+      "matching": {
+        "eligible": false,
+        "ponte_score": 0,
+        "portfolio_tags": [],
+        "matches": []
+      }
+    },
+    {
+      "id": "querido-diario-ff8caa1f3934",
+      "source": {
+        "id": "querido-diario",
+        "name": "Querido Diário · Diários oficiais municipais (inovação)",
+        "official": true,
+        "url": "https://data.queridodiario.ok.org.br/4311809/2026-12-01/aaefc6fb701bbf79b469f422fc2171540cda4fa0.pdf",
+        "checked_at": "2026-12-06T20:32:17+00:00",
+        "stale": false
+      },
+      "external_id": null,
+      "title": "Marau/RS – PREFEITURA MUNICIPAL DE MARAU DIVULGAÇÃO DA RELAÇÃO INICIAL DOS PLANOS DE NEGÓCIO HABILITADOS DE ACORDO COM O EDITAL 05/2026 DA SECRETARIA MUNICIPAL DE INOVAÇÃ",
+      "description": "PREFEITURA MUNICIPAL DE MARAU DIVULGAÇÃO DA RELAÇÃO INICIAL DOS PLANOS DE NEGÓCIO HABILITADOS DE ACORDO COM O EDITAL 05/2026 DA SECRETARIA MUNICIPAL DE INOVAÇÃO, TRABALHO E DESENVOLVIMENTO ECONÔMICO O Município de Marau comunica aos interessados que, de acordo com o EDITAL DE CHAMAMENTO PÚBLICO 05/2026 para seleção de Planos de Negócio destinados à instalação de Empreendimentos Industriais no Distrito Industrial Angelino Pilatti, localizado neste Município e conforme estabelecido no referido edital publicado",
+      "funder": "Prefeitura de Marau",
+      "instrument": {
+        "type": "outros",
+        "repayable": false
+      },
+      "channel": "chamada_publica",
+      "status": "unknown",
+      "dates": {
+        "published": "2026-12-01",
+        "deadline": null
+      },
+      "eligibility": {
+        "organization_types": [
+          "startup",
+          "empresa",
+          "pessoa_fisica"
+        ],
+        "geography": [
+          "RS"
+        ]
+      },
+      "themes": [],
+      "funding": {
+        "program_budget": null
+      },
+      "documents": [
+        {
+          "title": "Diário oficial (texto)",
+          "url": "https://data.queridodiario.ok.org.br/4311809/2026-12-01/aaefc6fb701bbf79b469f422fc2171540cda4fa0.txt",
+          "published": "2026-12-01"
+        }
+      ],
+      "changes": [],
+      "change_status": "baseline",
+      "matching": {
+        "eligible": false,
+        "ponte_score": 0,
+        "portfolio_tags": [],
+        "matches": []
+      }
+    },
+    {
+      "id": "querido-diario-fd483c2f47b5",
+      "source": {
+        "id": "querido-diario",
+        "name": "Querido Diário · Diários oficiais municipais (inovação)",
+        "official": true,
+        "url": "https://data.queridodiario.ok.org.br/3525300/2026-12-02/416a697981fae85198216d10b732af697dfb80b4.pdf",
+        "checked_at": "2026-12-06T20:32:17+00:00",
+        "stale": false
+      },
+      "external_id": null,
+      "title": "Jaú/SP – CEPALAB LABORATORIOS LTDA OBJETO: 1º TERMO DE ADITIVO DE RENOVAÇÃO DE ATA DE REGISTRO DE PREÇOS PARA AQUISIÇÃO DE TIRAS REAGENTES PARA TESTE DE GLICEMIA. ASSINA",
+      "description": "CEPALAB LABORATORIOS LTDA OBJETO: 1º TERMO DE ADITIVO DE RENOVAÇÃO DE ATA DE REGISTRO DE PREÇOS PARA AQUISIÇÃO DE TIRAS REAGENTES PARA TESTE DE GLICEMIA. ASSINATURA: 25/11/2026 SECRETARIA DE ECONOMIA E FINANÇAS DEPARTAMENTO DE LICITACOES E COMPRAS. PREFEITURA DA ESTÂNCIA TURÍSTICA DE JAHU CHAMAMENTO PÚBLICO N° 001/2025 OBJETO: CREDENCIAMENTO DE ARTISTAS RESIDENTES OU NÃO EM JAHU, ORGANIZADOS NA FORMA DE PESSOAS JURÍDICAS, PESSOAS FÍSICAS OU MICROEMPREENDEDOR INDIVIDUAL PARA APRESENTAÇÕES MUSICAIS EM EVENTOS CULTURAIS PÚBLICOS, PROMOVIDOS PELA PREFEITURA MUNICIPAL DE JAHU, ATRAVÉS",
+      "funder": "Prefeitura de Jaú",
+      "instrument": {
+        "type": "outros",
+        "repayable": false
+      },
+      "channel": "chamada_publica",
+      "status": "unknown",
+      "dates": {
+        "published": "2026-12-02",
+        "deadline": null
+      },
+      "eligibility": {
+        "organization_types": [
+          "startup",
+          "empresa",
+          "pessoa_fisica"
+        ],
+        "geography": [
+          "SP"
+        ]
+      },
+      "themes": [
+        "empreendedorismo",
+        "cultura"
+      ],
+      "funding": {
+        "program_budget": null
+      },
+      "documents": [
+        {
+          "title": "Diário oficial (texto)",
+          "url": "https://data.queridodiario.ok.org.br/3525300/2026-12-02/416a697981fae85198216d10b732af697dfb80b4.txt",
+          "published": "2026-12-02"
+        }
+      ],
+      "changes": [],
+      "change_status": "baseline",
+      "matching": {
+        "eligible": false,
+        "ponte_score": 0,
+        "portfolio_tags": [],
+        "matches": []
+      }
+    },
+    {
+      "id": "querido-diario-ce3a0596301e",
+      "source": {
+        "id": "querido-diario",
+        "name": "Querido Diário · Diários oficiais municipais (inovação)",
+        "official": true,
+        "url": "https://data.queridodiario.ok.org.br/4101507/2026-12-04/71b0340710257236f1423fe5049967875a7cbab7.pdf",
+        "checked_at": "2026-12-06T20:32:17+00:00",
+        "stale": false
+      },
+      "external_id": null,
+      "title": "Arapongas/PR – Instrumento de avaliação individual — uso interno do Comitê EDITAL DE CHAMAMENTO PÚBLICO Nº 003/2026 Retificação 001 CLAUDIA LOURDES BASSO MELGES LENS, Secretár",
+      "description": "Instrumento de avaliação individual — uso interno do Comitê EDITAL DE CHAMAMENTO PÚBLICO Nº 003/2026 Retificação 001 CLAUDIA LOURDES BASSO MELGES LENS, Secretária Municipal de Desenvolvimento, Inovação, Trabalho e Renda – SEMUDE, no uso das suas atribuições legais e no âmbito do Programa Jovens Araponguenses pelo Clima, integrante do Fundo Juvenil de Ações Climáticas (Youth Climate Action Fund – YCAF), iniciativa da Bloomberg Philanthropies, RESOLVE: Art. 1º Retificar o Edital de Chamamento Público nº 003/2026, referente ao resultado final, especificamente quanto à identificação",
+      "funder": "Prefeitura de Arapongas",
+      "instrument": {
+        "type": "outros",
+        "repayable": false
+      },
+      "channel": "chamada_publica",
+      "status": "unknown",
+      "dates": {
+        "published": "2026-12-04",
         "deadline": null
       },
       "eligibility": {
@@ -550,7 +810,7 @@
         ]
       },
       "themes": [
-        "educacao"
+        "clima"
       ],
       "funding": {
         "program_budget": null
@@ -558,8 +818,8 @@
       "documents": [
         {
           "title": "Diário oficial (texto)",
-          "url": "https://data.queridodiario.ok.org.br/4106902/2026-11-23/08efa433ae2868c7fd90db1a67bafc2eae0e280c.txt",
-          "published": "2026-11-23"
+          "url": "https://data.queridodiario.ok.org.br/4101507/2026-12-04/71b0340710257236f1423fe5049967875a7cbab7.txt",
+          "published": "2026-12-04"
         }
       ],
       "changes": [],
@@ -572,19 +832,19 @@
       }
     },
     {
-      "id": "querido-diario-e5f2bf10f163",
+      "id": "querido-diario-ce3a0596301e",
       "source": {
         "id": "querido-diario",
         "name": "Querido Diário · Diários oficiais municipais (inovação)",
         "official": true,
-        "url": "https://data.queridodiario.ok.org.br/3525904/2026-11-25/1a7f94820f470be68d59f206aabd72e31d322c87.pdf",
-        "checked_at": "2026-11-29T19:13:00+00:00",
+        "url": "https://data.queridodiario.ok.org.br/4101507/2026-12-04/71b0340710257236f1423fe5049967875a7cbab7.pdf",
+        "checked_at": "2026-12-06T20:32:17+00:00",
         "stale": false
       },
       "external_id": null,
-      "title": "Jundiaí/SP – CIÊNCIA, TECNOLOGIA E INOVAÇÃO EDITAL DE CONVOCAÇÃO PARA A 10ª REUNIÃO ORDINÁRIA O Secretário de Desenvolvimento Econômico, Ciência e Tecnologia, no uso de suas",
-      "description": "CIÊNCIA, TECNOLOGIA E INOVAÇÃO EDITAL DE CONVOCAÇÃO PARA A 10ª REUNIÃO ORDINÁRIA O Secretário de Desenvolvimento Econômico, Ciência e Tecnologia, no uso de suas atribuições legais, faz saber que, em cumprimento ao disposto no Art. 15 do Decreto Nº 25.351 de 05 de novembro de 2014, que trata do Regimento Interno do CMCTI, bem como de acordo com a Lei Municipal 9.716 de 04 de março de 2022 que instituiu a Política Municipal de Ciência, Tecnologia e Inovação, ficam convocados através do presente Edital, todos os membros do Conselho Municipal de Ciência, Tecnologia e Inovação, para a 10ª reunião",
-      "funder": "Prefeitura de Jundiaí",
+      "title": "Arapongas/PR – Araponguense de Artesãos Passa a constar: CENTRO DE CONVIVÊNCIA ARTE & VIDA Art. 2º Permanecem inalteradas as demais informações constantes no resultado final d",
+      "description": "Araponguense de Artesãos Passa a constar: CENTRO DE CONVIVÊNCIA ARTE & VIDA Art. 2º Permanecem inalteradas as demais informações constantes no resultado final do Edital de Chamamento Público nº 003/2026, inclusive a classificação, a identificação da proposta e a pontuação atribuída. Arapongas, 03 de dezembro de 2026. Claudia Lourdes Basso Melges Lens Secretária Municipal de Desenvolvimento, Inovação, Trabalho e Renda SEXTA-FEIRA 04/12/2026 DIÁRIO OFICIAL DO MUNICÍPIO DE ARAPONGAS ANO: XVIII Nº: 4144 PÁG: 27 Secretaria Municipal de Administração",
+      "funder": "Prefeitura de Arapongas",
       "instrument": {
         "type": "outros",
         "repayable": false
@@ -592,7 +852,7 @@
       "channel": "chamada_publica",
       "status": "unknown",
       "dates": {
-        "published": "2026-11-25",
+        "published": "2026-12-04",
         "deadline": null
       },
       "eligibility": {
@@ -602,7 +862,7 @@
           "pessoa_fisica"
         ],
         "geography": [
-          "SP"
+          "PR"
         ]
       },
       "themes": [],
@@ -612,8 +872,8 @@
       "documents": [
         {
           "title": "Diário oficial (texto)",
-          "url": "https://data.queridodiario.ok.org.br/3525904/2026-11-25/1a7f94820f470be68d59f206aabd72e31d322c87.txt",
-          "published": "2026-11-25"
+          "url": "https://data.queridodiario.ok.org.br/4101507/2026-12-04/71b0340710257236f1423fe5049967875a7cbab7.txt",
+          "published": "2026-12-04"
         }
       ],
       "changes": [],
@@ -626,19 +886,19 @@
       }
     },
     {
-      "id": "querido-diario-9f7121524501",
+      "id": "querido-diario-1130f6dc3474",
       "source": {
         "id": "querido-diario",
         "name": "Querido Diário · Diários oficiais municipais (inovação)",
         "official": true,
-        "url": "https://data.queridodiario.ok.org.br/2915601/2026-11-27/0ed3ad1e698b20809bc777a7a4208aaa459b31a3.pdf",
-        "checked_at": "2026-11-29T19:13:00+00:00",
+        "url": "https://data.queridodiario.ok.org.br/4104204/2026-12-04/6a82f07ffdee3b6e31150cea64da1e3b2a8a4b56.pdf",
+        "checked_at": "2026-12-06T20:32:17+00:00",
         "stale": false
       },
       "external_id": null,
-      "title": "Itamaraju/BA – de 08 de julho de 2022, que institui a Política Nacional Aldir Blanc de Fomento à Cultura\", passa a apreciar o recurso administrativo interposto. Trata-se de re",
-      "description": "de 08 de julho de 2022, que institui a Política Nacional Aldir Blanc de Fomento à Cultura\", passa a apreciar o recurso administrativo interposto. Trata-se de recurso interposto tempestivamente por Douglas Souza dos Santos contra o resultado preliminar da Etapa de Seleção do Edital de Chamamento Público n° 009/2026, no qual seu projeto \"História do Rock - Do Classic ao Pop\" constou como \"NÃO INSCRITO\", em razão de a inscrição ter sido formalizada na modalidade de Microempreendedor Individual (MEl) sem o cumprimento do tempo mínimo de 03 (três) anos exigido pelo instrumento convocatório",
-      "funder": "Prefeitura de Itamaraju",
+      "title": "Campo Largo/PR – Paraná, no uso das atribuições que lhe são conferidas pelo art. 87, inciso X, da Lei Orgânica do Município e o contido no processo administrativo nº104955/2026;",
+      "description": "Paraná, no uso das atribuições que lhe são conferidas pelo art. 87, inciso X, da Lei Orgânica do Município e o contido no processo administrativo nº104955/2026; CONSIDERANDO a realização da Feira de Artesanato no Município de Campo Largo, conforme as condições estabelecidas no Edital de Chamamento Público nº 05/2026/SMDEI; CONSIDERANDO a importância da valorização do artesanato local, do incentivo ao empreendedorismo e da geração de renda aos artesãos participantes; CONSIDERANDO o aumento do fluxo de consumidores e visitantes durante o período natalino, bem como a oportunidade de ampliar",
+      "funder": "Prefeitura de Campo Largo",
       "instrument": {
         "type": "outros",
         "repayable": false
@@ -646,7 +906,7 @@
       "channel": "chamada_publica",
       "status": "unknown",
       "dates": {
-        "published": "2026-11-27",
+        "published": "2026-12-04",
         "deadline": null
       },
       "eligibility": {
@@ -656,12 +916,11 @@
           "pessoa_fisica"
         ],
         "geography": [
-          "BA"
+          "PR"
         ]
       },
       "themes": [
-        "empreendedorismo",
-        "cultura"
+        "empreendedorismo"
       ],
       "funding": {
         "program_budget": null
@@ -669,8 +928,8 @@
       "documents": [
         {
           "title": "Diário oficial (texto)",
-          "url": "https://data.queridodiario.ok.org.br/2915601/2026-11-27/0ed3ad1e698b20809bc777a7a4208aaa459b31a3.txt",
-          "published": "2026-11-27"
+          "url": "https://data.queridodiario.ok.org.br/4104204/2026-12-04/6a82f07ffdee3b6e31150cea64da1e3b2a8a4b56.txt",
+          "published": "2026-12-04"
         }
       ],
       "changes": [],
@@ -683,19 +942,19 @@
       }
     },
     {
-      "id": "querido-diario-f5965293d63e",
+      "id": "querido-diario-1ad7a9b6e2bb",
       "source": {
         "id": "querido-diario",
         "name": "Querido Diário · Diários oficiais municipais (inovação)",
         "official": true,
-        "url": "https://data.queridodiario.ok.org.br/3118601/2026-11-24/b1b1ce384b715c628761d5e088c1777ef9163e72.pdf",
-        "checked_at": "2026-11-29T19:13:00+00:00",
+        "url": "https://data.queridodiario.ok.org.br/4311809/2026-12-04/87038e4a9ad30aea84aa0f0acd806ea3d8ab301c.pdf",
+        "checked_at": "2026-12-06T20:32:17+00:00",
         "stale": false
       },
       "external_id": null,
-      "title": "Contagem/MG – OFICIAL DE CONTAGEM - DOC.\" Para outras informações, acesse www.contagem.mg.gov.br. Contagem, 24 de novembro de 2026 Página 11 de 81 Diário Oficial de Contagem",
-      "description": "OFICIAL DE CONTAGEM - DOC.\" Para outras informações, acesse www.contagem.mg.gov.br. Contagem, 24 de novembro de 2026 Página 11 de 81 Diário Oficial de Contagem - Edição 6417 79º 592268 Lucas Henrique Da Silva Castro Lucas Castro Eldorado 90 Não Ampla Concor- rência R$ 4.500,00 Edital De Chamamento Público PNAB Nº 003/2026 – BOLSAS CULTURAIS CONTAGEM Habilitados Categoria Bolsas de Pesquisa Classificação Inscrição Proponente Proposta Nota Deseja concorrer as Cotas? Critérios de classificação Valor 6º 597737 Amanda Virginia Silva Direito, Cultura e Patrimônio Qui- lombola 92 Pessoa Negra",
-      "funder": "Prefeitura de Contagem",
+      "title": "Marau/RS – Editais Editais PREFEITURA MUNICIPAL DE MARAU DIVULGAÇÃO DA RELAÇÃO FINAL E CLASSIFICAÇÃO DOS PLANOS DE NEGÓCIO HABILITADOS DE ACORDO COM O EDITAL 03/2026 DA S",
+      "description": "Editais Editais PREFEITURA MUNICIPAL DE MARAU DIVULGAÇÃO DA RELAÇÃO FINAL E CLASSIFICAÇÃO DOS PLANOS DE NEGÓCIO HABILITADOS DE ACORDO COM O EDITAL 03/2026 DA SECRETARIA MUNICIPAL DE INOVAÇÃO, TRABALHO E DESENVOLVIMENTO ECONÔMICO O Município de Marau comunica aos interessados que, de acordo com o EDITAL DE CHAMAMENTO PÚBLICO 04/2026 para seleção de Planos de Negócios destinados à instalação de Empreendimentos de Comércio, Serviço ou Indústria em lotes localizados no Município de Marau e conforme estabelecido no referido edital publicado dia 28 de",
+      "funder": "Prefeitura de Marau",
       "instrument": {
         "type": "outros",
         "repayable": false
@@ -703,7 +962,7 @@
       "channel": "chamada_publica",
       "status": "unknown",
       "dates": {
-        "published": "2026-11-24",
+        "published": "2026-12-04",
         "deadline": null
       },
       "eligibility": {
@@ -713,20 +972,18 @@
           "pessoa_fisica"
         ],
         "geography": [
-          "MG"
+          "RS"
         ]
       },
-      "themes": [
-        "cultura"
-      ],
+      "themes": [],
       "funding": {
         "program_budget": null
       },
       "documents": [
         {
           "title": "Diário oficial (texto)",
-          "url": "https://data.queridodiario.ok.org.br/3118601/2026-11-24/b1b1ce384b715c628761d5e088c1777ef9163e72.txt",
-          "published": "2026-11-24"
+          "url": "https://data.queridodiario.ok.org.br/4311809/2026-12-04/87038e4a9ad30aea84aa0f0acd806ea3d8ab301c.txt",
+          "published": "2026-12-04"
         }
       ],
       "changes": [],

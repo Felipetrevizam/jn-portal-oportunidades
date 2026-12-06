@@ -4,7 +4,7 @@
     "name": "FAPESQ-PB",
     "url": "https://fapesq.rpp.br/"
   },
-  "checked_at": "2026-11-29T19:11:37+00:00",
+  "checked_at": "2026-12-06T20:31:41+00:00",
   "status": "healthy",
   "error": null,
   "opportunities": [
@@ -15,7 +15,7 @@
         "name": "FAPESQ-PB",
         "official": true,
         "url": "https://fapesq.rpp.br/editais/editais-2025/27-06-25-resultado-parcial-apos-recursos-edital-02_2025-ppsus-programa-pesquisa-para-o-sus_-gestao-compartilhada-em-saude-docx.pdf",
-        "checked_at": "2026-11-29T19:11:37+00:00",
+        "checked_at": "2026-12-06T20:31:41+00:00",
         "stale": false
       },
       "external_id": "2-2025",
@@ -103,7 +103,7 @@
         "name": "FAPESQ-PB",
         "official": true,
         "url": "https://fapesq.rpp.br/editais/2026/edital-no-72-2026-selecao-de-equipes-para-o-circuito-game-dev-quest-3deg-edicao-desenvolvimento-de-jogos-digitais",
-        "checked_at": "2026-11-29T19:11:37+00:00",
+        "checked_at": "2026-12-06T20:31:41+00:00",
         "stale": false
       },
       "external_id": "72-2026",
@@ -156,7 +156,7 @@
         "name": "FAPESQ-PB",
         "official": true,
         "url": "https://fapesq.rpp.br/editais/2026/edital-no-71-2026-apoio-a-organizacao-e-realizacao-de-eventos-cientificos-tecnologicos-e-de-inovacao",
-        "checked_at": "2026-11-29T19:11:37+00:00",
+        "checked_at": "2026-12-06T20:31:41+00:00",
         "stale": false
       },
       "external_id": "71-2026",
@@ -164,13 +164,13 @@
       "description": null,
       "funder": "FAPESQ-PB",
       "instrument": {
-        "type": "outros",
+        "type": "bolsa",
         "repayable": false
       },
       "channel": "chamada_publica",
       "status": "closed",
       "dates": {
-        "published": null,
+        "published": "2026-10-23",
         "deadline": "2026-11-26"
       },
       "eligibility": {
@@ -194,6 +194,11 @@
           "title": "Página do edital",
           "url": "https://fapesq.rpp.br/editais/2026/edital-no-71-2026-apoio-a-organizacao-e-realizacao-de-eventos-cientificos-tecnologicos-e-de-inovacao",
           "published": null
+        },
+        {
+          "title": "EDITAL Nº 71/2026 - APOIO À ORGANIZAÇÃO E REALIZAÇÃO DE EVENTOS CIENTÍFICOS, TECNOLÓGICOS E DE INOVAÇÃO",
+          "url": "https://fapesq.rpp.br/editais/editais-2026/23_10_26-edital-no-71-2026-apoio-a-organizacao-e-realizacao-de-eventos.pdf",
+          "published": null
         }
       ],
       "changes": [],
@@ -203,7 +208,10 @@
         "ponte_score": 0,
         "portfolio_tags": [],
         "matches": []
-      }
+      },
+      "partners": [
+        "SECTIES"
+      ]
     },
     {
       "id": "fapesq-33-2026",
@@ -212,7 +220,7 @@
         "name": "FAPESQ-PB",
         "official": true,
         "url": "https://fapesq.rpp.br/editais/2026/edital-no-33-2026-selecao-de-equipes-para-o-programa-celso-furtado-de-inovacao-educacional-e-desenvolvimento-regional-no-sistema-prisional",
-        "checked_at": "2026-11-29T19:11:37+00:00",
+        "checked_at": "2026-12-06T20:31:41+00:00",
         "stale": false
       },
       "external_id": "33-2026",

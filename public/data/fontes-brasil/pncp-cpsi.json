@@ -4,8 +4,1874 @@
     "name": "PNCP · Contratação de solução inovadora (CPSI) e encomenda tecnológica",
     "url": "https://pncp.gov.br/app/editais?q=%22solu%C3%A7%C3%A3o%20inovadora%22&status=recebendo_proposta"
   },
-  "checked_at": "2026-11-29T19:12:19+00:00",
-  "status": "error",
-  "error": "RemoteDisconnected: Remote end closed connection without response",
-  "opportunities": []
+  "checked_at": "2026-12-06T20:32:01+00:00",
+  "status": "healthy",
+  "error": null,
+  "opportunities": [
+    {
+      "id": "pncp-cpsi-13908702000110-1-000219-2026",
+      "source": {
+        "id": "pncp-cpsi",
+        "name": "PNCP · Contratação de solução inovadora (CPSI) e encomenda tecnológica",
+        "official": true,
+        "url": "https://pncp.gov.br/app/editais/13908702000110/2026/219",
+        "checked_at": "2026-12-06T20:32:01+00:00",
+        "stale": false
+      },
+      "external_id": "13908702000110-1-000219/2026",
+      "title": "MUNICIPIO DE CAMPO FORMOSO: Edital nº PE045/2026 – Contratação de empresa especializada para disponibilização, implantação, licenciamento ou cessão de direito de uso, suporte, manutenção e atualização de solução tecnológica integrada destinada à modernização da gestão pública municipal.",
+      "description": "Contratação de empresa especializada para disponibilização, implantação, licenciamento ou cessão de direito de uso, suporte, manutenção e atualização de solução tecnológica integrada destinada à modernização da gestão pública municipal.",
+      "funder": "MUNICIPIO DE CAMPO FORMOSO",
+      "instrument": {
+        "type": "contratacao_pdi",
+        "repayable": false
+      },
+      "channel": "chamada_publica",
+      "status": "open",
+      "dates": {
+        "published": "2026-12-03",
+        "deadline": "2026-12-21"
+      },
+      "eligibility": {
+        "organization_types": [
+          "startup",
+          "empresa"
+        ],
+        "geography": [
+          "BA"
+        ]
+      },
+      "themes": [],
+      "funding": {
+        "program_budget": null
+      },
+      "documents": [],
+      "changes": [],
+      "change_status": "baseline",
+      "matching": {
+        "eligible": false,
+        "ponte_score": 0,
+        "portfolio_tags": [],
+        "matches": []
+      }
+    },
+    {
+      "id": "pncp-cpsi-13891536000196-1-000031-2026",
+      "source": {
+        "id": "pncp-cpsi",
+        "name": "PNCP · Contratação de solução inovadora (CPSI) e encomenda tecnológica",
+        "official": true,
+        "url": "https://pncp.gov.br/app/editais/13891536000196/2026/31",
+        "checked_at": "2026-12-06T20:32:01+00:00",
+        "stale": false
+      },
+      "external_id": "13891536000196-1-000031/2026",
+      "title": "MUNICIPIO DE AMERICA DOURADA: Edital nº 021/2026/2026 – CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA A IMPLANTAÇÃO DE SOFTWARE VOLTADO À GESTÃO EFICIENTE DAS CONTRATAÇÕES PÚBLICAS, POR MEIO DA LOCAÇÃO DE SISTEMA CUSTOMIZÁVEL, QUE ATENDA ÀS NECESSIDADES DA PREFEITURA MUNICIPAL DE AMÉRICA DOURADA/BA.",
+      "description": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA A IMPLANTAÇÃO DE SOFTWARE VOLTADO À GESTÃO EFICIENTE DAS CONTRATAÇÕES PÚBLICAS, POR MEIO DA LOCAÇÃO DE SISTEMA CUSTOMIZÁVEL, QUE ATENDA ÀS NECESSIDADES DA PREFEITURA MUNICIPAL DE AMÉRICA DOURADA/BA.",
+      "funder": "MUNICIPIO DE AMERICA DOURADA",
+      "instrument": {
+        "type": "contratacao_pdi",
+        "repayable": false
+      },
+      "channel": "chamada_publica",
+      "status": "open",
+      "dates": {
+        "published": "2026-11-30",
+        "deadline": "2026-12-14"
+      },
+      "eligibility": {
+        "organization_types": [
+          "startup",
+          "empresa"
+        ],
+        "geography": [
+          "BA"
+        ]
+      },
+      "themes": [],
+      "funding": {
+        "program_budget": null
+      },
+      "documents": [],
+      "changes": [],
+      "change_status": "baseline",
+      "matching": {
+        "eligible": false,
+        "ponte_score": 0,
+        "portfolio_tags": [],
+        "matches": []
+      }
+    },
+    {
+      "id": "pncp-cpsi-76995414000160-1-000243-2026",
+      "source": {
+        "id": "pncp-cpsi",
+        "name": "PNCP · Contratação de solução inovadora (CPSI) e encomenda tecnológica",
+        "official": true,
+        "url": "https://pncp.gov.br/app/editais/76995414000160/2026/243",
+        "checked_at": "2026-12-06T20:32:01+00:00",
+        "stale": false
+      },
+      "external_id": "76995414000160-1-000243/2026",
+      "title": "MUNICIPIO DE CHOPINZINHO: Edital nº 40/2026 – Registro de Preços, por um período de 1 ano, podendo ser prorrogado por igual período, para futura e eventual aquisição e instalação de postes metálicos e demais estruturas de sustentação destinadas à implantação dos equipamentos que integram a solução d",
+      "description": "Registro de Preços, por um período de 1 ano, podendo ser prorrogado por igual período, para futura e eventual aquisição e instalação de postes metálicos e demais estruturas de sustentação destinadas à implantação dos equipamentos que integram a solução de videomonitoramento do Município de Chopinzinho/PR, decorrente do Contrato Público para Solução Inovadora – CPSI, compreendendo o fornecimento, transporte, montagem, fixação/chumbamento e demais serviços necessários à completa instalação das est",
+      "funder": "MUNICIPIO DE CHOPINZINHO",
+      "instrument": {
+        "type": "contratacao_pdi",
+        "repayable": false
+      },
+      "channel": "chamada_publica",
+      "status": "open",
+      "dates": {
+        "published": "2026-11-25",
+        "deadline": "2026-12-11"
+      },
+      "eligibility": {
+        "organization_types": [
+          "startup",
+          "empresa"
+        ],
+        "geography": [
+          "PR"
+        ]
+      },
+      "themes": [],
+      "funding": {
+        "program_budget": null
+      },
+      "documents": [],
+      "changes": [],
+      "change_status": "baseline",
+      "matching": {
+        "eligible": false,
+        "ponte_score": 0,
+        "portfolio_tags": [],
+        "matches": []
+      }
+    },
+    {
+      "id": "pncp-cpsi-06553556000191-1-000023-2026",
+      "source": {
+        "id": "pncp-cpsi",
+        "name": "PNCP · Contratação de solução inovadora (CPSI) e encomenda tecnológica",
+        "official": true,
+        "url": "https://pncp.gov.br/app/editais/06553556000191/2026/23",
+        "checked_at": "2026-12-06T20:32:01+00:00",
+        "stale": false
+      },
+      "external_id": "06553556000191-1-000023/2026",
+      "title": "SECRETARIA DA FAZENDA DO ESTADO DO PIAUI: Edital nº 19/2026 – Licitação especial para celebração de Contrato(s) Público(s) de Solução Inovadora – CPSI para contratação de pessoa física ou jurídica, isoladamente ou em consórcio de até 2 (duas) empresas para o desafio, para a prestação de serviços de",
+      "description": "Licitação especial para celebração de Contrato(s) Público(s) de Solução Inovadora – CPSI para contratação de pessoa física ou jurídica, isoladamente ou em consórcio de até 2 (duas) empresas para o desafio, para a prestação de serviços de desenvolvimento e qualificação tecnológica voltados a comprovar a aplicação de solução inovadora na resolução do desafio públicos distintos da SEFAZ-PI.",
+      "funder": "SECRETARIA DA FAZENDA DO ESTADO DO PIAUI",
+      "instrument": {
+        "type": "contratacao_pdi",
+        "repayable": false
+      },
+      "channel": "chamada_publica",
+      "status": "open",
+      "dates": {
+        "published": "2026-09-25",
+        "deadline": "2026-12-23"
+      },
+      "eligibility": {
+        "organization_types": [
+          "startup",
+          "empresa"
+        ],
+        "geography": [
+          "PI"
+        ]
+      },
+      "themes": [],
+      "funding": {
+        "program_budget": null
+      },
+      "documents": [],
+      "changes": [],
+      "change_status": "baseline",
+      "matching": {
+        "eligible": false,
+        "ponte_score": 0,
+        "portfolio_tags": [],
+        "matches": []
+      }
+    },
+    {
+      "id": "pncp-cpsi-15131560000152-1-000086-2026",
+      "source": {
+        "id": "pncp-cpsi",
+        "name": "PNCP · Contratação de solução inovadora (CPSI) e encomenda tecnológica",
+        "official": true,
+        "url": "https://pncp.gov.br/app/editais/15131560000152/2026/86",
+        "checked_at": "2026-12-06T20:32:01+00:00",
+        "stale": false
+      },
+      "external_id": "15131560000152-1-000086/2026",
+      "title": "CONSELHO DE ARQUITETURA E URBANISMO DE SAO PAULO (CAU-SP): Edital de Chamamento Público nº 191/2026 – Contratação de soluções inovadoras, por meio de Contrato Público para Solução Inovadora (CPSI), com execução de Provas de Conceito (PoC), destinadas à validação de abordagens tecnológicas para apoio",
+      "description": "Contratação de soluções inovadoras, por meio de Contrato Público para Solução Inovadora (CPSI), com execução de Provas de Conceito (PoC), destinadas à validação de abordagens tecnológicas para apoio às atividades de fiscalização profissional do CAU/SP. As soluções deverão contemplar os desafios relacionados à identificação de possíveis irregularidades em ambientes digitais e à organização e análise de informações para apoio à tomada de decisão institucional.",
+      "funder": "CONSELHO DE ARQUITETURA E URBANISMO DE SAO PAULO (CAU-SP)",
+      "instrument": {
+        "type": "contratacao_pdi",
+        "repayable": false
+      },
+      "channel": "chamada_publica",
+      "status": "open",
+      "dates": {
+        "published": "2026-11-09",
+        "deadline": "2027-01-05"
+      },
+      "eligibility": {
+        "organization_types": [
+          "startup",
+          "empresa"
+        ],
+        "geography": [
+          "SP"
+        ]
+      },
+      "themes": [],
+      "funding": {
+        "program_budget": null
+      },
+      "documents": [],
+      "changes": [],
+      "change_status": "baseline",
+      "matching": {
+        "eligible": false,
+        "ponte_score": 0,
+        "portfolio_tags": [],
+        "matches": []
+      }
+    },
+    {
+      "id": "pncp-cpsi-46248837000155-1-004358-2026",
+      "source": {
+        "id": "pncp-cpsi",
+        "name": "PNCP · Contratação de solução inovadora (CPSI) e encomenda tecnológica",
+        "official": true,
+        "url": "https://pncp.gov.br/app/editais/46248837000155/2026/4358",
+        "checked_at": "2026-12-06T20:32:01+00:00",
+        "stale": false
+      },
+      "external_id": "46248837000155-1-004358/2026",
+      "title": "MUNICIPIO DE VARGEM GRANDE DO SUL: Edital nº 152/2026 – [Portal de Compras Públicas] - Registro de Preços para aquisições de medicamentos para atender as diversas demandas do departamento municipal de Saúde e Medicina Preventiva, com fornecimento parcelado pelo período de 12 meses",
+      "description": "[Portal de Compras Públicas] - Registro de Preços para aquisições de medicamentos para atender as diversas demandas do departamento municipal de Saúde e Medicina Preventiva, com fornecimento parcelado pelo período de 12 meses",
+      "funder": "MUNICIPIO DE VARGEM GRANDE DO SUL",
+      "instrument": {
+        "type": "contratacao_pdi",
+        "repayable": false
+      },
+      "channel": "chamada_publica",
+      "status": "open",
+      "dates": {
+        "published": "2026-12-04",
+        "deadline": "2026-12-17"
+      },
+      "eligibility": {
+        "organization_types": [
+          "startup",
+          "empresa"
+        ],
+        "geography": [
+          "SP"
+        ]
+      },
+      "themes": [
+        "saude"
+      ],
+      "funding": {
+        "program_budget": null
+      },
+      "documents": [],
+      "changes": [],
+      "change_status": "baseline",
+      "matching": {
+        "eligible": false,
+        "ponte_score": 0,
+        "portfolio_tags": [],
+        "matches": []
+      }
+    },
+    {
+      "id": "pncp-cpsi-07356999000155-1-000062-2026",
+      "source": {
+        "id": "pncp-cpsi",
+        "name": "PNCP · Contratação de solução inovadora (CPSI) e encomenda tecnológica",
+        "official": true,
+        "url": "https://pncp.gov.br/app/editais/07356999000155/2026/62",
+        "checked_at": "2026-12-06T20:32:01+00:00",
+        "stale": false
+      },
+      "external_id": "07356999000155-1-000062/2026",
+      "title": "CONSORCIO INTERMUNICIPAL DE ESPECIALIDADES: Edital nº 015/2026 – [Portal de Compras Públicas] - REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL AQUISIÇÃO DE MATERIAIS DE CONSUMO HOSPITALAR E AMBULATORIAL, DESTINADOS AO ATENDIMENTO DAS DEMANDAS DO CONSÓRCIO INTERMUNICIPAL DE ESPECIALIDADES – CIESP E DOS MU",
+      "description": "[Portal de Compras Públicas] - REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL AQUISIÇÃO DE MATERIAIS DE CONSUMO HOSPITALAR E AMBULATORIAL, DESTINADOS AO ATENDIMENTO DAS DEMANDAS DO CONSÓRCIO INTERMUNICIPAL DE ESPECIALIDADES – CIESP E DOS MUNICÍPIOS CONSORCIADOS PARTICIPANTES.",
+      "funder": "CONSORCIO INTERMUNICIPAL DE ESPECIALIDADES",
+      "instrument": {
+        "type": "contratacao_pdi",
+        "repayable": false
+      },
+      "channel": "chamada_publica",
+      "status": "open",
+      "dates": {
+        "published": "2026-11-23",
+        "deadline": "2026-12-07"
+      },
+      "eligibility": {
+        "organization_types": [
+          "startup",
+          "empresa"
+        ],
+        "geography": [
+          "MG"
+        ]
+      },
+      "themes": [],
+      "funding": {
+        "program_budget": null
+      },
+      "documents": [],
+      "changes": [],
+      "change_status": "baseline",
+      "matching": {
+        "eligible": false,
+        "ponte_score": 0,
+        "portfolio_tags": [],
+        "matches": []
+      }
+    },
+    {
+      "id": "pncp-cpsi-21161690000130-1-000017-2026",
+      "source": {
+        "id": "pncp-cpsi",
+        "name": "PNCP · Contratação de solução inovadora (CPSI) e encomenda tecnológica",
+        "official": true,
+        "url": "https://pncp.gov.br/app/editais/21161690000130/2026/17",
+        "checked_at": "2026-12-06T20:32:01+00:00",
+        "stale": false
+      },
+      "external_id": "21161690000130-1-000017/2026",
+      "title": "SERVICO AUTONOMO DE AGUA ESGOTO: Edital nº 000008/2026 – CONTRATAÇÃO DE ME, EPP OU EQUIPARADA PARA FORNECIMENTO DE GÊNEROS ALIMENTÍCIOS, MATERIAIS DE LIMPEZA EM GERAL E UTENSÍLIOS DOMÉSTICOS.",
+      "description": "CONTRATAÇÃO DE ME, EPP OU EQUIPARADA PARA FORNECIMENTO DE GÊNEROS ALIMENTÍCIOS, MATERIAIS DE LIMPEZA EM GERAL E UTENSÍLIOS DOMÉSTICOS.",
+      "funder": "SERVICO AUTONOMO DE AGUA ESGOTO",
+      "instrument": {
+        "type": "contratacao_pdi",
+        "repayable": false
+      },
+      "channel": "chamada_publica",
+      "status": "open",
+      "dates": {
+        "published": "2026-12-04",
+        "deadline": "2026-12-17"
+      },
+      "eligibility": {
+        "organization_types": [
+          "startup",
+          "empresa"
+        ],
+        "geography": [
+          "MG"
+        ]
+      },
+      "themes": [],
+      "funding": {
+        "program_budget": null
+      },
+      "documents": [],
+      "changes": [],
+      "change_status": "baseline",
+      "matching": {
+        "eligible": false,
+        "ponte_score": 0,
+        "portfolio_tags": [],
+        "matches": []
+      }
+    },
+    {
+      "id": "pncp-cpsi-17724162000175-1-000040-2026",
+      "source": {
+        "id": "pncp-cpsi",
+        "name": "PNCP · Contratação de solução inovadora (CPSI) e encomenda tecnológica",
+        "official": true,
+        "url": "https://pncp.gov.br/app/editais/17724162000175/2026/40",
+        "checked_at": "2026-12-06T20:32:01+00:00",
+        "stale": false
+      },
+      "external_id": "17724162000175-1-000040/2026",
+      "title": "MUNICIPIO DE MARIPA DE MINAS: Edital nº 012/2026 – Aquisição de materiais para a reforma das instalações elétricas da Escola Municipal “Antônio Ferreira Martins”, situada na Rua Domingos Antônio de Oliveira, nº.49, Centro, Maripá de Minas/MG., conforme solicitado pela Secretaria Municipal de Obras,",
+      "description": "Aquisição de materiais para a reforma das instalações elétricas da Escola Municipal “Antônio Ferreira Martins”, situada na Rua Domingos Antônio de Oliveira, nº.49, Centro, Maripá de Minas/MG., conforme solicitado pela Secretaria Municipal de Obras, Agricultura, Meio Ambiente e Limpeza Urbana.",
+      "funder": "MUNICIPIO DE MARIPA DE MINAS",
+      "instrument": {
+        "type": "contratacao_pdi",
+        "repayable": false
+      },
+      "channel": "chamada_publica",
+      "status": "open",
+      "dates": {
+        "published": "2026-12-04",
+        "deadline": "2026-12-18"
+      },
+      "eligibility": {
+        "organization_types": [
+          "startup",
+          "empresa"
+        ],
+        "geography": [
+          "MG"
+        ]
+      },
+      "themes": [
+        "sustentabilidade",
+        "cultura",
+        "educacao"
+      ],
+      "funding": {
+        "program_budget": null
+      },
+      "documents": [],
+      "changes": [],
+      "change_status": "baseline",
+      "matching": {
+        "eligible": false,
+        "ponte_score": 0,
+        "portfolio_tags": [],
+        "matches": []
+      }
+    },
+    {
+      "id": "pncp-cpsi-14774877000144-1-000008-2026",
+      "source": {
+        "id": "pncp-cpsi",
+        "name": "PNCP · Contratação de solução inovadora (CPSI) e encomenda tecnológica",
+        "official": true,
+        "url": "https://pncp.gov.br/app/editais/14774877000144/2026/8",
+        "checked_at": "2026-12-06T20:32:01+00:00",
+        "stale": false
+      },
+      "external_id": "14774877000144-1-000008/2026",
+      "title": "FUNDO MUNICIPAL DE ASSISTENCIA SOCIAL - FMAS: Edital nº (1150) | 2-0/2026 – REGISTRO DE PREÇOS PARA FUTURA, EVENTUAL E PARCELADA AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS, MATERIAIS DE LIMPEZA E UTENSÍLIOS DOMÉSTICOS, PARA ATENDER AS DEMANDAS DA SECRETARIA MUNICIPAL DE ASSISTÊNCIA SOCIAL E CENTRO DE REFERÊN",
+      "description": "REGISTRO DE PREÇOS PARA FUTURA, EVENTUAL E PARCELADA AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS, MATERIAIS DE LIMPEZA E UTENSÍLIOS DOMÉSTICOS, PARA ATENDER AS DEMANDAS DA SECRETARIA MUNICIPAL DE ASSISTÊNCIA SOCIAL E CENTRO DE REFERÊNCIA DA ASSISTÊNCIA SOCIAL CRAS DE PEIXE – TO",
+      "funder": "FUNDO MUNICIPAL DE ASSISTENCIA SOCIAL - FMAS",
+      "instrument": {
+        "type": "contratacao_pdi",
+        "repayable": false
+      },
+      "channel": "chamada_publica",
+      "status": "open",
+      "dates": {
+        "published": "2026-12-04",
+        "deadline": "2026-12-14"
+      },
+      "eligibility": {
+        "organization_types": [
+          "startup",
+          "empresa"
+        ],
+        "geography": [
+          "TO"
+        ]
+      },
+      "themes": [],
+      "funding": {
+        "program_budget": null
+      },
+      "documents": [],
+      "changes": [],
+      "change_status": "baseline",
+      "matching": {
+        "eligible": false,
+        "ponte_score": 0,
+        "portfolio_tags": [],
+        "matches": []
+      }
+    },
+    {
+      "id": "pncp-cpsi-11211433000102-1-000038-2026",
+      "source": {
+        "id": "pncp-cpsi",
+        "name": "PNCP · Contratação de solução inovadora (CPSI) e encomenda tecnológica",
+        "official": true,
+        "url": "https://pncp.gov.br/app/editais/11211433000102/2026/38",
+        "checked_at": "2026-12-06T20:32:01+00:00",
+        "stale": false
+      },
+      "external_id": "11211433000102-1-000038/2026",
+      "title": "FUNDO MUNICIPAL DE SAUDE: Edital nº (26610) | 7-0/2026 – REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL AQUISIÇÃO DE MEDICAMENTOS FARMACOLÓGICOS E CORRELATOS A FIM DE ATENDER AS DEMANDAS EMERGENCIAIS DO MUNICÍPIO PARA O PERÍODO DE 12 MESES.",
+      "description": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL AQUISIÇÃO DE MEDICAMENTOS FARMACOLÓGICOS E CORRELATOS A FIM DE ATENDER AS DEMANDAS EMERGENCIAIS DO MUNICÍPIO PARA O PERÍODO DE 12 MESES.",
+      "funder": "FUNDO MUNICIPAL DE SAUDE",
+      "instrument": {
+        "type": "contratacao_pdi",
+        "repayable": false
+      },
+      "channel": "chamada_publica",
+      "status": "open",
+      "dates": {
+        "published": "2026-12-04",
+        "deadline": "2026-12-17"
+      },
+      "eligibility": {
+        "organization_types": [
+          "startup",
+          "empresa"
+        ],
+        "geography": [
+          "GO"
+        ]
+      },
+      "themes": [
+        "saude"
+      ],
+      "funding": {
+        "program_budget": null
+      },
+      "documents": [],
+      "changes": [],
+      "change_status": "baseline",
+      "matching": {
+        "eligible": false,
+        "ponte_score": 0,
+        "portfolio_tags": [],
+        "matches": []
+      }
+    },
+    {
+      "id": "pncp-cpsi-76235746000146-1-000067-2026",
+      "source": {
+        "id": "pncp-cpsi",
+        "name": "PNCP · Contratação de solução inovadora (CPSI) e encomenda tecnológica",
+        "official": true,
+        "url": "https://pncp.gov.br/app/editais/76235746000146/2026/67",
+        "checked_at": "2026-12-06T20:32:01+00:00",
+        "stale": false
+      },
+      "external_id": "76235746000146-1-000067/2026",
+      "title": "MUNICIPIO DE SANTA AMELIA: Edital nº 25/2026 – REGISTRO DE PREÇOS PARA AQUISIÇÃO DE MATERIAIS DE LIMPEZA, HIGIENE E CONSERVAÇÃO.",
+      "description": "REGISTRO DE PREÇOS PARA AQUISIÇÃO DE MATERIAIS DE LIMPEZA, HIGIENE E CONSERVAÇÃO.",
+      "funder": "MUNICIPIO DE SANTA AMELIA",
+      "instrument": {
+        "type": "contratacao_pdi",
+        "repayable": false
+      },
+      "channel": "chamada_publica",
+      "status": "open",
+      "dates": {
+        "published": "2026-12-04",
+        "deadline": "2026-12-18"
+      },
+      "eligibility": {
+        "organization_types": [
+          "startup",
+          "empresa"
+        ],
+        "geography": [
+          "PR"
+        ]
+      },
+      "themes": [],
+      "funding": {
+        "program_budget": null
+      },
+      "documents": [],
+      "changes": [],
+      "change_status": "baseline",
+      "matching": {
+        "eligible": false,
+        "ponte_score": 0,
+        "portfolio_tags": [],
+        "matches": []
+      }
+    },
+    {
+      "id": "pncp-cpsi-11315213000129-1-000045-2026",
+      "source": {
+        "id": "pncp-cpsi",
+        "name": "PNCP · Contratação de solução inovadora (CPSI) e encomenda tecnológica",
+        "official": true,
+        "url": "https://pncp.gov.br/app/editais/11315213000129/2026/45",
+        "checked_at": "2026-12-06T20:32:01+00:00",
+        "stale": false
+      },
+      "external_id": "11315213000129-1-000045/2026",
+      "title": "FUNDO MUNICIPAL DE SAUDE: Edital nº 33/2026 – REGISTRO DE PREÇOS PARA AQUISIÇÃO DE MATERIAIS DE LIMPEZA, HIGIENE, COPA, COZINHA E DESCARTÁVEIS, VISANDO ATENDER ÀS NECESSIDADES DA SECRETARIA MUNICIPAL DE SAÚDE",
+      "description": "REGISTRO DE PREÇOS PARA AQUISIÇÃO DE MATERIAIS DE LIMPEZA, HIGIENE, COPA, COZINHA E DESCARTÁVEIS, VISANDO ATENDER ÀS NECESSIDADES DA SECRETARIA MUNICIPAL DE SAÚDE",
+      "funder": "FUNDO MUNICIPAL DE SAUDE",
+      "instrument": {
+        "type": "contratacao_pdi",
+        "repayable": false
+      },
+      "channel": "chamada_publica",
+      "status": "open",
+      "dates": {
+        "published": "2026-12-03",
+        "deadline": "2026-12-11"
+      },
+      "eligibility": {
+        "organization_types": [
+          "startup",
+          "empresa"
+        ],
+        "geography": [
+          "GO"
+        ]
+      },
+      "themes": [
+        "saude"
+      ],
+      "funding": {
+        "program_budget": null
+      },
+      "documents": [],
+      "changes": [],
+      "change_status": "baseline",
+      "matching": {
+        "eligible": false,
+        "ponte_score": 0,
+        "portfolio_tags": [],
+        "matches": []
+      }
+    },
+    {
+      "id": "pncp-cpsi-06553564000138-1-000019-2024",
+      "source": {
+        "id": "pncp-cpsi",
+        "name": "PNCP · Contratação de solução inovadora (CPSI) e encomenda tecnológica",
+        "official": true,
+        "url": "https://pncp.gov.br/app/editais/06553564000138/2024/19",
+        "checked_at": "2026-12-06T20:32:01+00:00",
+        "stale": false
+      },
+      "external_id": "06553564000138-1-000019/2024",
+      "title": "PIAUI SECRETARIA DE SAUDE: Edital de Chamamento Público nº C0004/2024 – Aquisição de Medicamentos",
+      "description": "Aquisição de Medicamentos",
+      "funder": "PIAUI SECRETARIA DE SAUDE",
+      "instrument": {
+        "type": "contratacao_pdi",
+        "repayable": false
+      },
+      "channel": "chamada_publica",
+      "status": "open",
+      "dates": {
+        "published": "2025-03-13",
+        "deadline": "2028-09-30"
+      },
+      "eligibility": {
+        "organization_types": [
+          "startup",
+          "empresa"
+        ],
+        "geography": [
+          "PI"
+        ]
+      },
+      "themes": [],
+      "funding": {
+        "program_budget": null
+      },
+      "documents": [],
+      "changes": [],
+      "change_status": "baseline",
+      "matching": {
+        "eligible": false,
+        "ponte_score": 0,
+        "portfolio_tags": [],
+        "matches": []
+      }
+    },
+    {
+      "id": "pncp-cpsi-76206473000101-1-000260-2026",
+      "source": {
+        "id": "pncp-cpsi",
+        "name": "PNCP · Contratação de solução inovadora (CPSI) e encomenda tecnológica",
+        "official": true,
+        "url": "https://pncp.gov.br/app/editais/76206473000101/2026/260",
+        "checked_at": "2026-12-06T20:32:01+00:00",
+        "stale": false
+      },
+      "external_id": "76206473000101-1-000260/2026",
+      "title": "MUNICIPIO DE CEU AZUL: Edital nº PCE 88/2026 – Registro de preços de medicamentos para suprir às necessidades da população do Município usuárias do sistema único de saúde (SUS), medicamentos que constam na REMUME. (Relação Municipal de Medicamentos). A vigência do registro de preços será de 12 meses",
+      "description": "Registro de preços de medicamentos para suprir às necessidades da população do Município usuárias do sistema único de saúde (SUS), medicamentos que constam na REMUME. (Relação Municipal de Medicamentos). A vigência do registro de preços será de 12 meses.",
+      "funder": "MUNICIPIO DE CEU AZUL",
+      "instrument": {
+        "type": "contratacao_pdi",
+        "repayable": false
+      },
+      "channel": "chamada_publica",
+      "status": "open",
+      "dates": {
+        "published": "2026-12-03",
+        "deadline": "2026-12-18"
+      },
+      "eligibility": {
+        "organization_types": [
+          "startup",
+          "empresa"
+        ],
+        "geography": [
+          "PR"
+        ]
+      },
+      "themes": [
+        "saude"
+      ],
+      "funding": {
+        "program_budget": null
+      },
+      "documents": [],
+      "changes": [],
+      "change_status": "baseline",
+      "matching": {
+        "eligible": false,
+        "ponte_score": 0,
+        "portfolio_tags": [],
+        "matches": []
+      }
+    },
+    {
+      "id": "pncp-cpsi-13607346000102-1-000134-2026",
+      "source": {
+        "id": "pncp-cpsi",
+        "name": "PNCP · Contratação de solução inovadora (CPSI) e encomenda tecnológica",
+        "official": true,
+        "url": "https://pncp.gov.br/app/editais/13607346000102/2026/134",
+        "checked_at": "2026-12-06T20:32:01+00:00",
+        "stale": false
+      },
+      "external_id": "13607346000102-1-000134/2026",
+      "title": "MUNICIPIO DE ANGUERA: Edital nº 022/2026 – contratação de empresa especializada com fornecimento de medicamentos; insumos; materiais penso; fios cirúrgicos e soluções, para atender as necessidades da farmácia básica destinado a secretaria municipal de saúde do município de Anguera/Ba em conformidade",
+      "description": "contratação de empresa especializada com fornecimento de medicamentos; insumos; materiais penso; fios cirúrgicos e soluções, para atender as necessidades da farmácia básica destinado a secretaria municipal de saúde do município de Anguera/Ba em conformidade com o termo de referência que integra a este edital.",
+      "funder": "MUNICIPIO DE ANGUERA",
+      "instrument": {
+        "type": "contratacao_pdi",
+        "repayable": false
+      },
+      "channel": "chamada_publica",
+      "status": "open",
+      "dates": {
+        "published": "2026-12-02",
+        "deadline": "2026-12-16"
+      },
+      "eligibility": {
+        "organization_types": [
+          "startup",
+          "empresa"
+        ],
+        "geography": [
+          "BA"
+        ]
+      },
+      "themes": [
+        "saude"
+      ],
+      "funding": {
+        "program_budget": null
+      },
+      "documents": [],
+      "changes": [],
+      "change_status": "baseline",
+      "matching": {
+        "eligible": false,
+        "ponte_score": 0,
+        "portfolio_tags": [],
+        "matches": []
+      }
+    },
+    {
+      "id": "pncp-cpsi-10530745000116-1-000011-2026",
+      "source": {
+        "id": "pncp-cpsi",
+        "name": "PNCP · Contratação de solução inovadora (CPSI) e encomenda tecnológica",
+        "official": true,
+        "url": "https://pncp.gov.br/app/editais/10530745000116/2026/11",
+        "checked_at": "2026-12-06T20:32:01+00:00",
+        "stale": false
+      },
+      "external_id": "10530745000116-1-000011/2026",
+      "title": "FUNDO MUNICIPAL DE SAUDE: Edital nº 31/2026 – Registro de Preços para futura e eventual Aquisição de Medicamentos relacionados na LISTA DA ATENÇÃO DA FARMÁCIA BÁSICA, para atender as necessidades da população através da Secretaria Municipal de Saúde de Selvíria-MS",
+      "description": "Registro de Preços para futura e eventual Aquisição de Medicamentos relacionados na LISTA DA ATENÇÃO DA FARMÁCIA BÁSICA, para atender as necessidades da população através da Secretaria Municipal de Saúde de Selvíria-MS",
+      "funder": "FUNDO MUNICIPAL DE SAUDE",
+      "instrument": {
+        "type": "contratacao_pdi",
+        "repayable": false
+      },
+      "channel": "chamada_publica",
+      "status": "open",
+      "dates": {
+        "published": "2026-12-01",
+        "deadline": "2026-12-14"
+      },
+      "eligibility": {
+        "organization_types": [
+          "startup",
+          "empresa"
+        ],
+        "geography": [
+          "MS"
+        ]
+      },
+      "themes": [
+        "saude"
+      ],
+      "funding": {
+        "program_budget": null
+      },
+      "documents": [],
+      "changes": [],
+      "change_status": "baseline",
+      "matching": {
+        "eligible": false,
+        "ponte_score": 0,
+        "portfolio_tags": [],
+        "matches": []
+      }
+    },
+    {
+      "id": "pncp-cpsi-10465644000109-1-000189-2026",
+      "source": {
+        "id": "pncp-cpsi",
+        "name": "PNCP · Contratação de solução inovadora (CPSI) e encomenda tecnológica",
+        "official": true,
+        "url": "https://pncp.gov.br/app/editais/10465644000109/2026/189",
+        "checked_at": "2026-12-06T20:32:01+00:00",
+        "stale": false
+      },
+      "external_id": "10465644000109-1-000189/2026",
+      "title": "FUNDO MUNICIPAL DE SAUDE: Edital nº (6056) | 19-0/2026 – SOLICITAÇÃO DE ABERTURA DE PROCESSO LICITATÓRIO PARA AQUISIÇÃO DE MEDICAMENTOS UTILIZADOS NO MUNICÍPIO PELA ATENÇÃO BÁSICA ,HMGV E FARMÁCIA BÁSICA.",
+      "description": "SOLICITAÇÃO DE ABERTURA DE PROCESSO LICITATÓRIO PARA AQUISIÇÃO DE MEDICAMENTOS UTILIZADOS NO MUNICÍPIO PELA ATENÇÃO BÁSICA ,HMGV E FARMÁCIA BÁSICA.",
+      "funder": "FUNDO MUNICIPAL DE SAUDE",
+      "instrument": {
+        "type": "contratacao_pdi",
+        "repayable": false
+      },
+      "channel": "chamada_publica",
+      "status": "open",
+      "dates": {
+        "published": "2026-12-01",
+        "deadline": "2026-12-08"
+      },
+      "eligibility": {
+        "organization_types": [
+          "startup",
+          "empresa"
+        ],
+        "geography": [
+          "GO"
+        ]
+      },
+      "themes": [],
+      "funding": {
+        "program_budget": null
+      },
+      "documents": [],
+      "changes": [],
+      "change_status": "baseline",
+      "matching": {
+        "eligible": false,
+        "ponte_score": 0,
+        "portfolio_tags": [],
+        "matches": []
+      }
+    },
+    {
+      "id": "pncp-cpsi-78279981000145-1-000143-2026",
+      "source": {
+        "id": "pncp-cpsi",
+        "name": "PNCP · Contratação de solução inovadora (CPSI) e encomenda tecnológica",
+        "official": true,
+        "url": "https://pncp.gov.br/app/editais/78279981000145/2026/143",
+        "checked_at": "2026-12-06T20:32:01+00:00",
+        "stale": false
+      },
+      "external_id": "78279981000145-1-000143/2026",
+      "title": "MUNICIPIO DE CANTAGALO: Edital nº 50/2026 – REGISTRO DE PREÇOS PARA A AQUISIÇÃO DE MEDICAMENTOS DESTINADOS AO ABASTECIMENTO DA FARMÁCIA MUNICIPAL,",
+      "description": "REGISTRO DE PREÇOS PARA A AQUISIÇÃO DE MEDICAMENTOS DESTINADOS AO ABASTECIMENTO DA FARMÁCIA MUNICIPAL,",
+      "funder": "MUNICIPIO DE CANTAGALO",
+      "instrument": {
+        "type": "contratacao_pdi",
+        "repayable": false
+      },
+      "channel": "chamada_publica",
+      "status": "open",
+      "dates": {
+        "published": "2026-11-27",
+        "deadline": "2027-01-26"
+      },
+      "eligibility": {
+        "organization_types": [
+          "startup",
+          "empresa"
+        ],
+        "geography": [
+          "PR"
+        ]
+      },
+      "themes": [],
+      "funding": {
+        "program_budget": null
+      },
+      "documents": [],
+      "changes": [],
+      "change_status": "baseline",
+      "matching": {
+        "eligible": false,
+        "ponte_score": 0,
+        "portfolio_tags": [],
+        "matches": []
+      }
+    },
+    {
+      "id": "pncp-cpsi-17747940000141-1-000142-2026",
+      "source": {
+        "id": "pncp-cpsi",
+        "name": "PNCP · Contratação de solução inovadora (CPSI) e encomenda tecnológica",
+        "official": true,
+        "url": "https://pncp.gov.br/app/editais/17747940000141/2026/142",
+        "checked_at": "2026-12-06T20:32:01+00:00",
+        "stale": false
+      },
+      "external_id": "17747940000141-1-000142/2026",
+      "title": "MUNICIPIO DE ARACITABA: Edital nº 15/2026 – [Portal de Compras Públicas] - Aquisição de material de escritório para diversos setores da administração municipal",
+      "description": "[Portal de Compras Públicas] - Aquisição de material de escritório para diversos setores da administração municipal",
+      "funder": "MUNICIPIO DE ARACITABA",
+      "instrument": {
+        "type": "contratacao_pdi",
+        "repayable": false
+      },
+      "channel": "chamada_publica",
+      "status": "open",
+      "dates": {
+        "published": "2026-12-01",
+        "deadline": "2026-12-15"
+      },
+      "eligibility": {
+        "organization_types": [
+          "startup",
+          "empresa"
+        ],
+        "geography": [
+          "MG"
+        ]
+      },
+      "themes": [],
+      "funding": {
+        "program_budget": null
+      },
+      "documents": [],
+      "changes": [],
+      "change_status": "baseline",
+      "matching": {
+        "eligible": false,
+        "ponte_score": 0,
+        "portfolio_tags": [],
+        "matches": []
+      }
+    },
+    {
+      "id": "pncp-cpsi-11315213000129-1-000044-2026",
+      "source": {
+        "id": "pncp-cpsi",
+        "name": "PNCP · Contratação de solução inovadora (CPSI) e encomenda tecnológica",
+        "official": true,
+        "url": "https://pncp.gov.br/app/editais/11315213000129/2026/44",
+        "checked_at": "2026-12-06T20:32:01+00:00",
+        "stale": false
+      },
+      "external_id": "11315213000129-1-000044/2026",
+      "title": "FUNDO MUNICIPAL DE SAUDE: Edital nº 33/2026 – [LICITANET] - REGISTRO DE PREÇOS PARA AQUISIÇÃO DE MATERIAIS DE LIMPEZA, HIGIENE, COPA, COZINHA E DESCARTÁVEIS, VISANDO ATENDER ÀS NECESSIDADES DA SECRETARIA MUNICIPAL DE SAÚDE",
+      "description": "[LICITANET] - REGISTRO DE PREÇOS PARA AQUISIÇÃO DE MATERIAIS DE LIMPEZA, HIGIENE, COPA, COZINHA E DESCARTÁVEIS, VISANDO ATENDER ÀS NECESSIDADES DA SECRETARIA MUNICIPAL DE SAÚDE",
+      "funder": "FUNDO MUNICIPAL DE SAUDE",
+      "instrument": {
+        "type": "contratacao_pdi",
+        "repayable": false
+      },
+      "channel": "chamada_publica",
+      "status": "open",
+      "dates": {
+        "published": "2026-11-30",
+        "deadline": "2026-12-11"
+      },
+      "eligibility": {
+        "organization_types": [
+          "startup",
+          "empresa"
+        ],
+        "geography": [
+          "GO"
+        ]
+      },
+      "themes": [
+        "saude"
+      ],
+      "funding": {
+        "program_budget": null
+      },
+      "documents": [],
+      "changes": [],
+      "change_status": "baseline",
+      "matching": {
+        "eligible": false,
+        "ponte_score": 0,
+        "portfolio_tags": [],
+        "matches": []
+      }
+    },
+    {
+      "id": "pncp-cpsi-19493732000199-1-000138-2026",
+      "source": {
+        "id": "pncp-cpsi",
+        "name": "PNCP · Contratação de solução inovadora (CPSI) e encomenda tecnológica",
+        "official": true,
+        "url": "https://pncp.gov.br/app/editais/19493732000199/2026/138",
+        "checked_at": "2026-12-06T20:32:01+00:00",
+        "stale": false
+      },
+      "external_id": "19493732000199-1-000138/2026",
+      "title": "CONSORCIO INTERFEDERATIVO MINAS GERAIS - CIMINAS: Edital nº 075/2026 – [LICITANET] - AQUISIÇÃO DE EQUIPAMENTOS ELETROELETRÔNICOS, MATERIAIS PEDAGÓGICOS DE TECNOLOGIA ASSISTIVA E SERVIÇOS CORRELATOS EM ATENDIMENTO AOS ÓRGÃOS DEMANDANTES",
+      "description": "[LICITANET] - AQUISIÇÃO DE EQUIPAMENTOS ELETROELETRÔNICOS, MATERIAIS PEDAGÓGICOS DE TECNOLOGIA ASSISTIVA E SERVIÇOS CORRELATOS EM ATENDIMENTO AOS ÓRGÃOS DEMANDANTES",
+      "funder": "CONSORCIO INTERFEDERATIVO MINAS GERAIS - CIMINAS",
+      "instrument": {
+        "type": "contratacao_pdi",
+        "repayable": false
+      },
+      "channel": "chamada_publica",
+      "status": "open",
+      "dates": {
+        "published": "2026-11-30",
+        "deadline": "2026-12-15"
+      },
+      "eligibility": {
+        "organization_types": [
+          "startup",
+          "empresa"
+        ],
+        "geography": [
+          "MG"
+        ]
+      },
+      "themes": [],
+      "funding": {
+        "program_budget": null
+      },
+      "documents": [],
+      "changes": [],
+      "change_status": "baseline",
+      "matching": {
+        "eligible": false,
+        "ponte_score": 0,
+        "portfolio_tags": [],
+        "matches": []
+      }
+    },
+    {
+      "id": "pncp-cpsi-88594999000195-1-001870-2026",
+      "source": {
+        "id": "pncp-cpsi",
+        "name": "PNCP · Contratação de solução inovadora (CPSI) e encomenda tecnológica",
+        "official": true,
+        "url": "https://pncp.gov.br/app/editais/88594999000195/2026/1870",
+        "checked_at": "2026-12-06T20:32:01+00:00",
+        "stale": false
+      },
+      "external_id": "88594999000195-1-001870/2026",
+      "title": "MUNICIPIO DE GARIBALDI: Edital nº 35/2026 – PRESTAÇÃO DE SERVIÇOS",
+      "description": "PRESTAÇÃO DE SERVIÇOS",
+      "funder": "MUNICIPIO DE GARIBALDI",
+      "instrument": {
+        "type": "contratacao_pdi",
+        "repayable": false
+      },
+      "channel": "chamada_publica",
+      "status": "open",
+      "dates": {
+        "published": "2026-11-27",
+        "deadline": "2026-12-15"
+      },
+      "eligibility": {
+        "organization_types": [
+          "startup",
+          "empresa"
+        ],
+        "geography": [
+          "RS"
+        ]
+      },
+      "themes": [],
+      "funding": {
+        "program_budget": null
+      },
+      "documents": [],
+      "changes": [],
+      "change_status": "baseline",
+      "matching": {
+        "eligible": false,
+        "ponte_score": 0,
+        "portfolio_tags": [],
+        "matches": []
+      }
+    },
+    {
+      "id": "pncp-cpsi-78279981000145-1-000144-2026",
+      "source": {
+        "id": "pncp-cpsi",
+        "name": "PNCP · Contratação de solução inovadora (CPSI) e encomenda tecnológica",
+        "official": true,
+        "url": "https://pncp.gov.br/app/editais/78279981000145/2026/144",
+        "checked_at": "2026-12-06T20:32:01+00:00",
+        "stale": false
+      },
+      "external_id": "78279981000145-1-000144/2026",
+      "title": "MUNICIPIO DE CANTAGALO: Edital nº 50/2026 – REGISTRO DE PREÇOS PARA A AQUISIÇÃO DE MEDICAMENTOS DESTINADOS AO ABASTECIMENTO DA FARMÁCIA MUNICIPAL",
+      "description": "REGISTRO DE PREÇOS PARA A AQUISIÇÃO DE MEDICAMENTOS DESTINADOS AO ABASTECIMENTO DA FARMÁCIA MUNICIPAL",
+      "funder": "MUNICIPIO DE CANTAGALO",
+      "instrument": {
+        "type": "contratacao_pdi",
+        "repayable": false
+      },
+      "channel": "chamada_publica",
+      "status": "open",
+      "dates": {
+        "published": "2026-11-27",
+        "deadline": "2026-12-14"
+      },
+      "eligibility": {
+        "organization_types": [
+          "startup",
+          "empresa"
+        ],
+        "geography": [
+          "PR"
+        ]
+      },
+      "themes": [],
+      "funding": {
+        "program_budget": null
+      },
+      "documents": [],
+      "changes": [],
+      "change_status": "baseline",
+      "matching": {
+        "eligible": false,
+        "ponte_score": 0,
+        "portfolio_tags": [],
+        "matches": []
+      }
+    },
+    {
+      "id": "pncp-cpsi-88594999000195-1-001871-2026",
+      "source": {
+        "id": "pncp-cpsi",
+        "name": "PNCP · Contratação de solução inovadora (CPSI) e encomenda tecnológica",
+        "official": true,
+        "url": "https://pncp.gov.br/app/editais/88594999000195/2026/1871",
+        "checked_at": "2026-12-06T20:32:01+00:00",
+        "stale": false
+      },
+      "external_id": "88594999000195-1-001871/2026",
+      "title": "MUNICIPIO DE GARIBALDI: Edital nº 0035/2026 – CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PAVIMENTAÇÃO ASFÁLTICA SOBRE PARALELEPÍPEDO NA RUA ADAMO FACHIN, NO BAIRRO TAMANDARÉ, NO MUNICÍPIO DE GARIBALDI.",
+      "description": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PAVIMENTAÇÃO ASFÁLTICA SOBRE PARALELEPÍPEDO NA RUA ADAMO FACHIN, NO BAIRRO TAMANDARÉ, NO MUNICÍPIO DE GARIBALDI.",
+      "funder": "MUNICIPIO DE GARIBALDI",
+      "instrument": {
+        "type": "contratacao_pdi",
+        "repayable": false
+      },
+      "channel": "chamada_publica",
+      "status": "open",
+      "dates": {
+        "published": "2026-11-27",
+        "deadline": "2026-12-15"
+      },
+      "eligibility": {
+        "organization_types": [
+          "startup",
+          "empresa"
+        ],
+        "geography": [
+          "RS"
+        ]
+      },
+      "themes": [],
+      "funding": {
+        "program_budget": null
+      },
+      "documents": [],
+      "changes": [],
+      "change_status": "baseline",
+      "matching": {
+        "eligible": false,
+        "ponte_score": 0,
+        "portfolio_tags": [],
+        "matches": []
+      }
+    },
+    {
+      "id": "pncp-cpsi-60265576000102-1-000064-2026",
+      "source": {
+        "id": "pncp-cpsi",
+        "name": "PNCP · Contratação de solução inovadora (CPSI) e encomenda tecnológica",
+        "official": true,
+        "url": "https://pncp.gov.br/app/editais/60265576000102/2026/64",
+        "checked_at": "2026-12-06T20:32:01+00:00",
+        "stale": false
+      },
+      "external_id": "60265576000102-1-000064/2026",
+      "title": "TRIBUNAL DE JUSTICA MILITAR DO ESTADO DE SAO PAULO: Aviso de Contratação Direta nº 64/2026 – Aquisição de medicamentos",
+      "description": "Aquisição de medicamentos",
+      "funder": "TRIBUNAL DE JUSTICA MILITAR DO ESTADO DE SAO PAULO",
+      "instrument": {
+        "type": "contratacao_pdi",
+        "repayable": false
+      },
+      "channel": "chamada_publica",
+      "status": "open",
+      "dates": {
+        "published": "2026-11-27",
+        "deadline": "2026-12-09"
+      },
+      "eligibility": {
+        "organization_types": [
+          "startup",
+          "empresa"
+        ],
+        "geography": [
+          "SP"
+        ]
+      },
+      "themes": [],
+      "funding": {
+        "program_budget": null
+      },
+      "documents": [],
+      "changes": [],
+      "change_status": "baseline",
+      "matching": {
+        "eligible": false,
+        "ponte_score": 0,
+        "portfolio_tags": [],
+        "matches": []
+      }
+    },
+    {
+      "id": "pncp-cpsi-46429379000150-1-000255-2026",
+      "source": {
+        "id": "pncp-cpsi",
+        "name": "PNCP · Contratação de solução inovadora (CPSI) e encomenda tecnológica",
+        "official": true,
+        "url": "https://pncp.gov.br/app/editais/46429379000150/2026/255",
+        "checked_at": "2026-12-06T20:32:01+00:00",
+        "stale": false
+      },
+      "external_id": "46429379000150-1-000255/2026",
+      "title": "MUNICIPIO DE SAO JOAO DA BOA VISTA: Edital nº 115/2026 – REGISTRO DE PREÇOS PARA AQUISIÇÃO DE MEDICAMENTOS MANIPULADOS",
+      "description": "REGISTRO DE PREÇOS PARA AQUISIÇÃO DE MEDICAMENTOS MANIPULADOS",
+      "funder": "MUNICIPIO DE SAO JOAO DA BOA VISTA",
+      "instrument": {
+        "type": "contratacao_pdi",
+        "repayable": false
+      },
+      "channel": "chamada_publica",
+      "status": "open",
+      "dates": {
+        "published": "2026-11-27",
+        "deadline": "2026-12-10"
+      },
+      "eligibility": {
+        "organization_types": [
+          "startup",
+          "empresa"
+        ],
+        "geography": [
+          "SP"
+        ]
+      },
+      "themes": [],
+      "funding": {
+        "program_budget": null
+      },
+      "documents": [],
+      "changes": [],
+      "change_status": "baseline",
+      "matching": {
+        "eligible": false,
+        "ponte_score": 0,
+        "portfolio_tags": [],
+        "matches": []
+      }
+    },
+    {
+      "id": "pncp-cpsi-13911662000165-1-000002-2026",
+      "source": {
+        "id": "pncp-cpsi",
+        "name": "PNCP · Contratação de solução inovadora (CPSI) e encomenda tecnológica",
+        "official": true,
+        "url": "https://pncp.gov.br/app/editais/13911662000165/2026/2",
+        "checked_at": "2026-12-06T20:32:01+00:00",
+        "stale": false
+      },
+      "external_id": "13911662000165-1-000002/2026",
+      "title": "MUNICIPIO DE SITIO NOVO - FUNDO MUNICIPAL DE SAUDE: Edital nº 004/2026-SEMUS (SRP)/2026 – CONTRATAÇÃO EVENTUAL E FUTURA DE EMPRESA ESPECIALIZADA PARA A AQUISIÇÃO DE MEDICAMENTOS, INSUMOS HOSPITALARES, E MATERIAIS ODONTOLÓGICOS, DESTINADOS A ATENDER ÀS NECESSIDADES ASSISTENCIAIS, AMBULATORIAIS, FARMA",
+      "description": "CONTRATAÇÃO EVENTUAL E FUTURA DE EMPRESA ESPECIALIZADA PARA A AQUISIÇÃO DE MEDICAMENTOS, INSUMOS HOSPITALARES, E MATERIAIS ODONTOLÓGICOS, DESTINADOS A ATENDER ÀS NECESSIDADES ASSISTENCIAIS, AMBULATORIAIS, FARMACÊUTICAS E OPERACIONAIS DA SECRETARIA MUNICIPAL DE SAÚDE DO MUNICÍPIO DE SÍTIO NOVO - MA.",
+      "funder": "MUNICIPIO DE SITIO NOVO - FUNDO MUNICIPAL DE SAUDE",
+      "instrument": {
+        "type": "contratacao_pdi",
+        "repayable": false
+      },
+      "channel": "chamada_publica",
+      "status": "open",
+      "dates": {
+        "published": "2026-10-09",
+        "deadline": "2026-12-16"
+      },
+      "eligibility": {
+        "organization_types": [
+          "startup",
+          "empresa"
+        ],
+        "geography": [
+          "MA"
+        ]
+      },
+      "themes": [
+        "saude"
+      ],
+      "funding": {
+        "program_budget": null
+      },
+      "documents": [],
+      "changes": [],
+      "change_status": "baseline",
+      "matching": {
+        "eligible": false,
+        "ponte_score": 0,
+        "portfolio_tags": [],
+        "matches": []
+      }
+    },
+    {
+      "id": "pncp-cpsi-46068425000133-1-000025-2027",
+      "source": {
+        "id": "pncp-cpsi",
+        "name": "PNCP · Contratação de solução inovadora (CPSI) e encomenda tecnológica",
+        "official": true,
+        "url": "https://pncp.gov.br/app/editais/46068425000133/2027/25",
+        "checked_at": "2026-12-06T20:32:01+00:00",
+        "stale": false
+      },
+      "external_id": "46068425000133-1-000025/2027",
+      "title": "UNIVERSIDADE ESTADUAL DE CAMPINAS: Edital nº 468/2027 – PE DGA 90516/2026 - Registro de Preços de Insumos Oftalmológicos",
+      "description": "PE DGA 90516/2026 - Registro de Preços de Insumos Oftalmológicos",
+      "funder": "UNIVERSIDADE ESTADUAL DE CAMPINAS",
+      "instrument": {
+        "type": "contratacao_pdi",
+        "repayable": false
+      },
+      "channel": "chamada_publica",
+      "status": "open",
+      "dates": {
+        "published": "2026-11-26",
+        "deadline": "2027-01-08"
+      },
+      "eligibility": {
+        "organization_types": [
+          "startup",
+          "empresa"
+        ],
+        "geography": [
+          "SP"
+        ]
+      },
+      "themes": [],
+      "funding": {
+        "program_budget": null
+      },
+      "documents": [],
+      "changes": [],
+      "change_status": "baseline",
+      "matching": {
+        "eligible": false,
+        "ponte_score": 0,
+        "portfolio_tags": [],
+        "matches": []
+      }
+    },
+    {
+      "id": "pncp-cpsi-27167311000104-1-000097-2026",
+      "source": {
+        "id": "pncp-cpsi",
+        "name": "PNCP · Contratação de solução inovadora (CPSI) e encomenda tecnológica",
+        "official": true,
+        "url": "https://pncp.gov.br/app/editais/27167311000104/2026/97",
+        "checked_at": "2026-12-06T20:32:01+00:00",
+        "stale": false
+      },
+      "external_id": "27167311000104-1-000097/2026",
+      "title": "MUNICIPIO DE ECOPORANGA: Edital nº 000006-SEMAS/2026 – CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM ENGENHARIA PARA EXECUÇÃO DA OBRA DE CONSTRUÇÃO DO CENTRO DE CONVIVÊNCIA DO MUNICÍPIO DE ECOPORANGAES.",
+      "description": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM ENGENHARIA PARA EXECUÇÃO DA OBRA DE CONSTRUÇÃO DO CENTRO DE CONVIVÊNCIA DO MUNICÍPIO DE ECOPORANGAES.",
+      "funder": "MUNICIPIO DE ECOPORANGA",
+      "instrument": {
+        "type": "contratacao_pdi",
+        "repayable": false
+      },
+      "channel": "chamada_publica",
+      "status": "open",
+      "dates": {
+        "published": "2026-11-12",
+        "deadline": "2026-12-16"
+      },
+      "eligibility": {
+        "organization_types": [
+          "startup",
+          "empresa"
+        ],
+        "geography": [
+          "ES"
+        ]
+      },
+      "themes": [],
+      "funding": {
+        "program_budget": null
+      },
+      "documents": [],
+      "changes": [],
+      "change_status": "baseline",
+      "matching": {
+        "eligible": false,
+        "ponte_score": 0,
+        "portfolio_tags": [],
+        "matches": []
+      }
+    },
+    {
+      "id": "pncp-cpsi-17695024000105-1-000154-2026",
+      "source": {
+        "id": "pncp-cpsi",
+        "name": "PNCP · Contratação de solução inovadora (CPSI) e encomenda tecnológica",
+        "official": true,
+        "url": "https://pncp.gov.br/app/editais/17695024000105/2026/154",
+        "checked_at": "2026-12-06T20:32:01+00:00",
+        "stale": false
+      },
+      "external_id": "17695024000105-1-000154/2026",
+      "title": "MUNICIPIO DE CURVELO: Edital nº 056/2026 – [Portal de Compras Públicas] - Registro de Preços para a aquisição de materiais de higiene pessoal, visando atender às necessidades da Secretaria Municipal de Administração, da Secretaria Municipal de Agronegócio, da Assessoria de Assuntos Estratégicos, da",
+      "description": "[Portal de Compras Públicas] - Registro de Preços para a aquisição de materiais de higiene pessoal, visando atender às necessidades da Secretaria Municipal de Administração, da Secretaria Municipal de Agronegócio, da Assessoria de Assuntos Estratégicos, da Secretaria Municipal de Educação, da Secretaria Municipal de Meio Ambiente, da Secretaria Municipal de Saúde, da Secretaria Municipal de Assistência Social, da Secretaria de Cultura, Desporto, Lazer e Turismo e Secretaria de Obras e Serviços Urbanos do Município de Curvelo, Estado de Minas Gerais.",
+      "funder": "MUNICIPIO DE CURVELO",
+      "instrument": {
+        "type": "contratacao_pdi",
+        "repayable": false
+      },
+      "channel": "chamada_publica",
+      "status": "open",
+      "dates": {
+        "published": "2026-11-26",
+        "deadline": "2026-12-11"
+      },
+      "eligibility": {
+        "organization_types": [
+          "startup",
+          "empresa"
+        ],
+        "geography": [
+          "MG"
+        ]
+      },
+      "themes": [
+        "sustentabilidade",
+        "agroindustria",
+        "saude",
+        "cultura",
+        "educacao"
+      ],
+      "funding": {
+        "program_budget": null
+      },
+      "documents": [],
+      "changes": [],
+      "change_status": "baseline",
+      "matching": {
+        "eligible": false,
+        "ponte_score": 0,
+        "portfolio_tags": [],
+        "matches": []
+      }
+    },
+    {
+      "id": "pncp-cpsi-45726742000137-1-000033-2026",
+      "source": {
+        "id": "pncp-cpsi",
+        "name": "PNCP · Contratação de solução inovadora (CPSI) e encomenda tecnológica",
+        "official": true,
+        "url": "https://pncp.gov.br/app/editais/45726742000137/2026/33",
+        "checked_at": "2026-12-06T20:32:01+00:00",
+        "stale": false
+      },
+      "external_id": "45726742000137-1-000033/2026",
+      "title": "MUNICIPIO DE ICEM: Edital nº 039/2026 – Registro de preços para futura e eventual aquisição de medicamentos manipulados, destinados ao atendimento da Diretoria Municipal de Saúde do Município de Icém/SP",
+      "description": "Registro de preços para futura e eventual aquisição de medicamentos manipulados, destinados ao atendimento da Diretoria Municipal de Saúde do Município de Icém/SP",
+      "funder": "MUNICIPIO DE ICEM",
+      "instrument": {
+        "type": "contratacao_pdi",
+        "repayable": false
+      },
+      "channel": "chamada_publica",
+      "status": "open",
+      "dates": {
+        "published": "2026-11-26",
+        "deadline": "2026-12-08"
+      },
+      "eligibility": {
+        "organization_types": [
+          "startup",
+          "empresa"
+        ],
+        "geography": [
+          "SP"
+        ]
+      },
+      "themes": [
+        "saude"
+      ],
+      "funding": {
+        "program_budget": null
+      },
+      "documents": [],
+      "changes": [],
+      "change_status": "baseline",
+      "matching": {
+        "eligible": false,
+        "ponte_score": 0,
+        "portfolio_tags": [],
+        "matches": []
+      }
+    },
+    {
+      "id": "pncp-cpsi-18593103000178-1-000956-2026",
+      "source": {
+        "id": "pncp-cpsi",
+        "name": "PNCP · Contratação de solução inovadora (CPSI) e encomenda tecnológica",
+        "official": true,
+        "url": "https://pncp.gov.br/app/editais/18593103000178/2026/956",
+        "checked_at": "2026-12-06T20:32:01+00:00",
+        "stale": false
+      },
+      "external_id": "18593103000178-1-000956/2026",
+      "title": "MUNICIPIO DE MONTE CARMELO: Edital nº 42/2026 – REGISTRO DE PREÇOS PARA FUTURA, EVENTUAL E PARCELADA AQUISIÇÃO DE MEDICAMENTOS, DESTINADOS AO ATENDIMENTO DAS DEMANDAS DA SECRETARIA MUNICIPAL DE SAÚDE DE MONTE CARMELO/MG.",
+      "description": "REGISTRO DE PREÇOS PARA FUTURA, EVENTUAL E PARCELADA AQUISIÇÃO DE MEDICAMENTOS, DESTINADOS AO ATENDIMENTO DAS DEMANDAS DA SECRETARIA MUNICIPAL DE SAÚDE DE MONTE CARMELO/MG.",
+      "funder": "MUNICIPIO DE MONTE CARMELO",
+      "instrument": {
+        "type": "contratacao_pdi",
+        "repayable": false
+      },
+      "channel": "chamada_publica",
+      "status": "open",
+      "dates": {
+        "published": "2026-11-24",
+        "deadline": "2026-12-07"
+      },
+      "eligibility": {
+        "organization_types": [
+          "startup",
+          "empresa"
+        ],
+        "geography": [
+          "MG"
+        ]
+      },
+      "themes": [
+        "saude"
+      ],
+      "funding": {
+        "program_budget": null
+      },
+      "documents": [],
+      "changes": [],
+      "change_status": "baseline",
+      "matching": {
+        "eligible": false,
+        "ponte_score": 0,
+        "portfolio_tags": [],
+        "matches": []
+      }
+    },
+    {
+      "id": "pncp-cpsi-07954480000179-1-027558-2026",
+      "source": {
+        "id": "pncp-cpsi",
+        "name": "PNCP · Contratação de solução inovadora (CPSI) e encomenda tecnológica",
+        "official": true,
+        "url": "https://pncp.gov.br/app/editais/07954480000179/2026/27558",
+        "checked_at": "2026-12-06T20:32:01+00:00",
+        "stale": false
+      },
+      "external_id": "07954480000179-1-027558/2026",
+      "title": "ESTADO DO CEARA: Edital nº 1121/2026 – Registro de Preço para futuras e eventuais Aquisições de POLÍMERO CATIÔNICO LIQUIDO, nas condições estabelecidas neste edital e seus anexos.",
+      "description": "Registro de Preço para futuras e eventuais Aquisições de POLÍMERO CATIÔNICO LIQUIDO, nas condições estabelecidas neste edital e seus anexos.",
+      "funder": "ESTADO DO CEARA",
+      "instrument": {
+        "type": "contratacao_pdi",
+        "repayable": false
+      },
+      "channel": "chamada_publica",
+      "status": "open",
+      "dates": {
+        "published": "2026-11-19",
+        "deadline": "2026-12-07"
+      },
+      "eligibility": {
+        "organization_types": [
+          "startup",
+          "empresa"
+        ],
+        "geography": [
+          "CE"
+        ]
+      },
+      "themes": [],
+      "funding": {
+        "program_budget": null
+      },
+      "documents": [],
+      "changes": [],
+      "change_status": "baseline",
+      "matching": {
+        "eligible": false,
+        "ponte_score": 0,
+        "portfolio_tags": [],
+        "matches": []
+      }
+    },
+    {
+      "id": "pncp-cpsi-76002666000140-1-000305-2026",
+      "source": {
+        "id": "pncp-cpsi",
+        "name": "PNCP · Contratação de solução inovadora (CPSI) e encomenda tecnológica",
+        "official": true,
+        "url": "https://pncp.gov.br/app/editais/76002666000140/2026/305",
+        "checked_at": "2026-12-06T20:32:01+00:00",
+        "stale": false
+      },
+      "external_id": "76002666000140-1-000305/2026",
+      "title": "MUNICIPIO DE PIEN: Edital nº 91/2026 – Registro de Preços para eventual e futura aquisição de eletroeletrônicos, eletrodomésticos e equipamentos diversos, destinados a atender às necessidades das Secretarias Municipais, conforme especificações, quantitativos e condições estabelecidas",
+      "description": "Registro de Preços para eventual e futura aquisição de eletroeletrônicos, eletrodomésticos e equipamentos diversos, destinados a atender às necessidades das Secretarias Municipais, conforme especificações, quantitativos e condições estabelecidas",
+      "funder": "MUNICIPIO DE PIEN",
+      "instrument": {
+        "type": "contratacao_pdi",
+        "repayable": false
+      },
+      "channel": "chamada_publica",
+      "status": "open",
+      "dates": {
+        "published": "2026-11-19",
+        "deadline": "2026-12-08"
+      },
+      "eligibility": {
+        "organization_types": [
+          "startup",
+          "empresa"
+        ],
+        "geography": [
+          "PR"
+        ]
+      },
+      "themes": [],
+      "funding": {
+        "program_budget": null
+      },
+      "documents": [],
+      "changes": [],
+      "change_status": "baseline",
+      "matching": {
+        "eligible": false,
+        "ponte_score": 0,
+        "portfolio_tags": [],
+        "matches": []
+      }
+    },
+    {
+      "id": "pncp-cpsi-27167311000104-1-000098-2026",
+      "source": {
+        "id": "pncp-cpsi",
+        "name": "PNCP · Contratação de solução inovadora (CPSI) e encomenda tecnológica",
+        "official": true,
+        "url": "https://pncp.gov.br/app/editais/27167311000104/2026/98",
+        "checked_at": "2026-12-06T20:32:01+00:00",
+        "stale": false
+      },
+      "external_id": "27167311000104-1-000098/2026",
+      "title": "MUNICIPIO DE ECOPORANGA: Edital nº 000007/2026 – CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA EXECUÇÃO DE OBRA DE REQUALIFICAÇÃO E REVITALIZAÇÃO DO TRECHO DA BEIRARIO, ÀS MARGENS DO RIO DOIS DE SETEMBRO, NA SEDE DO MUNICÍPIO DE ECOPORANGAES, COMPREENDENDO A RESTAURAÇÃO, AMPLIAÇÃO E ADEQUAÇÃO DAS CALÇAD",
+      "description": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA EXECUÇÃO DE OBRA DE REQUALIFICAÇÃO E REVITALIZAÇÃO DO TRECHO DA BEIRARIO, ÀS MARGENS DO RIO DOIS DE SETEMBRO, NA SEDE DO MUNICÍPIO DE ECOPORANGAES, COMPREENDENDO A RESTAURAÇÃO, AMPLIAÇÃO E ADEQUAÇÃO DAS CALÇADAS, A RECONSTRUÇÃO DE TRECHOS DO MURO DE GABIÃO EXISTENTE, DRENAGEM URBANA, ACESSIBILIDADE, ILUMINAÇÃO PÚBLICA, PAISAGISMO, MOBILIÁRIO URBANO E GUARDACORPOS, CONFORME PROJETOS, MEMORIAL DESCRITIVO E PLANILHA ORÇAMENTÁRIA.",
+      "funder": "MUNICIPIO DE ECOPORANGA",
+      "instrument": {
+        "type": "contratacao_pdi",
+        "repayable": false
+      },
+      "channel": "chamada_publica",
+      "status": "open",
+      "dates": {
+        "published": "2026-11-17",
+        "deadline": "2026-12-15"
+      },
+      "eligibility": {
+        "organization_types": [
+          "startup",
+          "empresa"
+        ],
+        "geography": [
+          "ES"
+        ]
+      },
+      "themes": [],
+      "funding": {
+        "program_budget": null
+      },
+      "documents": [],
+      "changes": [],
+      "change_status": "baseline",
+      "matching": {
+        "eligible": false,
+        "ponte_score": 0,
+        "portfolio_tags": [],
+        "matches": []
+      }
+    },
+    {
+      "id": "pncp-cpsi-27174093000127-1-000397-2026",
+      "source": {
+        "id": "pncp-cpsi",
+        "name": "PNCP · Contratação de solução inovadora (CPSI) e encomenda tecnológica",
+        "official": true,
+        "url": "https://pncp.gov.br/app/editais/27174093000127/2026/397",
+        "checked_at": "2026-12-06T20:32:01+00:00",
+        "stale": false
+      },
+      "external_id": "27174093000127-1-000397/2026",
+      "title": "MUNICIPIO DA SERRA: Edital nº 15/2026 – CONTRATAÇÃO DE EMPRESA DE ENGENHARIA, NO REGIME DE CONTRATAÇÃO INTEGRADA, PARA EXECUÇÃO DAS OBRAS DE IMPLANTAÇÃO DA TERCEIRA VIA DE LIGAÇÃO ENTRE OS MUNICÍPIOS DE SERRA E VITÓRIA – ES",
+      "description": "CONTRATAÇÃO DE EMPRESA DE ENGENHARIA, NO REGIME DE CONTRATAÇÃO INTEGRADA, PARA EXECUÇÃO DAS OBRAS DE IMPLANTAÇÃO DA TERCEIRA VIA DE LIGAÇÃO ENTRE OS MUNICÍPIOS DE SERRA E VITÓRIA – ES",
+      "funder": "MUNICIPIO DA SERRA",
+      "instrument": {
+        "type": "contratacao_pdi",
+        "repayable": false
+      },
+      "channel": "chamada_publica",
+      "status": "open",
+      "dates": {
+        "published": "2026-10-28",
+        "deadline": "2027-02-02"
+      },
+      "eligibility": {
+        "organization_types": [
+          "startup",
+          "empresa"
+        ],
+        "geography": [
+          "ES"
+        ]
+      },
+      "themes": [],
+      "funding": {
+        "program_budget": null
+      },
+      "documents": [],
+      "changes": [],
+      "change_status": "baseline",
+      "matching": {
+        "eligible": false,
+        "ponte_score": 0,
+        "portfolio_tags": [],
+        "matches": []
+      }
+    },
+    {
+      "id": "pncp-cpsi-00394502000144-1-010128-2026",
+      "source": {
+        "id": "pncp-cpsi",
+        "name": "PNCP · Contratação de solução inovadora (CPSI) e encomenda tecnológica",
+        "official": true,
+        "url": "https://pncp.gov.br/app/editais/00394502000144/2026/10128",
+        "checked_at": "2026-12-06T20:32:01+00:00",
+        "stale": false
+      },
+      "external_id": "00394502000144-1-010128/2026",
+      "title": "COMANDO DA MARINHA: Edital de Chamamento Público nº 84/2026 – contratação direta de Órgãos de Saúde Extra-MB (OSE), pessoa jurídica, para prestação de serviços de assistência médico-hospitalar, odontológicos, laboratoriais, psicologia, fisioterapia, terapia ocupacional, fonoaudiologia, nutrição e ou",
+      "description": "contratação direta de Órgãos de Saúde Extra-MB (OSE), pessoa jurídica, para prestação de serviços de assistência médico-hospitalar, odontológicos, laboratoriais, psicologia, fisioterapia, terapia ocupacional, fonoaudiologia, nutrição e outros serviços de saúde a serem complementados, de natureza contínua, aos usuários do Serviço de Saúde da Marinha na jurisdição da Capitania dos Portos de Sergipe (CPSE).",
+      "funder": "COMANDO DA MARINHA",
+      "instrument": {
+        "type": "contratacao_pdi",
+        "repayable": false
+      },
+      "channel": "chamada_publica",
+      "status": "open",
+      "dates": {
+        "published": "2026-08-19",
+        "deadline": "2046-08-20"
+      },
+      "eligibility": {
+        "organization_types": [
+          "startup",
+          "empresa"
+        ],
+        "geography": [
+          "SE"
+        ]
+      },
+      "themes": [
+        "saude"
+      ],
+      "funding": {
+        "program_budget": null
+      },
+      "documents": [],
+      "changes": [],
+      "change_status": "baseline",
+      "matching": {
+        "eligible": false,
+        "ponte_score": 0,
+        "portfolio_tags": [],
+        "matches": []
+      }
+    },
+    {
+      "id": "pncp-cpsi-00394494010441-1-000513-2023",
+      "source": {
+        "id": "pncp-cpsi",
+        "name": "PNCP · Contratação de solução inovadora (CPSI) e encomenda tecnológica",
+        "official": true,
+        "url": "https://pncp.gov.br/app/editais/00394494010441/2023/513",
+        "checked_at": "2026-12-06T20:32:01+00:00",
+        "stale": false
+      },
+      "external_id": "00394494010441-1-000513/2023",
+      "title": "MINISTERIO DA JUSTICA E SEGURANCA PUBLICA: Edital de Chamamento Público nº 90182/2023 – Credenciamento de pessoa jurídica para oferta de serviço de atendimento em Psicologia e Psiquiatria para realização de atendimentos aos servidores do Departamento da Polícia Rodoviária Federal, podendo a consulta",
+      "description": "Credenciamento de pessoa jurídica para oferta de serviço de atendimento em Psicologia e Psiquiatria para realização de atendimentos aos servidores do Departamento da Polícia Rodoviária Federal, podendo a consulta ser realizada nas modalidades presencial e remota (on line), de acordo com a demanda apresentada.",
+      "funder": "MINISTERIO DA JUSTICA E SEGURANCA PUBLICA",
+      "instrument": {
+        "type": "contratacao_pdi",
+        "repayable": false
+      },
+      "channel": "chamada_publica",
+      "status": "open",
+      "dates": {
+        "published": "2024-03-08",
+        "deadline": "2029-03-22"
+      },
+      "eligibility": {
+        "organization_types": [
+          "startup",
+          "empresa"
+        ],
+        "geography": [
+          "DF"
+        ]
+      },
+      "themes": [],
+      "funding": {
+        "program_budget": null
+      },
+      "documents": [],
+      "changes": [],
+      "change_status": "baseline",
+      "matching": {
+        "eligible": false,
+        "ponte_score": 0,
+        "portfolio_tags": [],
+        "matches": []
+      }
+    }
+  ]
 }
