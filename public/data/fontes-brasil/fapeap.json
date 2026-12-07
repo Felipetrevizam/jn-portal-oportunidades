@@ -4,7 +4,7 @@
     "name": "FAPEAP",
     "url": "https://fapeap.portal.ap.gov.br/"
   },
-  "checked_at": "2026-12-06T20:29:41+00:00",
+  "checked_at": "2026-12-07T00:06:29+00:00",
   "status": "healthy",
   "error": null,
   "opportunities": [
@@ -15,7 +15,7 @@
         "name": "FAPEAP",
         "official": true,
         "url": "https://fapeap.portal.ap.gov.br/pagina/programas/centelha-3",
-        "checked_at": "2026-12-06T20:29:41+00:00",
+        "checked_at": "2026-12-07T00:06:29+00:00",
         "stale": false
       },
       "external_id": null,
@@ -103,7 +103,7 @@
         "name": "FAPEAP",
         "official": true,
         "url": "https://fapeap.portal.ap.gov.br/pagina/programas/rede-ciencias",
-        "checked_at": "2026-12-06T20:29:41+00:00",
+        "checked_at": "2026-12-07T00:06:29+00:00",
         "stale": false
       },
       "external_id": null,
@@ -191,7 +191,7 @@
         "name": "FAPEAP",
         "official": true,
         "url": "https://fapeap.portal.ap.gov.br/pagina/programas/nexbio-amazonia",
-        "checked_at": "2026-12-06T20:29:41+00:00",
+        "checked_at": "2026-12-07T00:06:29+00:00",
         "stale": false
       },
       "external_id": null,
@@ -255,7 +255,7 @@
         "name": "FAPEAP",
         "official": true,
         "url": "https://fapeap.portal.ap.gov.br/pagina/programas/tecnova-iii",
-        "checked_at": "2026-12-06T20:29:41+00:00",
+        "checked_at": "2026-12-07T00:06:29+00:00",
         "stale": false
       },
       "external_id": null,
@@ -323,7 +323,7 @@
         "name": "FAPEAP",
         "official": true,
         "url": "https://fapeap.portal.ap.gov.br/pagina/programas/rede-de-pesquisa-e-desenvolvimento-da-amazonia-legal",
-        "checked_at": "2026-12-06T20:29:41+00:00",
+        "checked_at": "2026-12-07T00:06:29+00:00",
         "stale": false
       },
       "external_id": null,
@@ -461,7 +461,7 @@
         "name": "FAPEAP",
         "official": true,
         "url": "https://fapeap.portal.ap.gov.br/pagina/programas/bolsa-produtividade",
-        "checked_at": "2026-12-06T20:29:41+00:00",
+        "checked_at": "2026-12-07T00:06:29+00:00",
         "stale": false
       },
       "external_id": null,
@@ -544,7 +544,7 @@
         "name": "FAPEAP",
         "official": true,
         "url": "https://fapeap.portal.ap.gov.br/pagina/programas/desafio-startup-amapa-2026",
-        "checked_at": "2026-12-06T20:29:41+00:00",
+        "checked_at": "2026-12-07T00:06:29+00:00",
         "stale": false
       },
       "external_id": null,
@@ -622,7 +622,7 @@
         "name": "FAPEAP",
         "official": true,
         "url": "https://fapeap.portal.ap.gov.br/pagina/programas/premio-roberio-nobre",
-        "checked_at": "2026-12-06T20:29:41+00:00",
+        "checked_at": "2026-12-07T00:06:29+00:00",
         "stale": false
       },
       "external_id": null,
