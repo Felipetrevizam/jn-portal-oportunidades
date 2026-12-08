@@ -4,10 +4,10 @@ titulo: "Chamada de Projetos 11/2026 - Articulação Institucional"
 fonte: "funbio"
 pagina_oficial: "https://chamadas.funbio.org.br/articulacao-institucional"
 pdf_oficial: "https://chamadas.funbio.org.br/articulacao-institucional"
-pdf_sha256: "e723e416cd180ceec1d7236e6ea5537d9c6804e3252932e4cb5481a507bccf4f"
+pdf_sha256: "a44d54786405a08994137f1c8b2a876d1bdd5b98a87a20a756d3c34c0d1d9956"
 paginas: 0
 paginas_com_ocr: 0
-convertido_em: "2026-12-01T02:58:43+00:00"
+convertido_em: "2026-12-08T02:34:04+00:00"
 conversor: "html"
 ---
 # Chamada de Projetos 11/2026 - Articulação Institucional
@@ -16,7 +16,7 @@ Articulação Institucional e Governança Ambiental para o Desenvolvimento Suste
 
 Valor total da Chamada de Projetos: R$ 1.000.000,00
 
-Inscrições até 04/12/2026
+Inscrições até 08/12/2026
 
 ## Principais Informações
 
@@ -87,5 +87,19 @@ Disposição Final
 Permanecem inalteradas e ratificadas todas as demais disposições da Chamada que não conflitarem com a presente Errata.
 
 Rio de Janeiro, 06 de novembro de 2026.
+
+___________________________________________________________________________________________________________________________________________________________
+
+O FUNBIO informa que o prazo para submissão de propostas na presente chamada será prorrogado até o dia 08 de dezembro de 2026, às 18h (horário de Brasília) .
+
+A prorrogação foi definida em razão de uma inconsistência identificada no Sistema, que pode ter dificultado sua identificação pelos proponentes durante o processo de submissão.
+
+As instituições interessadas poderão revisar, complementar e submeter suas propostas até o novo prazo estabelecido.
+
+As demais disposições, critérios e condições previstos na chamada permanecem inalterados.
+
+Em caso de dúvidas, entre em contato pelo e-mail: [email protected]
+
+Rio de Janeiro, 07/12/2026
 
 Baixe o regulamento
