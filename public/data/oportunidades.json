@@ -1,27 +1,27 @@
 {
  "versao": "1.2",
- "gerado_em": "2026-12-08T02:24:44.941566",
+ "gerado_em": "2026-12-08T23:40:28.795753",
  "uf": "PB",
  "origem": {
   "repositorio": "https://api-publica.transferegov.gestao.gov.br/downloads/dadosgov/",
   "modulo": "Transferências Discricionárias (SICONV)",
-  "atualizada_em": "2026-12-07T11:15:33+00:00",
+  "atualizada_em": "2026-12-08T11:13:31+00:00",
   "defasagem_dias": 0,
   "defasada": false
  },
  "resumo": {
-  "abertas": 294,
-  "urgentes": 67,
-  "aderentes": 58,
-  "novas": 0,
+  "abertas": 317,
+  "urgentes": 83,
+  "aderentes": 59,
+  "novas": 23,
   "propostas_recentes": 0,
-  "encerradas": 6
+  "encerradas": 0
  },
  "filtros": {
   "naturezas": [
    "Administração Pública Estadual ou do Distrito Federal",
-   "Administração Pública Municipal",
    "Organização da Sociedade Civil",
+   "Administração Pública Municipal",
    "Consórcio Público",
    "Empresa pública/Sociedade de economia mista",
    "Natureza Jurídica a Classificar"
@@ -35,20 +35,136 @@
    "MINISTÉRIO DA INTEGRAÇÃO E DO DESENVOLVIMENTO REGIONAL",
    "MINISTERIO DA EDUCACAO",
    "MINISTERIO DA SAUDE",
-   "MINISTERIO DAS CIDADES",
    "MINISTÉRIO DA AGRICULTURA E PECUÁRIA",
+   "MINISTERIO DAS CIDADES",
    "MINISTERIO DO TURISMO",
    "MINISTERIO DO ESPORTE",
+   "MINISTERIO DA CULTURA",
    "MINISTÉRIO DO DESENVOLVIMENTO AGRÁRIO E AGRICULTURA FAMILIAR",
    "MINISTERIO DA JUSTICA E SEGURANCA PUBLICA",
-   "MINISTERIO DA CULTURA",
+   "MINISTÉRIO DAS MULHERES",
    "MINISTÉRIO DO DESENVOLVIMENTO E ASSISTÊNCIA SOCIAL, FAMÍLIA E COMBATE FOME",
    "MINISTERIO DOS POVOS INDIGENAS",
+   "MINISTÉRIO DA IGUALDADE RACIAL",
    "MINISTÉRIO DA PESCA E AQUICULTURA",
    "MINISTERIO DOS DIREITOS HUMANOS E CIDADANIA"
   ]
  },
  "oportunidades": [
+  {
+   "id": "cbfc10116001",
+   "programa": "MONITORAMENTO, APERFEICOAMENTO, ARTICULACAO E ESTRUTURAÇÃO DE POLÍTICAR DE PROMOÇÃO DA IGUALDADE RACIAL NO ÂMBITO DO SINAPIR",
+   "orgao": "MINISTÉRIO DA IGUALDADE RACIAL",
+   "natureza": "Organização da Sociedade Civil",
+   "canal": "emenda",
+   "modalidade": "TERMO DE FOMENTO",
+   "situacao": "DISPONIBILIZADO",
+   "abre": "2026-02-23",
+   "fecha": "2026-12-08",
+   "dias_restantes": 0,
+   "urgente": false,
+   "nova": true,
+   "aderente": false,
+   "temas": [],
+   "codigos": [
+    "6700020260002"
+   ],
+   "propostas_recebidas": 14,
+   "propostas_enviadas": 13,
+   "propostas_em_elaboracao": 1,
+   "propostas_por_situacao": {
+    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 1,
+    "Proposta/Plano de Trabalho Aprovados": 10,
+    "Proposta/Plano de Trabalho em Complementação": 1,
+    "Proposta/Plano de Trabalho Cadastrados": 1,
+    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 1
+   }
+  },
+  {
+   "id": "03f5b93eb1f8",
+   "programa": "Projeto MultiAção - Ações de extensão que promovam impactos positivos na sociedade - 6ª edição",
+   "orgao": "MINISTERIO DA EDUCACAO",
+   "natureza": "Organização da Sociedade Civil",
+   "canal": "emenda",
+   "modalidade": "CONVENIO",
+   "situacao": "DISPONIBILIZADO",
+   "abre": "2026-12-02",
+   "fecha": "2026-12-08",
+   "dias_restantes": 0,
+   "urgente": false,
+   "nova": true,
+   "aderente": false,
+   "temas": [],
+   "codigos": [
+    "2643620260010"
+   ],
+   "propostas_recebidas": 0,
+   "propostas_enviadas": 0,
+   "propostas_em_elaboracao": 0,
+   "propostas_por_situacao": {}
+  },
+  {
+   "id": "8738a9d8b77a",
+   "programa": "Apoio às iniciativas de promoção da Igualdade de Direitos e Autonomia Econômica das Mulheres",
+   "orgao": "MINISTÉRIO DAS MULHERES",
+   "natureza": "Administração Pública Estadual ou do Distrito Federal",
+   "canal": "emenda",
+   "modalidade": "CONVENIO",
+   "situacao": "DISPONIBILIZADO",
+   "abre": "2026-02-11",
+   "fecha": "2026-12-09",
+   "dias_restantes": 1,
+   "urgente": true,
+   "nova": true,
+   "aderente": false,
+   "temas": [],
+   "codigos": [
+    "6500020260002"
+   ],
+   "propostas_recebidas": 10,
+   "propostas_enviadas": 10,
+   "propostas_em_elaboracao": 0,
+   "propostas_por_situacao": {
+    "Proposta/Plano de Trabalho em Complementação": 2,
+    "Proposta/Plano de Trabalho Aprovados": 2,
+    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 1,
+    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 1,
+    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 1,
+    "Proposta/Plano de Trabalho Complementado em Análise": 2,
+    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 1
+   }
+  },
+  {
+   "id": "44734cc764bc",
+   "programa": "Apoio às iniciativas de promoção da Igualdade de Direitos e Autonomia Econômica das Mulheres",
+   "orgao": "MINISTÉRIO DAS MULHERES",
+   "natureza": "Administração Pública Municipal",
+   "canal": "emenda",
+   "modalidade": "CONVENIO",
+   "situacao": "DISPONIBILIZADO",
+   "abre": "2026-02-11",
+   "fecha": "2026-12-09",
+   "dias_restantes": 1,
+   "urgente": true,
+   "nova": true,
+   "aderente": false,
+   "temas": [],
+   "codigos": [
+    "6500020260002"
+   ],
+   "propostas_recebidas": 10,
+   "propostas_enviadas": 10,
+   "propostas_em_elaboracao": 0,
+   "propostas_por_situacao": {
+    "Proposta/Plano de Trabalho em Complementação": 2,
+    "Proposta/Plano de Trabalho Aprovados": 2,
+    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 1,
+    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 1,
+    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 1,
+    "Proposta/Plano de Trabalho Complementado em Análise": 2,
+    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 1
+   }
+  },
   {
    "id": "e6f076f2d6e9",
    "programa": "Ações de implantação, operação, evolução e suporte do Sistema de Informações de Níveis de Manejo (SiNM), ativo digital de que trata a Instrução Normativa SPA/MAPA nº 2, de 8 de julho de 2025, instrumento necessário à operacionalização do ZarcNM",
@@ -103,6 +219,39 @@
    }
   },
   {
+   "id": "f3995f4e33f3",
+   "programa": "Igualdade de Direitos e Autonomia Economica das Mulheres",
+   "orgao": "MINISTÉRIO DAS MULHERES",
+   "natureza": "Organização da Sociedade Civil",
+   "canal": "emenda",
+   "modalidade": "TERMO DE FOMENTO",
+   "situacao": "DISPONIBILIZADO",
+   "abre": "2026-02-11",
+   "fecha": "2026-12-09",
+   "dias_restantes": 1,
+   "urgente": true,
+   "nova": true,
+   "aderente": false,
+   "temas": [],
+   "codigos": [
+    "6500020260001"
+   ],
+   "propostas_recebidas": 160,
+   "propostas_enviadas": 159,
+   "propostas_em_elaboracao": 1,
+   "propostas_por_situacao": {
+    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 16,
+    "Proposta/Plano de Trabalho Aprovados": 85,
+    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 7,
+    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 26,
+    "Proposta/Plano de Trabalho Cadastrados": 1,
+    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 7,
+    "Proposta/Plano de Trabalho em Complementação": 8,
+    "Proposta Aprovada e Plano de Trabalho em Complementação": 8,
+    "Proposta/Plano de Trabalho Complementado em Análise": 2
+   }
+  },
+  {
    "id": "1b6bfdc6b8eb",
    "programa": "Justiça Racial no Acesso à Justiça",
    "orgao": "MINISTERIO DA JUSTICA E SEGURANCA PUBLICA",
@@ -125,9 +274,95 @@
    "propostas_em_elaboracao": 1,
    "propostas_por_situacao": {
     "Proposta/Plano de Trabalho Complementado Enviado para Análise": 1,
-    "Proposta/Plano de Trabalho Complementado em Análise": 1,
     "Proposta/Plano de Trabalho Cadastrados": 1,
-    "Proposta/Plano de Trabalho em Análise": 1
+    "Proposta/Plano de Trabalho em Análise": 1,
+    "Proposta/Plano de Trabalho Complementado em Análise": 1
+   }
+  },
+  {
+   "id": "4215a680bcf4",
+   "programa": "Promoção e Desenvolvimento do Paradesporto Nacional - SNPAR - Emenda Parlamentar RP6 - Termo de Fomento",
+   "orgao": "MINISTERIO DO ESPORTE",
+   "natureza": "Organização da Sociedade Civil",
+   "canal": "emenda",
+   "modalidade": "TERMO DE FOMENTO",
+   "situacao": "DISPONIBILIZADO",
+   "abre": "2026-02-20",
+   "fecha": "2026-12-10",
+   "dias_restantes": 2,
+   "urgente": true,
+   "nova": true,
+   "aderente": false,
+   "temas": [],
+   "codigos": [
+    "5100020260015"
+   ],
+   "propostas_recebidas": 28,
+   "propostas_enviadas": 28,
+   "propostas_em_elaboracao": 0,
+   "propostas_por_situacao": {
+    "Proposta/Plano de Trabalho Aprovados": 25,
+    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 1,
+    "Proposta Aprovada e Plano de Trabalho em Complementação": 1,
+    "Proposta/Plano de Trabalho Complementado em Análise": 1
+   }
+  },
+  {
+   "id": "3c8fbbdd07ef",
+   "programa": "26717520260081 - Estruturação da Rede Fábrica de Deeptechs – Amazônia-Cerrado-Nordeste",
+   "orgao": "MINISTÉRIO DA AGRICULTURA E PECUÁRIA",
+   "natureza": "Organização da Sociedade Civil",
+   "canal": "beneficiario_especifico",
+   "modalidade": "CONVENIO",
+   "situacao": "DISPONIBILIZADO",
+   "abre": "2026-12-07",
+   "fecha": "2026-12-11",
+   "dias_restantes": 3,
+   "urgente": true,
+   "nova": true,
+   "aderente": false,
+   "temas": [],
+   "codigos": [
+    "2220220260029"
+   ],
+   "propostas_recebidas": 0,
+   "propostas_enviadas": 0,
+   "propostas_em_elaboracao": 0,
+   "propostas_por_situacao": {}
+  },
+  {
+   "id": "e028beb8fe2d",
+   "programa": "APOIO A PROJETOS DE INFRAESTRUTURA TURÍSTICA - CONTRATO DE REPASSE - EMENDA DE COMISSÃO - RP8",
+   "orgao": "MINISTERIO DO TURISMO",
+   "natureza": "Administração Pública Municipal",
+   "canal": "emenda",
+   "modalidade": "CONTRATO DE REPASSE",
+   "situacao": "DISPONIBILIZADO",
+   "abre": "2026-03-20",
+   "fecha": "2026-12-11",
+   "dias_restantes": 3,
+   "urgente": true,
+   "nova": false,
+   "aderente": false,
+   "temas": [],
+   "codigos": [
+    "5400020260005"
+   ],
+   "propostas_recebidas": 722,
+   "propostas_enviadas": 712,
+   "propostas_em_elaboracao": 10,
+   "propostas_por_situacao": {
+    "Proposta/Plano de Trabalho Aprovados": 571,
+    "Proposta/Plano de Trabalho Cadastrados": 10,
+    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 4,
+    "Proposta Aprovada e Plano de Trabalho em Análise": 12,
+    "Proposta/Plano de Trabalho em Complementação": 95,
+    "Proposta/Plano de Trabalho Complementado em Análise": 11,
+    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 6,
+    "Proposta Aprovada e Plano de Trabalho em Complementação": 5,
+    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 5,
+    "Proposta/Plano de Trabalho Enviado para Análise": 2,
+    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 1
    }
   },
   {
@@ -148,56 +383,21 @@
    "codigos": [
     "5400020260005"
    ],
-   "propostas_recebidas": 720,
-   "propostas_enviadas": 710,
+   "propostas_recebidas": 722,
+   "propostas_enviadas": 712,
    "propostas_em_elaboracao": 10,
    "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho Aprovados": 569,
-    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 5,
-    "Proposta Aprovada e Plano de Trabalho em Análise": 14,
-    "Proposta/Plano de Trabalho Complementado em Análise": 9,
-    "Proposta/Plano de Trabalho em Complementação": 97,
+    "Proposta/Plano de Trabalho Aprovados": 571,
     "Proposta/Plano de Trabalho Cadastrados": 10,
-    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 4,
-    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 1,
-    "Proposta Aprovada e Plano de Trabalho em Complementação": 4,
+    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 4,
+    "Proposta Aprovada e Plano de Trabalho em Análise": 12,
+    "Proposta/Plano de Trabalho em Complementação": 95,
+    "Proposta/Plano de Trabalho Complementado em Análise": 11,
+    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 6,
+    "Proposta Aprovada e Plano de Trabalho em Complementação": 5,
     "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 5,
-    "Proposta/Plano de Trabalho Enviado para Análise": 2
-   }
-  },
-  {
-   "id": "e028beb8fe2d",
-   "programa": "APOIO A PROJETOS DE INFRAESTRUTURA TURÍSTICA - CONTRATO DE REPASSE - EMENDA DE COMISSÃO - RP8",
-   "orgao": "MINISTERIO DO TURISMO",
-   "natureza": "Administração Pública Municipal",
-   "canal": "emenda",
-   "modalidade": "CONTRATO DE REPASSE",
-   "situacao": "DISPONIBILIZADO",
-   "abre": "2026-03-20",
-   "fecha": "2026-12-11",
-   "dias_restantes": 3,
-   "urgente": true,
-   "nova": false,
-   "aderente": false,
-   "temas": [],
-   "codigos": [
-    "5400020260005"
-   ],
-   "propostas_recebidas": 720,
-   "propostas_enviadas": 710,
-   "propostas_em_elaboracao": 10,
-   "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho Aprovados": 569,
-    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 5,
-    "Proposta Aprovada e Plano de Trabalho em Análise": 14,
-    "Proposta/Plano de Trabalho Complementado em Análise": 9,
-    "Proposta/Plano de Trabalho em Complementação": 97,
-    "Proposta/Plano de Trabalho Cadastrados": 10,
-    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 4,
-    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 1,
-    "Proposta Aprovada e Plano de Trabalho em Complementação": 4,
-    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 5,
-    "Proposta/Plano de Trabalho Enviado para Análise": 2
+    "Proposta/Plano de Trabalho Enviado para Análise": 2,
+    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 1
    }
   },
   {
@@ -218,21 +418,21 @@
    "codigos": [
     "5400020260005"
    ],
-   "propostas_recebidas": 720,
-   "propostas_enviadas": 710,
+   "propostas_recebidas": 722,
+   "propostas_enviadas": 712,
    "propostas_em_elaboracao": 10,
    "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho Aprovados": 569,
-    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 5,
-    "Proposta Aprovada e Plano de Trabalho em Análise": 14,
-    "Proposta/Plano de Trabalho Complementado em Análise": 9,
-    "Proposta/Plano de Trabalho em Complementação": 97,
+    "Proposta/Plano de Trabalho Aprovados": 571,
     "Proposta/Plano de Trabalho Cadastrados": 10,
-    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 4,
-    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 1,
-    "Proposta Aprovada e Plano de Trabalho em Complementação": 4,
+    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 4,
+    "Proposta Aprovada e Plano de Trabalho em Análise": 12,
+    "Proposta/Plano de Trabalho em Complementação": 95,
+    "Proposta/Plano de Trabalho Complementado em Análise": 11,
+    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 6,
+    "Proposta Aprovada e Plano de Trabalho em Complementação": 5,
     "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 5,
-    "Proposta/Plano de Trabalho Enviado para Análise": 2
+    "Proposta/Plano de Trabalho Enviado para Análise": 2,
+    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 1
    }
   },
   {
@@ -253,47 +453,22 @@
    "codigos": [
     "5400020260005"
    ],
-   "propostas_recebidas": 720,
-   "propostas_enviadas": 710,
+   "propostas_recebidas": 722,
+   "propostas_enviadas": 712,
    "propostas_em_elaboracao": 10,
    "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho Aprovados": 569,
-    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 5,
-    "Proposta Aprovada e Plano de Trabalho em Análise": 14,
-    "Proposta/Plano de Trabalho Complementado em Análise": 9,
-    "Proposta/Plano de Trabalho em Complementação": 97,
+    "Proposta/Plano de Trabalho Aprovados": 571,
     "Proposta/Plano de Trabalho Cadastrados": 10,
-    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 4,
-    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 1,
-    "Proposta Aprovada e Plano de Trabalho em Complementação": 4,
+    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 4,
+    "Proposta Aprovada e Plano de Trabalho em Análise": 12,
+    "Proposta/Plano de Trabalho em Complementação": 95,
+    "Proposta/Plano de Trabalho Complementado em Análise": 11,
+    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 6,
+    "Proposta Aprovada e Plano de Trabalho em Complementação": 5,
     "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 5,
-    "Proposta/Plano de Trabalho Enviado para Análise": 2
+    "Proposta/Plano de Trabalho Enviado para Análise": 2,
+    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 1
    }
-  },
-  {
-   "id": "0930883fed98",
-   "programa": "Comissão de Turismo 2026 - DEQUA",
-   "orgao": "MINISTERIO DO TURISMO",
-   "natureza": "Administração Pública Municipal",
-   "canal": "emenda",
-   "modalidade": "CONVENIO",
-   "situacao": "CADASTRADO",
-   "abre": "2026-05-27",
-   "fecha": "2026-12-11",
-   "dias_restantes": 3,
-   "urgente": true,
-   "nova": false,
-   "aderente": true,
-   "temas": [
-    "turismo"
-   ],
-   "codigos": [
-    "5400020260022"
-   ],
-   "propostas_recebidas": 0,
-   "propostas_enviadas": 0,
-   "propostas_em_elaboracao": 0,
-   "propostas_por_situacao": {}
   },
   {
    "id": "fe4872dd8a70",
@@ -321,10 +496,35 @@
    "propostas_por_situacao": {}
   },
   {
-   "id": "4c4585b45593",
+   "id": "0930883fed98",
    "programa": "Comissão de Turismo 2026 - DEQUA",
    "orgao": "MINISTERIO DO TURISMO",
-   "natureza": "Administração Pública Estadual ou do Distrito Federal",
+   "natureza": "Administração Pública Municipal",
+   "canal": "emenda",
+   "modalidade": "CONVENIO",
+   "situacao": "CADASTRADO",
+   "abre": "2026-05-27",
+   "fecha": "2026-12-11",
+   "dias_restantes": 3,
+   "urgente": true,
+   "nova": false,
+   "aderente": true,
+   "temas": [
+    "turismo"
+   ],
+   "codigos": [
+    "5400020260022"
+   ],
+   "propostas_recebidas": 0,
+   "propostas_enviadas": 0,
+   "propostas_em_elaboracao": 0,
+   "propostas_por_situacao": {}
+  },
+  {
+   "id": "e20ca4469df7",
+   "programa": "Comissão de Turismo 2026 - DEQUA",
+   "orgao": "MINISTERIO DO TURISMO",
+   "natureza": "Consórcio Público",
    "canal": "emenda",
    "modalidade": "CONVENIO",
    "situacao": "CADASTRADO",
@@ -369,15 +569,15 @@
    "propostas_enviadas": 3,
    "propostas_em_elaboracao": 0,
    "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho em Complementação": 2,
-    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 1
+    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 1,
+    "Proposta/Plano de Trabalho em Complementação": 2
    }
   },
   {
-   "id": "e20ca4469df7",
+   "id": "4c4585b45593",
    "programa": "Comissão de Turismo 2026 - DEQUA",
    "orgao": "MINISTERIO DO TURISMO",
-   "natureza": "Consórcio Público",
+   "natureza": "Administração Pública Estadual ou do Distrito Federal",
    "canal": "emenda",
    "modalidade": "CONVENIO",
    "situacao": "CADASTRADO",
@@ -425,6 +625,35 @@
    "propostas_por_situacao": {}
   },
   {
+   "id": "15b867da3d9e",
+   "programa": "FCP - Emenda da Bancada de Cultura - OSC",
+   "orgao": "MINISTERIO DA CULTURA",
+   "natureza": "Organização da Sociedade Civil",
+   "canal": "emenda",
+   "modalidade": "TERMO DE FOMENTO",
+   "situacao": "DISPONIBILIZADO",
+   "abre": "2026-06-19",
+   "fecha": "2026-12-11",
+   "dias_restantes": 3,
+   "urgente": true,
+   "nova": true,
+   "aderente": true,
+   "temas": [
+    "cultura"
+   ],
+   "codigos": [
+    "2040820260005"
+   ],
+   "propostas_recebidas": 7,
+   "propostas_enviadas": 7,
+   "propostas_em_elaboracao": 0,
+   "propostas_por_situacao": {
+    "Proposta/Plano de Trabalho em Complementação": 2,
+    "Proposta/Plano de Trabalho Aprovados": 3,
+    "Proposta/Plano de Trabalho Enviado para Análise": 2
+   }
+  },
+  {
    "id": "96eb03767f0a",
    "programa": "Fomento a Eventos Turísticos - Emendas Parlamentares de Comissão",
    "orgao": "MINISTERIO DO TURISMO",
@@ -442,80 +671,16 @@
    "codigos": [
     "5400020260020"
    ],
-   "propostas_recebidas": 64,
+   "propostas_recebidas": 65,
    "propostas_enviadas": 63,
-   "propostas_em_elaboracao": 1,
+   "propostas_em_elaboracao": 2,
    "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 11,
     "Proposta/Plano de Trabalho Aprovados": 26,
-    "Proposta/Plano de Trabalho em Complementação": 12,
+    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 8,
+    "Proposta/Plano de Trabalho Cadastrados": 2,
     "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 13,
-    "Proposta/Plano de Trabalho Enviado para Análise": 1,
-    "Proposta/Plano de Trabalho Cadastrados": 1
-   }
-  },
-  {
-   "id": "d7fcf8e4effd",
-   "programa": "Fomento a Eventos Turísticos - Emendas Parlamentares de Comissão",
-   "orgao": "MINISTERIO DO TURISMO",
-   "natureza": "Administração Pública Municipal",
-   "canal": "beneficiario_especifico",
-   "modalidade": "CONVENIO",
-   "situacao": "DISPONIBILIZADO",
-   "abre": "2026-05-21",
-   "fecha": "2026-12-11",
-   "dias_restantes": 3,
-   "urgente": true,
-   "nova": false,
-   "aderente": false,
-   "temas": [],
-   "codigos": [
-    "5400020260021"
-   ],
-   "propostas_recebidas": 616,
-   "propostas_enviadas": 588,
-   "propostas_em_elaboracao": 28,
-   "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho em Complementação": 252,
-    "Proposta/Plano de Trabalho Enviado para Análise": 52,
-    "Proposta/Plano de Trabalho Complementado em Análise": 24,
-    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 147,
-    "Proposta/Plano de Trabalho Aprovados": 95,
-    "Proposta/Plano de Trabalho Cadastrados": 28,
-    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 16,
-    "Proposta/Plano de Trabalho em Análise": 2
-   }
-  },
-  {
-   "id": "8a206e9789f6",
-   "programa": "Fomento a Eventos Turísticos - Emendas Parlamentares de Comissão",
-   "orgao": "MINISTERIO DO TURISMO",
-   "natureza": "Administração Pública Estadual ou do Distrito Federal",
-   "canal": "beneficiario_especifico",
-   "modalidade": "CONVENIO",
-   "situacao": "DISPONIBILIZADO",
-   "abre": "2026-05-21",
-   "fecha": "2026-12-11",
-   "dias_restantes": 3,
-   "urgente": true,
-   "nova": false,
-   "aderente": false,
-   "temas": [],
-   "codigos": [
-    "5400020260021"
-   ],
-   "propostas_recebidas": 616,
-   "propostas_enviadas": 588,
-   "propostas_em_elaboracao": 28,
-   "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho em Complementação": 252,
-    "Proposta/Plano de Trabalho Enviado para Análise": 52,
-    "Proposta/Plano de Trabalho Complementado em Análise": 24,
-    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 147,
-    "Proposta/Plano de Trabalho Aprovados": 95,
-    "Proposta/Plano de Trabalho Cadastrados": 28,
-    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 16,
-    "Proposta/Plano de Trabalho em Análise": 2
+    "Proposta/Plano de Trabalho em Complementação": 15,
+    "Proposta/Plano de Trabalho Complementado em Análise": 1
    }
   },
   {
@@ -536,18 +701,50 @@
    "codigos": [
     "5400020260021"
    ],
-   "propostas_recebidas": 616,
-   "propostas_enviadas": 588,
-   "propostas_em_elaboracao": 28,
+   "propostas_recebidas": 617,
+   "propostas_enviadas": 590,
+   "propostas_em_elaboracao": 27,
    "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho em Complementação": 252,
-    "Proposta/Plano de Trabalho Enviado para Análise": 52,
-    "Proposta/Plano de Trabalho Complementado em Análise": 24,
-    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 147,
-    "Proposta/Plano de Trabalho Aprovados": 95,
-    "Proposta/Plano de Trabalho Cadastrados": 28,
+    "Proposta/Plano de Trabalho em Complementação": 257,
+    "Proposta/Plano de Trabalho Enviado para Análise": 54,
+    "Proposta/Plano de Trabalho Complementado em Análise": 18,
+    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 139,
+    "Proposta/Plano de Trabalho Cadastrados": 27,
+    "Proposta/Plano de Trabalho Aprovados": 105,
     "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 16,
-    "Proposta/Plano de Trabalho em Análise": 2
+    "Proposta/Plano de Trabalho em Análise": 1
+   }
+  },
+  {
+   "id": "8a206e9789f6",
+   "programa": "Fomento a Eventos Turísticos - Emendas Parlamentares de Comissão",
+   "orgao": "MINISTERIO DO TURISMO",
+   "natureza": "Administração Pública Estadual ou do Distrito Federal",
+   "canal": "beneficiario_especifico",
+   "modalidade": "CONVENIO",
+   "situacao": "DISPONIBILIZADO",
+   "abre": "2026-05-21",
+   "fecha": "2026-12-11",
+   "dias_restantes": 3,
+   "urgente": true,
+   "nova": false,
+   "aderente": false,
+   "temas": [],
+   "codigos": [
+    "5400020260021"
+   ],
+   "propostas_recebidas": 617,
+   "propostas_enviadas": 590,
+   "propostas_em_elaboracao": 27,
+   "propostas_por_situacao": {
+    "Proposta/Plano de Trabalho em Complementação": 257,
+    "Proposta/Plano de Trabalho Enviado para Análise": 54,
+    "Proposta/Plano de Trabalho Complementado em Análise": 18,
+    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 139,
+    "Proposta/Plano de Trabalho Cadastrados": 27,
+    "Proposta/Plano de Trabalho Aprovados": 105,
+    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 16,
+    "Proposta/Plano de Trabalho em Análise": 1
    }
   },
   {
@@ -568,18 +765,50 @@
    "codigos": [
     "5400020260021"
    ],
-   "propostas_recebidas": 616,
-   "propostas_enviadas": 588,
-   "propostas_em_elaboracao": 28,
+   "propostas_recebidas": 617,
+   "propostas_enviadas": 590,
+   "propostas_em_elaboracao": 27,
    "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho em Complementação": 252,
-    "Proposta/Plano de Trabalho Enviado para Análise": 52,
-    "Proposta/Plano de Trabalho Complementado em Análise": 24,
-    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 147,
-    "Proposta/Plano de Trabalho Aprovados": 95,
-    "Proposta/Plano de Trabalho Cadastrados": 28,
+    "Proposta/Plano de Trabalho em Complementação": 257,
+    "Proposta/Plano de Trabalho Enviado para Análise": 54,
+    "Proposta/Plano de Trabalho Complementado em Análise": 18,
+    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 139,
+    "Proposta/Plano de Trabalho Cadastrados": 27,
+    "Proposta/Plano de Trabalho Aprovados": 105,
     "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 16,
-    "Proposta/Plano de Trabalho em Análise": 2
+    "Proposta/Plano de Trabalho em Análise": 1
+   }
+  },
+  {
+   "id": "d7fcf8e4effd",
+   "programa": "Fomento a Eventos Turísticos - Emendas Parlamentares de Comissão",
+   "orgao": "MINISTERIO DO TURISMO",
+   "natureza": "Administração Pública Municipal",
+   "canal": "beneficiario_especifico",
+   "modalidade": "CONVENIO",
+   "situacao": "DISPONIBILIZADO",
+   "abre": "2026-05-21",
+   "fecha": "2026-12-11",
+   "dias_restantes": 3,
+   "urgente": true,
+   "nova": false,
+   "aderente": false,
+   "temas": [],
+   "codigos": [
+    "5400020260021"
+   ],
+   "propostas_recebidas": 617,
+   "propostas_enviadas": 590,
+   "propostas_em_elaboracao": 27,
+   "propostas_por_situacao": {
+    "Proposta/Plano de Trabalho em Complementação": 257,
+    "Proposta/Plano de Trabalho Enviado para Análise": 54,
+    "Proposta/Plano de Trabalho Complementado em Análise": 18,
+    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 139,
+    "Proposta/Plano de Trabalho Cadastrados": 27,
+    "Proposta/Plano de Trabalho Aprovados": 105,
+    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 16,
+    "Proposta/Plano de Trabalho em Análise": 1
    }
   },
   {
@@ -600,50 +829,18 @@
    "codigos": [
     "5400020260021"
    ],
-   "propostas_recebidas": 616,
-   "propostas_enviadas": 588,
-   "propostas_em_elaboracao": 28,
+   "propostas_recebidas": 617,
+   "propostas_enviadas": 590,
+   "propostas_em_elaboracao": 27,
    "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho em Complementação": 252,
-    "Proposta/Plano de Trabalho Enviado para Análise": 52,
-    "Proposta/Plano de Trabalho Complementado em Análise": 24,
-    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 147,
-    "Proposta/Plano de Trabalho Aprovados": 95,
-    "Proposta/Plano de Trabalho Cadastrados": 28,
+    "Proposta/Plano de Trabalho em Complementação": 257,
+    "Proposta/Plano de Trabalho Enviado para Análise": 54,
+    "Proposta/Plano de Trabalho Complementado em Análise": 18,
+    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 139,
+    "Proposta/Plano de Trabalho Cadastrados": 27,
+    "Proposta/Plano de Trabalho Aprovados": 105,
     "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 16,
-    "Proposta/Plano de Trabalho em Análise": 2
-   }
-  },
-  {
-   "id": "9425ba528d8e",
-   "programa": "Fomento a Eventos Turísticos - Emendas Parlamentares de Comissão",
-   "orgao": "MINISTERIO DO TURISMO",
-   "natureza": "Empresa pública/Sociedade de economia mista",
-   "canal": "beneficiario_especifico",
-   "modalidade": "CONVENIO",
-   "situacao": "DISPONIBILIZADO",
-   "abre": "2026-05-21",
-   "fecha": "2026-12-11",
-   "dias_restantes": 3,
-   "urgente": true,
-   "nova": false,
-   "aderente": false,
-   "temas": [],
-   "codigos": [
-    "5400020260021"
-   ],
-   "propostas_recebidas": 616,
-   "propostas_enviadas": 588,
-   "propostas_em_elaboracao": 28,
-   "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho em Complementação": 252,
-    "Proposta/Plano de Trabalho Enviado para Análise": 52,
-    "Proposta/Plano de Trabalho Complementado em Análise": 24,
-    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 147,
-    "Proposta/Plano de Trabalho Aprovados": 95,
-    "Proposta/Plano de Trabalho Cadastrados": 28,
-    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 16,
-    "Proposta/Plano de Trabalho em Análise": 2
+    "Proposta/Plano de Trabalho em Análise": 1
    }
   },
   {
@@ -664,18 +861,18 @@
    "codigos": [
     "5400020260021"
    ],
-   "propostas_recebidas": 616,
-   "propostas_enviadas": 588,
-   "propostas_em_elaboracao": 28,
+   "propostas_recebidas": 617,
+   "propostas_enviadas": 590,
+   "propostas_em_elaboracao": 27,
    "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho em Complementação": 252,
-    "Proposta/Plano de Trabalho Enviado para Análise": 52,
-    "Proposta/Plano de Trabalho Complementado em Análise": 24,
-    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 147,
-    "Proposta/Plano de Trabalho Aprovados": 95,
-    "Proposta/Plano de Trabalho Cadastrados": 28,
+    "Proposta/Plano de Trabalho em Complementação": 257,
+    "Proposta/Plano de Trabalho Enviado para Análise": 54,
+    "Proposta/Plano de Trabalho Complementado em Análise": 18,
+    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 139,
+    "Proposta/Plano de Trabalho Cadastrados": 27,
+    "Proposta/Plano de Trabalho Aprovados": 105,
     "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 16,
-    "Proposta/Plano de Trabalho em Análise": 2
+    "Proposta/Plano de Trabalho em Análise": 1
    }
   },
   {
@@ -696,18 +893,350 @@
    "codigos": [
     "5400020260021"
    ],
-   "propostas_recebidas": 616,
-   "propostas_enviadas": 588,
-   "propostas_em_elaboracao": 28,
+   "propostas_recebidas": 617,
+   "propostas_enviadas": 590,
+   "propostas_em_elaboracao": 27,
    "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho em Complementação": 252,
-    "Proposta/Plano de Trabalho Enviado para Análise": 52,
-    "Proposta/Plano de Trabalho Complementado em Análise": 24,
-    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 147,
-    "Proposta/Plano de Trabalho Aprovados": 95,
-    "Proposta/Plano de Trabalho Cadastrados": 28,
+    "Proposta/Plano de Trabalho em Complementação": 257,
+    "Proposta/Plano de Trabalho Enviado para Análise": 54,
+    "Proposta/Plano de Trabalho Complementado em Análise": 18,
+    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 139,
+    "Proposta/Plano de Trabalho Cadastrados": 27,
+    "Proposta/Plano de Trabalho Aprovados": 105,
     "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 16,
-    "Proposta/Plano de Trabalho em Análise": 2
+    "Proposta/Plano de Trabalho em Análise": 1
+   }
+  },
+  {
+   "id": "9425ba528d8e",
+   "programa": "Fomento a Eventos Turísticos - Emendas Parlamentares de Comissão",
+   "orgao": "MINISTERIO DO TURISMO",
+   "natureza": "Empresa pública/Sociedade de economia mista",
+   "canal": "beneficiario_especifico",
+   "modalidade": "CONVENIO",
+   "situacao": "DISPONIBILIZADO",
+   "abre": "2026-05-21",
+   "fecha": "2026-12-11",
+   "dias_restantes": 3,
+   "urgente": true,
+   "nova": false,
+   "aderente": false,
+   "temas": [],
+   "codigos": [
+    "5400020260021"
+   ],
+   "propostas_recebidas": 617,
+   "propostas_enviadas": 590,
+   "propostas_em_elaboracao": 27,
+   "propostas_por_situacao": {
+    "Proposta/Plano de Trabalho em Complementação": 257,
+    "Proposta/Plano de Trabalho Enviado para Análise": 54,
+    "Proposta/Plano de Trabalho Complementado em Análise": 18,
+    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 139,
+    "Proposta/Plano de Trabalho Cadastrados": 27,
+    "Proposta/Plano de Trabalho Aprovados": 105,
+    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 16,
+    "Proposta/Plano de Trabalho em Análise": 1
+   }
+  },
+  {
+   "id": "e0363dc62797",
+   "programa": "Fomento ao Setor Agropecuário - Emendas Individuais",
+   "orgao": "MINISTÉRIO DA AGRICULTURA E PECUÁRIA",
+   "natureza": "Empresa pública/Sociedade de economia mista",
+   "canal": "emenda",
+   "modalidade": "CONTRATO DE REPASSE / CONVENIO / CONVENIO OU CONTRATO DE REPASSE",
+   "situacao": "DISPONIBILIZADO",
+   "abre": "2026-02-10",
+   "fecha": "2026-12-11",
+   "dias_restantes": 3,
+   "urgente": true,
+   "nova": true,
+   "aderente": false,
+   "temas": [],
+   "codigos": [
+    "2200020260002"
+   ],
+   "propostas_recebidas": 250,
+   "propostas_enviadas": 250,
+   "propostas_em_elaboracao": 0,
+   "propostas_por_situacao": {
+    "Proposta/Plano de Trabalho Aprovados": 222,
+    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 2,
+    "Proposta/Plano de Trabalho Complementado em Análise": 7,
+    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 11,
+    "Proposta/Plano de Trabalho em Complementação": 7,
+    "Proposta Aprovada e Plano de Trabalho em Complementação": 1
+   }
+  },
+  {
+   "id": "71dd903ce336",
+   "programa": "Fomento ao Setor Agropecuário - Emendas Individuais",
+   "orgao": "MINISTÉRIO DA AGRICULTURA E PECUÁRIA",
+   "natureza": "Administração Pública Estadual ou do Distrito Federal",
+   "canal": "emenda",
+   "modalidade": "CONTRATO DE REPASSE / CONVENIO / CONVENIO OU CONTRATO DE REPASSE",
+   "situacao": "DISPONIBILIZADO",
+   "abre": "2026-02-10",
+   "fecha": "2026-12-11",
+   "dias_restantes": 3,
+   "urgente": true,
+   "nova": true,
+   "aderente": false,
+   "temas": [],
+   "codigos": [
+    "2200020260002"
+   ],
+   "propostas_recebidas": 250,
+   "propostas_enviadas": 250,
+   "propostas_em_elaboracao": 0,
+   "propostas_por_situacao": {
+    "Proposta/Plano de Trabalho Aprovados": 222,
+    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 2,
+    "Proposta/Plano de Trabalho Complementado em Análise": 7,
+    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 11,
+    "Proposta/Plano de Trabalho em Complementação": 7,
+    "Proposta Aprovada e Plano de Trabalho em Complementação": 1
+   }
+  },
+  {
+   "id": "ecd21e6d12d2",
+   "programa": "Fomento ao Setor Agropecuário - Emendas Individuais",
+   "orgao": "MINISTÉRIO DA AGRICULTURA E PECUÁRIA",
+   "natureza": "Administração Pública Estadual ou do Distrito Federal",
+   "canal": "beneficiario_especifico",
+   "modalidade": "CONTRATO DE REPASSE / CONVENIO / CONVENIO OU CONTRATO DE REPASSE",
+   "situacao": "DISPONIBILIZADO",
+   "abre": "2026-03-16",
+   "fecha": "2026-12-11",
+   "dias_restantes": 3,
+   "urgente": true,
+   "nova": true,
+   "aderente": false,
+   "temas": [],
+   "codigos": [
+    "2200020260002"
+   ],
+   "propostas_recebidas": 250,
+   "propostas_enviadas": 250,
+   "propostas_em_elaboracao": 0,
+   "propostas_por_situacao": {
+    "Proposta/Plano de Trabalho Aprovados": 222,
+    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 2,
+    "Proposta/Plano de Trabalho Complementado em Análise": 7,
+    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 11,
+    "Proposta/Plano de Trabalho em Complementação": 7,
+    "Proposta Aprovada e Plano de Trabalho em Complementação": 1
+   }
+  },
+  {
+   "id": "d71ff74d4c2e",
+   "programa": "Fomento ao Setor Agropecuário - Emendas Individuais",
+   "orgao": "MINISTÉRIO DA AGRICULTURA E PECUÁRIA",
+   "natureza": "Administração Pública Municipal",
+   "canal": "beneficiario_especifico",
+   "modalidade": "CONTRATO DE REPASSE / CONVENIO / CONVENIO OU CONTRATO DE REPASSE",
+   "situacao": "DISPONIBILIZADO",
+   "abre": "2026-03-16",
+   "fecha": "2026-12-11",
+   "dias_restantes": 3,
+   "urgente": true,
+   "nova": true,
+   "aderente": false,
+   "temas": [],
+   "codigos": [
+    "2200020260002"
+   ],
+   "propostas_recebidas": 250,
+   "propostas_enviadas": 250,
+   "propostas_em_elaboracao": 0,
+   "propostas_por_situacao": {
+    "Proposta/Plano de Trabalho Aprovados": 222,
+    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 2,
+    "Proposta/Plano de Trabalho Complementado em Análise": 7,
+    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 11,
+    "Proposta/Plano de Trabalho em Complementação": 7,
+    "Proposta Aprovada e Plano de Trabalho em Complementação": 1
+   }
+  },
+  {
+   "id": "85268833824a",
+   "programa": "Fomento ao Setor Agropecuário - Emendas Individuais",
+   "orgao": "MINISTÉRIO DA AGRICULTURA E PECUÁRIA",
+   "natureza": "Consórcio Público",
+   "canal": "emenda",
+   "modalidade": "CONTRATO DE REPASSE / CONVENIO / CONVENIO OU CONTRATO DE REPASSE",
+   "situacao": "DISPONIBILIZADO",
+   "abre": "2026-02-10",
+   "fecha": "2026-12-11",
+   "dias_restantes": 3,
+   "urgente": true,
+   "nova": true,
+   "aderente": false,
+   "temas": [],
+   "codigos": [
+    "2200020260002"
+   ],
+   "propostas_recebidas": 250,
+   "propostas_enviadas": 250,
+   "propostas_em_elaboracao": 0,
+   "propostas_por_situacao": {
+    "Proposta/Plano de Trabalho Aprovados": 222,
+    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 2,
+    "Proposta/Plano de Trabalho Complementado em Análise": 7,
+    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 11,
+    "Proposta/Plano de Trabalho em Complementação": 7,
+    "Proposta Aprovada e Plano de Trabalho em Complementação": 1
+   }
+  },
+  {
+   "id": "b3843df374e9",
+   "programa": "Fomento ao Setor Agropecuário - Emendas Individuais",
+   "orgao": "MINISTÉRIO DA AGRICULTURA E PECUÁRIA",
+   "natureza": "Consórcio Público",
+   "canal": "beneficiario_especifico",
+   "modalidade": "CONTRATO DE REPASSE / CONVENIO / CONVENIO OU CONTRATO DE REPASSE",
+   "situacao": "DISPONIBILIZADO",
+   "abre": "2026-03-16",
+   "fecha": "2026-12-11",
+   "dias_restantes": 3,
+   "urgente": true,
+   "nova": true,
+   "aderente": false,
+   "temas": [],
+   "codigos": [
+    "2200020260002"
+   ],
+   "propostas_recebidas": 250,
+   "propostas_enviadas": 250,
+   "propostas_em_elaboracao": 0,
+   "propostas_por_situacao": {
+    "Proposta/Plano de Trabalho Aprovados": 222,
+    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 2,
+    "Proposta/Plano de Trabalho Complementado em Análise": 7,
+    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 11,
+    "Proposta/Plano de Trabalho em Complementação": 7,
+    "Proposta Aprovada e Plano de Trabalho em Complementação": 1
+   }
+  },
+  {
+   "id": "1018611d8f83",
+   "programa": "Fomento ao Setor Agropecuário - Emendas Individuais",
+   "orgao": "MINISTÉRIO DA AGRICULTURA E PECUÁRIA",
+   "natureza": "Empresa pública/Sociedade de economia mista",
+   "canal": "beneficiario_especifico",
+   "modalidade": "CONTRATO DE REPASSE / CONVENIO / CONVENIO OU CONTRATO DE REPASSE",
+   "situacao": "DISPONIBILIZADO",
+   "abre": "2026-03-16",
+   "fecha": "2026-12-11",
+   "dias_restantes": 3,
+   "urgente": true,
+   "nova": true,
+   "aderente": false,
+   "temas": [],
+   "codigos": [
+    "2200020260002"
+   ],
+   "propostas_recebidas": 250,
+   "propostas_enviadas": 250,
+   "propostas_em_elaboracao": 0,
+   "propostas_por_situacao": {
+    "Proposta/Plano de Trabalho Aprovados": 222,
+    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 2,
+    "Proposta/Plano de Trabalho Complementado em Análise": 7,
+    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 11,
+    "Proposta/Plano de Trabalho em Complementação": 7,
+    "Proposta Aprovada e Plano de Trabalho em Complementação": 1
+   }
+  },
+  {
+   "id": "381254f34267",
+   "programa": "Fomento ao Setor Agropecuário - Emendas Individuais",
+   "orgao": "MINISTÉRIO DA AGRICULTURA E PECUÁRIA",
+   "natureza": "Administração Pública Municipal",
+   "canal": "emenda",
+   "modalidade": "CONTRATO DE REPASSE / CONVENIO / CONVENIO OU CONTRATO DE REPASSE",
+   "situacao": "DISPONIBILIZADO",
+   "abre": "2026-02-10",
+   "fecha": "2026-12-11",
+   "dias_restantes": 3,
+   "urgente": true,
+   "nova": true,
+   "aderente": false,
+   "temas": [],
+   "codigos": [
+    "2200020260002"
+   ],
+   "propostas_recebidas": 250,
+   "propostas_enviadas": 250,
+   "propostas_em_elaboracao": 0,
+   "propostas_por_situacao": {
+    "Proposta/Plano de Trabalho Aprovados": 222,
+    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 2,
+    "Proposta/Plano de Trabalho Complementado em Análise": 7,
+    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 11,
+    "Proposta/Plano de Trabalho em Complementação": 7,
+    "Proposta Aprovada e Plano de Trabalho em Complementação": 1
+   }
+  },
+  {
+   "id": "e70b25787a95",
+   "programa": "Fomento ao Setor Agropecuário - Termo de Fomento - Emendas Individuais",
+   "orgao": "MINISTÉRIO DA AGRICULTURA E PECUÁRIA",
+   "natureza": "Organização da Sociedade Civil",
+   "canal": "emenda",
+   "modalidade": "TERMO DE FOMENTO",
+   "situacao": "DISPONIBILIZADO",
+   "abre": "2026-02-10",
+   "fecha": "2026-12-11",
+   "dias_restantes": 3,
+   "urgente": true,
+   "nova": true,
+   "aderente": false,
+   "temas": [],
+   "codigos": [
+    "2200020260003"
+   ],
+   "propostas_recebidas": 140,
+   "propostas_enviadas": 139,
+   "propostas_em_elaboracao": 1,
+   "propostas_por_situacao": {
+    "Proposta/Plano de Trabalho em Complementação": 18,
+    "Proposta/Plano de Trabalho Complementado em Análise": 26,
+    "Proposta/Plano de Trabalho Aprovados": 67,
+    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 13,
+    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 15,
+    "Proposta/Plano de Trabalho Cadastrados": 1
+   }
+  },
+  {
+   "id": "07739c9aca14",
+   "programa": "Fomento ao Setor Agropecuário - Termo de Fomento - Emendas Individuais",
+   "orgao": "MINISTÉRIO DA AGRICULTURA E PECUÁRIA",
+   "natureza": "Organização da Sociedade Civil",
+   "canal": "beneficiario_especifico",
+   "modalidade": "TERMO DE FOMENTO",
+   "situacao": "DISPONIBILIZADO",
+   "abre": "2026-05-07",
+   "fecha": "2026-12-11",
+   "dias_restantes": 3,
+   "urgente": true,
+   "nova": true,
+   "aderente": false,
+   "temas": [],
+   "codigos": [
+    "2200020260003"
+   ],
+   "propostas_recebidas": 140,
+   "propostas_enviadas": 139,
+   "propostas_em_elaboracao": 1,
+   "propostas_por_situacao": {
+    "Proposta/Plano de Trabalho em Complementação": 18,
+    "Proposta/Plano de Trabalho Complementado em Análise": 26,
+    "Proposta/Plano de Trabalho Aprovados": 67,
+    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 13,
+    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 15,
+    "Proposta/Plano de Trabalho Cadastrados": 1
    }
   },
   {
@@ -781,9 +1310,9 @@
    "propostas_em_elaboracao": 0,
    "propostas_por_situacao": {
     "Proposta/Plano de Trabalho Aprovados": 55,
-    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 1,
     "Proposta/Plano de Trabalho Enviado para Análise": 1,
-    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 1
+    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 1,
+    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 1
    }
   },
   {
@@ -809,9 +1338,9 @@
    "propostas_em_elaboracao": 0,
    "propostas_por_situacao": {
     "Proposta/Plano de Trabalho Aprovados": 55,
-    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 1,
     "Proposta/Plano de Trabalho Enviado para Análise": 1,
-    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 1
+    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 1,
+    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 1
    }
   },
   {
@@ -837,41 +1366,9 @@
    "propostas_em_elaboracao": 0,
    "propostas_por_situacao": {
     "Proposta/Plano de Trabalho Aprovados": 55,
-    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 1,
     "Proposta/Plano de Trabalho Enviado para Análise": 1,
-    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 1
-   }
-  },
-  {
-   "id": "028a5e9d3cbc",
-   "programa": "Apoio a Implantacao e Modernizacao de Infraestrutura para Esporte Amador, Educacional, Recreativo e de Lazer - SNEAELIS (Emenda de Comissao - RP8)",
-   "orgao": "MINISTERIO DO ESPORTE",
-   "natureza": "Administração Pública Municipal",
-   "canal": "emenda",
-   "modalidade": "CONTRATO DE REPASSE / CONVENIO / CONVENIO OU CONTRATO DE REPASSE",
-   "situacao": "DISPONIBILIZADO",
-   "abre": "2026-05-07",
-   "fecha": "2026-12-13",
-   "dias_restantes": 5,
-   "urgente": true,
-   "nova": false,
-   "aderente": false,
-   "temas": [],
-   "codigos": [
-    "5100020260027"
-   ],
-   "propostas_recebidas": 381,
-   "propostas_enviadas": 381,
-   "propostas_em_elaboracao": 0,
-   "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho Aprovados": 339,
-    "Proposta Aprovada e Plano de Trabalho em Complementação": 17,
-    "Proposta Aprovada e Plano de Trabalho em Análise": 2,
-    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 4,
-    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 4,
-    "Proposta/Plano de Trabalho em Complementação": 10,
-    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 4,
-    "Proposta/Plano de Trabalho Complementado em Análise": 1
+    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 1,
+    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 1
    }
   },
   {
@@ -896,14 +1393,15 @@
    "propostas_enviadas": 381,
    "propostas_em_elaboracao": 0,
    "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho Aprovados": 339,
+    "Proposta/Plano de Trabalho Aprovados": 341,
+    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 1,
     "Proposta Aprovada e Plano de Trabalho em Complementação": 17,
-    "Proposta Aprovada e Plano de Trabalho em Análise": 2,
-    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 4,
+    "Proposta/Plano de Trabalho Complementado em Análise": 1,
     "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 4,
-    "Proposta/Plano de Trabalho em Complementação": 10,
+    "Proposta/Plano de Trabalho em Complementação": 9,
+    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 2,
     "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 4,
-    "Proposta/Plano de Trabalho Complementado em Análise": 1
+    "Proposta Aprovada e Plano de Trabalho em Análise": 2
    }
   },
   {
@@ -928,14 +1426,48 @@
    "propostas_enviadas": 381,
    "propostas_em_elaboracao": 0,
    "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho Aprovados": 339,
+    "Proposta/Plano de Trabalho Aprovados": 341,
+    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 1,
     "Proposta Aprovada e Plano de Trabalho em Complementação": 17,
-    "Proposta Aprovada e Plano de Trabalho em Análise": 2,
-    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 4,
+    "Proposta/Plano de Trabalho Complementado em Análise": 1,
     "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 4,
-    "Proposta/Plano de Trabalho em Complementação": 10,
+    "Proposta/Plano de Trabalho em Complementação": 9,
+    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 2,
     "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 4,
-    "Proposta/Plano de Trabalho Complementado em Análise": 1
+    "Proposta Aprovada e Plano de Trabalho em Análise": 2
+   }
+  },
+  {
+   "id": "028a5e9d3cbc",
+   "programa": "Apoio a Implantacao e Modernizacao de Infraestrutura para Esporte Amador, Educacional, Recreativo e de Lazer - SNEAELIS (Emenda de Comissao - RP8)",
+   "orgao": "MINISTERIO DO ESPORTE",
+   "natureza": "Administração Pública Municipal",
+   "canal": "emenda",
+   "modalidade": "CONTRATO DE REPASSE / CONVENIO / CONVENIO OU CONTRATO DE REPASSE",
+   "situacao": "DISPONIBILIZADO",
+   "abre": "2026-05-07",
+   "fecha": "2026-12-13",
+   "dias_restantes": 5,
+   "urgente": true,
+   "nova": false,
+   "aderente": false,
+   "temas": [],
+   "codigos": [
+    "5100020260027"
+   ],
+   "propostas_recebidas": 381,
+   "propostas_enviadas": 381,
+   "propostas_em_elaboracao": 0,
+   "propostas_por_situacao": {
+    "Proposta/Plano de Trabalho Aprovados": 341,
+    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 1,
+    "Proposta Aprovada e Plano de Trabalho em Complementação": 17,
+    "Proposta/Plano de Trabalho Complementado em Análise": 1,
+    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 4,
+    "Proposta/Plano de Trabalho em Complementação": 9,
+    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 2,
+    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 4,
+    "Proposta Aprovada e Plano de Trabalho em Análise": 2
    }
   },
   {
@@ -960,13 +1492,14 @@
    "propostas_enviadas": 139,
    "propostas_em_elaboracao": 0,
    "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho Aprovados": 89,
-    "Proposta Aprovada e Plano de Trabalho em Complementação": 14,
-    "Proposta Aprovada e Plano de Trabalho em Análise": 6,
-    "Proposta/Plano de Trabalho Complementado em Análise": 2,
-    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 21,
-    "Proposta/Plano de Trabalho em Complementação": 3,
+    "Proposta/Plano de Trabalho Aprovados": 91,
+    "Proposta Aprovada e Plano de Trabalho em Complementação": 13,
     "Proposta/Plano de Trabalho Enviado para Análise": 2,
+    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 20,
+    "Proposta Aprovada e Plano de Trabalho em Análise": 6,
+    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 1,
+    "Proposta/Plano de Trabalho Complementado em Análise": 1,
+    "Proposta/Plano de Trabalho em Complementação": 3,
     "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 2
    }
   },
@@ -992,45 +1525,14 @@
    "propostas_enviadas": 139,
    "propostas_em_elaboracao": 0,
    "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho Aprovados": 89,
-    "Proposta Aprovada e Plano de Trabalho em Complementação": 14,
-    "Proposta Aprovada e Plano de Trabalho em Análise": 6,
-    "Proposta/Plano de Trabalho Complementado em Análise": 2,
-    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 21,
-    "Proposta/Plano de Trabalho em Complementação": 3,
+    "Proposta/Plano de Trabalho Aprovados": 91,
+    "Proposta Aprovada e Plano de Trabalho em Complementação": 13,
     "Proposta/Plano de Trabalho Enviado para Análise": 2,
-    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 2
-   }
-  },
-  {
-   "id": "7240e0d10538",
-   "programa": "Desenvolvimento de Atividades e Apoio a Programas, Eventos e Projetos de Esporte Amador, Educacao, Lazer e Inclusao Social - SNEAELIS (Emenda Parlamentar Individual - RP6 - Convênio)",
-   "orgao": "MINISTERIO DO ESPORTE",
-   "natureza": "Administração Pública Municipal",
-   "canal": "emenda",
-   "modalidade": "CONVENIO",
-   "situacao": "DISPONIBILIZADO",
-   "abre": "2026-02-20",
-   "fecha": "2026-12-13",
-   "dias_restantes": 5,
-   "urgente": true,
-   "nova": false,
-   "aderente": false,
-   "temas": [],
-   "codigos": [
-    "5100020260013"
-   ],
-   "propostas_recebidas": 139,
-   "propostas_enviadas": 139,
-   "propostas_em_elaboracao": 0,
-   "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho Aprovados": 89,
-    "Proposta Aprovada e Plano de Trabalho em Complementação": 14,
+    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 20,
     "Proposta Aprovada e Plano de Trabalho em Análise": 6,
-    "Proposta/Plano de Trabalho Complementado em Análise": 2,
-    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 21,
+    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 1,
+    "Proposta/Plano de Trabalho Complementado em Análise": 1,
     "Proposta/Plano de Trabalho em Complementação": 3,
-    "Proposta/Plano de Trabalho Enviado para Análise": 2,
     "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 2
    }
   },
@@ -1056,13 +1558,47 @@
    "propostas_enviadas": 139,
    "propostas_em_elaboracao": 0,
    "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho Aprovados": 89,
-    "Proposta Aprovada e Plano de Trabalho em Complementação": 14,
-    "Proposta Aprovada e Plano de Trabalho em Análise": 6,
-    "Proposta/Plano de Trabalho Complementado em Análise": 2,
-    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 21,
-    "Proposta/Plano de Trabalho em Complementação": 3,
+    "Proposta/Plano de Trabalho Aprovados": 91,
+    "Proposta Aprovada e Plano de Trabalho em Complementação": 13,
     "Proposta/Plano de Trabalho Enviado para Análise": 2,
+    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 20,
+    "Proposta Aprovada e Plano de Trabalho em Análise": 6,
+    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 1,
+    "Proposta/Plano de Trabalho Complementado em Análise": 1,
+    "Proposta/Plano de Trabalho em Complementação": 3,
+    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 2
+   }
+  },
+  {
+   "id": "7240e0d10538",
+   "programa": "Desenvolvimento de Atividades e Apoio a Programas, Eventos e Projetos de Esporte Amador, Educacao, Lazer e Inclusao Social - SNEAELIS (Emenda Parlamentar Individual - RP6 - Convênio)",
+   "orgao": "MINISTERIO DO ESPORTE",
+   "natureza": "Administração Pública Municipal",
+   "canal": "emenda",
+   "modalidade": "CONVENIO",
+   "situacao": "DISPONIBILIZADO",
+   "abre": "2026-02-20",
+   "fecha": "2026-12-13",
+   "dias_restantes": 5,
+   "urgente": true,
+   "nova": false,
+   "aderente": false,
+   "temas": [],
+   "codigos": [
+    "5100020260013"
+   ],
+   "propostas_recebidas": 139,
+   "propostas_enviadas": 139,
+   "propostas_em_elaboracao": 0,
+   "propostas_por_situacao": {
+    "Proposta/Plano de Trabalho Aprovados": 91,
+    "Proposta Aprovada e Plano de Trabalho em Complementação": 13,
+    "Proposta/Plano de Trabalho Enviado para Análise": 2,
+    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 20,
+    "Proposta Aprovada e Plano de Trabalho em Análise": 6,
+    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 1,
+    "Proposta/Plano de Trabalho Complementado em Análise": 1,
+    "Proposta/Plano de Trabalho em Complementação": 3,
     "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 2
    }
   },
@@ -1089,15 +1625,13 @@
    "propostas_em_elaboracao": 6,
    "propostas_por_situacao": {
     "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 34,
+    "Proposta Aprovada e Plano de Trabalho em Complementação": 23,
     "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 38,
-    "Proposta/Plano de Trabalho Aprovados": 697,
-    "Proposta Aprovada e Plano de Trabalho em Complementação": 22,
-    "Proposta Aprovada e Plano de Trabalho em Análise": 7,
-    "Proposta/Plano de Trabalho em Complementação": 3,
+    "Proposta Aprovada e Plano de Trabalho em Análise": 6,
+    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 5,
+    "Proposta/Plano de Trabalho Aprovados": 699,
+    "Proposta/Plano de Trabalho em Complementação": 5,
     "Proposta/Plano de Trabalho Cadastrados": 6,
-    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 1,
-    "Proposta/Plano de Trabalho Complementado em Análise": 1,
-    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 7,
     "Proposta/Plano de Trabalho em Análise": 2
    }
   },
@@ -1123,46 +1657,14 @@
    "propostas_enviadas": 375,
    "propostas_em_elaboracao": 0,
    "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho Aprovados": 157,
-    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 6,
-    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 5,
-    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 126,
-    "Proposta/Plano de Trabalho em Complementação": 8,
+    "Proposta/Plano de Trabalho Aprovados": 170,
     "Proposta Aprovada e Plano de Trabalho em Análise": 8,
-    "Proposta Aprovada e Plano de Trabalho em Complementação": 57,
-    "Proposta/Plano de Trabalho Complementado em Análise": 8
-   }
-  },
-  {
-   "id": "a6e6f960468b",
-   "programa": "Desenvolvimento de Atividades e Apoio a Programas, Eventos e Projetos de Esporte Amador, Educacao, Lazer e Inclusao Social - SNEAELIS (Emenda de Comissao - RP8 - Convenio)",
-   "orgao": "MINISTERIO DO ESPORTE",
-   "natureza": "Administração Pública Municipal",
-   "canal": "emenda",
-   "modalidade": "CONVENIO",
-   "situacao": "DISPONIBILIZADO",
-   "abre": "2026-05-06",
-   "fecha": "2026-12-13",
-   "dias_restantes": 5,
-   "urgente": true,
-   "nova": false,
-   "aderente": false,
-   "temas": [],
-   "codigos": [
-    "5100020260026"
-   ],
-   "propostas_recebidas": 375,
-   "propostas_enviadas": 375,
-   "propostas_em_elaboracao": 0,
-   "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho Aprovados": 157,
-    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 6,
-    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 5,
-    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 126,
+    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 122,
+    "Proposta Aprovada e Plano de Trabalho em Complementação": 48,
+    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 7,
     "Proposta/Plano de Trabalho em Complementação": 8,
-    "Proposta Aprovada e Plano de Trabalho em Análise": 8,
-    "Proposta Aprovada e Plano de Trabalho em Complementação": 57,
-    "Proposta/Plano de Trabalho Complementado em Análise": 8
+    "Proposta/Plano de Trabalho Complementado em Análise": 7,
+    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 5
    }
   },
   {
@@ -1187,14 +1689,46 @@
    "propostas_enviadas": 375,
    "propostas_em_elaboracao": 0,
    "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho Aprovados": 157,
-    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 6,
-    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 5,
-    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 126,
-    "Proposta/Plano de Trabalho em Complementação": 8,
+    "Proposta/Plano de Trabalho Aprovados": 170,
     "Proposta Aprovada e Plano de Trabalho em Análise": 8,
-    "Proposta Aprovada e Plano de Trabalho em Complementação": 57,
-    "Proposta/Plano de Trabalho Complementado em Análise": 8
+    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 122,
+    "Proposta Aprovada e Plano de Trabalho em Complementação": 48,
+    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 7,
+    "Proposta/Plano de Trabalho em Complementação": 8,
+    "Proposta/Plano de Trabalho Complementado em Análise": 7,
+    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 5
+   }
+  },
+  {
+   "id": "a6e6f960468b",
+   "programa": "Desenvolvimento de Atividades e Apoio a Programas, Eventos e Projetos de Esporte Amador, Educacao, Lazer e Inclusao Social - SNEAELIS (Emenda de Comissao - RP8 - Convenio)",
+   "orgao": "MINISTERIO DO ESPORTE",
+   "natureza": "Administração Pública Municipal",
+   "canal": "emenda",
+   "modalidade": "CONVENIO",
+   "situacao": "DISPONIBILIZADO",
+   "abre": "2026-05-06",
+   "fecha": "2026-12-13",
+   "dias_restantes": 5,
+   "urgente": true,
+   "nova": false,
+   "aderente": false,
+   "temas": [],
+   "codigos": [
+    "5100020260026"
+   ],
+   "propostas_recebidas": 375,
+   "propostas_enviadas": 375,
+   "propostas_em_elaboracao": 0,
+   "propostas_por_situacao": {
+    "Proposta/Plano de Trabalho Aprovados": 170,
+    "Proposta Aprovada e Plano de Trabalho em Análise": 8,
+    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 122,
+    "Proposta Aprovada e Plano de Trabalho em Complementação": 48,
+    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 7,
+    "Proposta/Plano de Trabalho em Complementação": 8,
+    "Proposta/Plano de Trabalho Complementado em Análise": 7,
+    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 5
    }
   },
   {
@@ -1219,13 +1753,13 @@
    "propostas_enviadas": 289,
    "propostas_em_elaboracao": 0,
    "propostas_por_situacao": {
-    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 24,
+    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 22,
     "Proposta Aprovada e Plano de Trabalho em Complementação": 18,
     "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 9,
-    "Proposta/Plano de Trabalho Aprovados": 233,
-    "Proposta Aprovada e Plano de Trabalho em Análise": 2,
+    "Proposta/Plano de Trabalho Aprovados": 235,
+    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 2,
     "Proposta/Plano de Trabalho Enviado para Análise": 1,
-    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 2
+    "Proposta Aprovada e Plano de Trabalho em Análise": 2
    }
   },
   {
@@ -1304,9 +1838,9 @@
    "propostas_por_situacao": {
     "Proposta/Plano de Trabalho Aprovados": 15,
     "Proposta/Plano de Trabalho em Complementação": 1,
-    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 1,
     "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 1,
-    "Proposta/Plano de Trabalho Complementado em Análise": 1
+    "Proposta/Plano de Trabalho Complementado em Análise": 1,
+    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 1
    }
   },
   {
@@ -1327,47 +1861,17 @@
    "codigos": [
     "5400020260002"
    ],
-   "propostas_recebidas": 67,
-   "propostas_enviadas": 63,
-   "propostas_em_elaboracao": 4,
+   "propostas_recebidas": 68,
+   "propostas_enviadas": 65,
+   "propostas_em_elaboracao": 3,
    "propostas_por_situacao": {
     "Proposta/Plano de Trabalho Complementado em Análise": 21,
+    "Proposta/Plano de Trabalho Enviado para Análise": 2,
     "Proposta/Plano de Trabalho em Complementação": 8,
-    "Proposta/Plano de Trabalho Aprovados": 28,
     "Proposta Aprovada e Plano de Trabalho em Análise": 1,
-    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 4,
-    "Proposta/Plano de Trabalho Cadastrados": 4,
-    "Proposta/Plano de Trabalho em Análise": 1
-   }
-  },
-  {
-   "id": "350d8d002a19",
-   "programa": "APOIO A PROJETOS DE INFRAESTRUTURA TURÍSTICA - CONTRATO DE REPASSE - PROPONENTE ESPECIFICO",
-   "orgao": "MINISTERIO DO TURISMO",
-   "natureza": "Consórcio Público",
-   "canal": "beneficiario_especifico",
-   "modalidade": "CONTRATO DE REPASSE",
-   "situacao": "DISPONIBILIZADO",
-   "abre": "2026-01-29",
-   "fecha": "2026-12-15",
-   "dias_restantes": 7,
-   "urgente": true,
-   "nova": false,
-   "aderente": false,
-   "temas": [],
-   "codigos": [
-    "5400020260002"
-   ],
-   "propostas_recebidas": 67,
-   "propostas_enviadas": 63,
-   "propostas_em_elaboracao": 4,
-   "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho Complementado em Análise": 21,
-    "Proposta/Plano de Trabalho em Complementação": 8,
     "Proposta/Plano de Trabalho Aprovados": 28,
-    "Proposta Aprovada e Plano de Trabalho em Análise": 1,
+    "Proposta/Plano de Trabalho Cadastrados": 3,
     "Proposta/Plano de Trabalho Complementado Enviado para Análise": 4,
-    "Proposta/Plano de Trabalho Cadastrados": 4,
     "Proposta/Plano de Trabalho em Análise": 1
    }
   },
@@ -1389,28 +1893,29 @@
    "codigos": [
     "5400020260002"
    ],
-   "propostas_recebidas": 67,
-   "propostas_enviadas": 63,
-   "propostas_em_elaboracao": 4,
+   "propostas_recebidas": 68,
+   "propostas_enviadas": 65,
+   "propostas_em_elaboracao": 3,
    "propostas_por_situacao": {
     "Proposta/Plano de Trabalho Complementado em Análise": 21,
+    "Proposta/Plano de Trabalho Enviado para Análise": 2,
     "Proposta/Plano de Trabalho em Complementação": 8,
-    "Proposta/Plano de Trabalho Aprovados": 28,
     "Proposta Aprovada e Plano de Trabalho em Análise": 1,
+    "Proposta/Plano de Trabalho Aprovados": 28,
+    "Proposta/Plano de Trabalho Cadastrados": 3,
     "Proposta/Plano de Trabalho Complementado Enviado para Análise": 4,
-    "Proposta/Plano de Trabalho Cadastrados": 4,
     "Proposta/Plano de Trabalho em Análise": 1
    }
   },
   {
-   "id": "016960297ad6",
-   "programa": "Fomento a Eventos Turísticos - Emendas Parlamentares de Bancada",
+   "id": "350d8d002a19",
+   "programa": "APOIO A PROJETOS DE INFRAESTRUTURA TURÍSTICA - CONTRATO DE REPASSE - PROPONENTE ESPECIFICO",
    "orgao": "MINISTERIO DO TURISMO",
-   "natureza": "Administração Pública Municipal",
-   "canal": "emenda",
-   "modalidade": "CONVENIO",
+   "natureza": "Consórcio Público",
+   "canal": "beneficiario_especifico",
+   "modalidade": "CONTRATO DE REPASSE",
    "situacao": "DISPONIBILIZADO",
-   "abre": "2026-04-13",
+   "abre": "2026-01-29",
    "fecha": "2026-12-15",
    "dias_restantes": 7,
    "urgente": true,
@@ -1418,18 +1923,19 @@
    "aderente": false,
    "temas": [],
    "codigos": [
-    "5400020260019"
+    "5400020260002"
    ],
-   "propostas_recebidas": 194,
-   "propostas_enviadas": 155,
-   "propostas_em_elaboracao": 39,
+   "propostas_recebidas": 68,
+   "propostas_enviadas": 65,
+   "propostas_em_elaboracao": 3,
    "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho Aprovados": 19,
-    "Proposta/Plano de Trabalho Cadastrados": 39,
-    "Proposta/Plano de Trabalho em Complementação": 126,
-    "Proposta/Plano de Trabalho Enviado para Análise": 4,
-    "Proposta/Plano de Trabalho Complementado em Análise": 3,
-    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 2,
+    "Proposta/Plano de Trabalho Complementado em Análise": 21,
+    "Proposta/Plano de Trabalho Enviado para Análise": 2,
+    "Proposta/Plano de Trabalho em Complementação": 8,
+    "Proposta Aprovada e Plano de Trabalho em Análise": 1,
+    "Proposta/Plano de Trabalho Aprovados": 28,
+    "Proposta/Plano de Trabalho Cadastrados": 3,
+    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 4,
     "Proposta/Plano de Trabalho em Análise": 1
    }
   },
@@ -1455,13 +1961,42 @@
    "propostas_enviadas": 155,
    "propostas_em_elaboracao": 39,
    "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho Aprovados": 19,
     "Proposta/Plano de Trabalho Cadastrados": 39,
+    "Proposta/Plano de Trabalho Complementado em Análise": 5,
+    "Proposta/Plano de Trabalho Enviado para Análise": 3,
     "Proposta/Plano de Trabalho em Complementação": 126,
-    "Proposta/Plano de Trabalho Enviado para Análise": 4,
-    "Proposta/Plano de Trabalho Complementado em Análise": 3,
-    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 2,
-    "Proposta/Plano de Trabalho em Análise": 1
+    "Proposta/Plano de Trabalho Aprovados": 19,
+    "Proposta/Plano de Trabalho em Análise": 2
+   }
+  },
+  {
+   "id": "016960297ad6",
+   "programa": "Fomento a Eventos Turísticos - Emendas Parlamentares de Bancada",
+   "orgao": "MINISTERIO DO TURISMO",
+   "natureza": "Administração Pública Municipal",
+   "canal": "emenda",
+   "modalidade": "CONVENIO",
+   "situacao": "DISPONIBILIZADO",
+   "abre": "2026-04-13",
+   "fecha": "2026-12-15",
+   "dias_restantes": 7,
+   "urgente": true,
+   "nova": false,
+   "aderente": false,
+   "temas": [],
+   "codigos": [
+    "5400020260019"
+   ],
+   "propostas_recebidas": 194,
+   "propostas_enviadas": 155,
+   "propostas_em_elaboracao": 39,
+   "propostas_por_situacao": {
+    "Proposta/Plano de Trabalho Cadastrados": 39,
+    "Proposta/Plano de Trabalho Complementado em Análise": 5,
+    "Proposta/Plano de Trabalho Enviado para Análise": 3,
+    "Proposta/Plano de Trabalho em Complementação": 126,
+    "Proposta/Plano de Trabalho Aprovados": 19,
+    "Proposta/Plano de Trabalho em Análise": 2
    }
   },
   {
@@ -1486,13 +2021,12 @@
    "propostas_enviadas": 155,
    "propostas_em_elaboracao": 39,
    "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho Aprovados": 19,
     "Proposta/Plano de Trabalho Cadastrados": 39,
+    "Proposta/Plano de Trabalho Complementado em Análise": 5,
+    "Proposta/Plano de Trabalho Enviado para Análise": 3,
     "Proposta/Plano de Trabalho em Complementação": 126,
-    "Proposta/Plano de Trabalho Enviado para Análise": 4,
-    "Proposta/Plano de Trabalho Complementado em Análise": 3,
-    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 2,
-    "Proposta/Plano de Trabalho em Análise": 1
+    "Proposta/Plano de Trabalho Aprovados": 19,
+    "Proposta/Plano de Trabalho em Análise": 2
    }
   },
   {
@@ -1517,20 +2051,19 @@
    "propostas_enviadas": 155,
    "propostas_em_elaboracao": 39,
    "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho Aprovados": 19,
     "Proposta/Plano de Trabalho Cadastrados": 39,
+    "Proposta/Plano de Trabalho Complementado em Análise": 5,
+    "Proposta/Plano de Trabalho Enviado para Análise": 3,
     "Proposta/Plano de Trabalho em Complementação": 126,
-    "Proposta/Plano de Trabalho Enviado para Análise": 4,
-    "Proposta/Plano de Trabalho Complementado em Análise": 3,
-    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 2,
-    "Proposta/Plano de Trabalho em Análise": 1
+    "Proposta/Plano de Trabalho Aprovados": 19,
+    "Proposta/Plano de Trabalho em Análise": 2
    }
   },
   {
-   "id": "fa0a37924b82",
+   "id": "fbb5f843972e",
    "programa": "Fomento a Eventos Turísticos - Recurso de Programação",
    "orgao": "MINISTERIO DO TURISMO",
-   "natureza": "Administração Pública Municipal",
+   "natureza": "Empresa pública/Sociedade de economia mista",
    "canal": "beneficiario_especifico",
    "modalidade": "CONVENIO",
    "situacao": "DISPONIBILIZADO",
@@ -1544,17 +2077,17 @@
    "codigos": [
     "5400020260001"
    ],
-   "propostas_recebidas": 306,
-   "propostas_enviadas": 284,
-   "propostas_em_elaboracao": 22,
+   "propostas_recebidas": 311,
+   "propostas_enviadas": 287,
+   "propostas_em_elaboracao": 24,
    "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho Complementado em Análise": 8,
-    "Proposta/Plano de Trabalho Enviado para Análise": 50,
-    "Proposta/Plano de Trabalho em Complementação": 43,
+    "Proposta/Plano de Trabalho Enviado para Análise": 52,
+    "Proposta/Plano de Trabalho em Complementação": 44,
     "Proposta/Plano de Trabalho Rejeitados": 2,
-    "Proposta/Plano de Trabalho Aprovados": 133,
+    "Proposta/Plano de Trabalho Aprovados": 136,
+    "Proposta/Plano de Trabalho Cadastrados": 24,
     "Proposta/Plano de Trabalho Complementado Enviado para Análise": 44,
-    "Proposta/Plano de Trabalho Cadastrados": 22,
+    "Proposta/Plano de Trabalho Complementado em Análise": 5,
     "Proposta/Plano de Trabalho em Análise": 4
    }
   },
@@ -1576,25 +2109,25 @@
    "codigos": [
     "5400020260001"
    ],
-   "propostas_recebidas": 306,
-   "propostas_enviadas": 284,
-   "propostas_em_elaboracao": 22,
+   "propostas_recebidas": 311,
+   "propostas_enviadas": 287,
+   "propostas_em_elaboracao": 24,
    "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho Complementado em Análise": 8,
-    "Proposta/Plano de Trabalho Enviado para Análise": 50,
-    "Proposta/Plano de Trabalho em Complementação": 43,
+    "Proposta/Plano de Trabalho Enviado para Análise": 52,
+    "Proposta/Plano de Trabalho em Complementação": 44,
     "Proposta/Plano de Trabalho Rejeitados": 2,
-    "Proposta/Plano de Trabalho Aprovados": 133,
+    "Proposta/Plano de Trabalho Aprovados": 136,
+    "Proposta/Plano de Trabalho Cadastrados": 24,
     "Proposta/Plano de Trabalho Complementado Enviado para Análise": 44,
-    "Proposta/Plano de Trabalho Cadastrados": 22,
+    "Proposta/Plano de Trabalho Complementado em Análise": 5,
     "Proposta/Plano de Trabalho em Análise": 4
    }
   },
   {
-   "id": "fbb5f843972e",
+   "id": "fa0a37924b82",
    "programa": "Fomento a Eventos Turísticos - Recurso de Programação",
    "orgao": "MINISTERIO DO TURISMO",
-   "natureza": "Empresa pública/Sociedade de economia mista",
+   "natureza": "Administração Pública Municipal",
    "canal": "beneficiario_especifico",
    "modalidade": "CONVENIO",
    "situacao": "DISPONIBILIZADO",
@@ -1608,17 +2141,17 @@
    "codigos": [
     "5400020260001"
    ],
-   "propostas_recebidas": 306,
-   "propostas_enviadas": 284,
-   "propostas_em_elaboracao": 22,
+   "propostas_recebidas": 311,
+   "propostas_enviadas": 287,
+   "propostas_em_elaboracao": 24,
    "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho Complementado em Análise": 8,
-    "Proposta/Plano de Trabalho Enviado para Análise": 50,
-    "Proposta/Plano de Trabalho em Complementação": 43,
+    "Proposta/Plano de Trabalho Enviado para Análise": 52,
+    "Proposta/Plano de Trabalho em Complementação": 44,
     "Proposta/Plano de Trabalho Rejeitados": 2,
-    "Proposta/Plano de Trabalho Aprovados": 133,
+    "Proposta/Plano de Trabalho Aprovados": 136,
+    "Proposta/Plano de Trabalho Cadastrados": 24,
     "Proposta/Plano de Trabalho Complementado Enviado para Análise": 44,
-    "Proposta/Plano de Trabalho Cadastrados": 22,
+    "Proposta/Plano de Trabalho Complementado em Análise": 5,
     "Proposta/Plano de Trabalho em Análise": 4
    }
   },
@@ -1640,17 +2173,17 @@
    "codigos": [
     "5400020260001"
    ],
-   "propostas_recebidas": 306,
-   "propostas_enviadas": 284,
-   "propostas_em_elaboracao": 22,
+   "propostas_recebidas": 311,
+   "propostas_enviadas": 287,
+   "propostas_em_elaboracao": 24,
    "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho Complementado em Análise": 8,
-    "Proposta/Plano de Trabalho Enviado para Análise": 50,
-    "Proposta/Plano de Trabalho em Complementação": 43,
+    "Proposta/Plano de Trabalho Enviado para Análise": 52,
+    "Proposta/Plano de Trabalho em Complementação": 44,
     "Proposta/Plano de Trabalho Rejeitados": 2,
-    "Proposta/Plano de Trabalho Aprovados": 133,
+    "Proposta/Plano de Trabalho Aprovados": 136,
+    "Proposta/Plano de Trabalho Cadastrados": 24,
     "Proposta/Plano de Trabalho Complementado Enviado para Análise": 44,
-    "Proposta/Plano de Trabalho Cadastrados": 22,
+    "Proposta/Plano de Trabalho Complementado em Análise": 5,
     "Proposta/Plano de Trabalho em Análise": 4
    }
   },
@@ -1730,7 +2263,8 @@
    "propostas_por_situacao": {
     "Proposta/Plano de Trabalho Aprovados": 16,
     "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 16,
-    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 2
+    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 1,
+    "Proposta/Plano de Trabalho em Complementação": 1
    }
   },
   {
@@ -2237,8 +2771,8 @@
    "propostas_enviadas": 2,
    "propostas_em_elaboracao": 0,
    "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 1,
-    "Proposta/Plano de Trabalho Aprovados": 1
+    "Proposta/Plano de Trabalho Aprovados": 1,
+    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 1
    }
   },
   {
@@ -2267,10 +2801,10 @@
    "propostas_por_situacao": {}
   },
   {
-   "id": "85f7d90d887f",
+   "id": "301d46156f0e",
    "programa": "2317 - Desenvolvimento Regional e Ordenamento Territorial: PT - 15.244.2317. 00SX.0001 – Ação: Apoio a Projetos de Desenvolvimento Sustentável Local Integrado - Nacional – RP (2)",
    "orgao": "MINISTÉRIO DA INTEGRAÇÃO E DO DESENVOLVIMENTO REGIONAL",
-   "natureza": "Administração Pública Municipal",
+   "natureza": "Administração Pública Estadual ou do Distrito Federal",
    "canal": "emenda",
    "modalidade": "CONVENIO",
    "situacao": "DISPONIBILIZADO",
@@ -2292,10 +2826,10 @@
    "propostas_por_situacao": {}
   },
   {
-   "id": "301d46156f0e",
+   "id": "85f7d90d887f",
    "programa": "2317 - Desenvolvimento Regional e Ordenamento Territorial: PT - 15.244.2317. 00SX.0001 – Ação: Apoio a Projetos de Desenvolvimento Sustentável Local Integrado - Nacional – RP (2)",
    "orgao": "MINISTÉRIO DA INTEGRAÇÃO E DO DESENVOLVIMENTO REGIONAL",
-   "natureza": "Administração Pública Estadual ou do Distrito Federal",
+   "natureza": "Administração Pública Municipal",
    "canal": "emenda",
    "modalidade": "CONVENIO",
    "situacao": "DISPONIBILIZADO",
@@ -2692,32 +3226,27 @@
    "propostas_por_situacao": {}
   },
   {
-   "id": "2816f0e7f74a",
-   "programa": "5120 - Pesquisa, Desenvolvimento, Inovação, Produção e Avaliação de Tecnologias em Saúde",
-   "orgao": "MINISTERIO DA SAUDE",
+   "id": "dd6a92232367",
+   "programa": "40 anos de uma via de mão dupla: a UFRJ e os movimentos sociais",
+   "orgao": "MINISTERIO DA EDUCACAO",
    "natureza": "Organização da Sociedade Civil",
    "canal": "emenda",
    "modalidade": "CONVENIO",
    "situacao": "DISPONIBILIZADO",
-   "abre": "2026-05-19",
+   "abre": "2026-12-07",
    "fecha": "2026-12-31",
    "dias_restantes": 23,
    "urgente": false,
-   "nova": false,
-   "aderente": true,
-   "temas": [
-    "inovaç",
-    "tecnologia"
-   ],
+   "nova": true,
+   "aderente": false,
+   "temas": [],
    "codigos": [
-    "3600020260072"
+    "2624520260033"
    ],
-   "propostas_recebidas": 3,
-   "propostas_enviadas": 3,
+   "propostas_recebidas": 0,
+   "propostas_enviadas": 0,
    "propostas_em_elaboracao": 0,
-   "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho Aprovados": 3
-   }
+   "propostas_por_situacao": {}
   },
   {
    "id": "8da00e653e75",
@@ -2755,6 +3284,34 @@
    "programa": "5120 - Pesquisa, Desenvolvimento, Inovação, Produção e Avaliação de Tecnologias em Saúde",
    "orgao": "MINISTERIO DA SAUDE",
    "natureza": "Administração Pública Estadual ou do Distrito Federal",
+   "canal": "emenda",
+   "modalidade": "CONVENIO",
+   "situacao": "DISPONIBILIZADO",
+   "abre": "2026-05-19",
+   "fecha": "2026-12-31",
+   "dias_restantes": 23,
+   "urgente": false,
+   "nova": false,
+   "aderente": true,
+   "temas": [
+    "inovaç",
+    "tecnologia"
+   ],
+   "codigos": [
+    "3600020260072"
+   ],
+   "propostas_recebidas": 3,
+   "propostas_enviadas": 3,
+   "propostas_em_elaboracao": 0,
+   "propostas_por_situacao": {
+    "Proposta/Plano de Trabalho Aprovados": 3
+   }
+  },
+  {
+   "id": "2816f0e7f74a",
+   "programa": "5120 - Pesquisa, Desenvolvimento, Inovação, Produção e Avaliação de Tecnologias em Saúde",
+   "orgao": "MINISTERIO DA SAUDE",
+   "natureza": "Organização da Sociedade Civil",
    "canal": "emenda",
    "modalidade": "CONVENIO",
    "situacao": "DISPONIBILIZADO",
@@ -2829,12 +3386,12 @@
    "propostas_enviadas": 39,
    "propostas_em_elaboracao": 0,
    "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 7,
     "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 6,
-    "Proposta/Plano de Trabalho Complementado em Análise": 5,
+    "Proposta/Plano de Trabalho Aprovados": 12,
+    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 9,
+    "Proposta/Plano de Trabalho Complementado em Análise": 4,
     "Proposta/Plano de Trabalho Enviado para Análise": 2,
-    "Proposta/Plano de Trabalho em Complementação": 7,
-    "Proposta/Plano de Trabalho Aprovados": 12
+    "Proposta/Plano de Trabalho em Complementação": 6
    }
   },
   {
@@ -2842,56 +3399,6 @@
    "programa": "ATENÇÃO ESPECIALIZADA À SAÚDE - POLÍTICA NACIONAL DE SANGUE E HEMODERIVADOS - APERFEIÇOAMENTO E AVALIAÇÃO DOS SERVIÇOS",
    "orgao": "MINISTERIO DA SAUDE",
    "natureza": "Organização da Sociedade Civil",
-   "canal": "beneficiario_especifico",
-   "modalidade": "CONVENIO",
-   "situacao": "DISPONIBILIZADO",
-   "abre": "2026-08-10",
-   "fecha": "2026-12-31",
-   "dias_restantes": 23,
-   "urgente": false,
-   "nova": false,
-   "aderente": false,
-   "temas": [],
-   "codigos": [
-    "3600020260089"
-   ],
-   "propostas_recebidas": 5,
-   "propostas_enviadas": 5,
-   "propostas_em_elaboracao": 0,
-   "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho Aprovados": 5
-   }
-  },
-  {
-   "id": "72a5cfafb488",
-   "programa": "ATENÇÃO ESPECIALIZADA À SAÚDE - POLÍTICA NACIONAL DE SANGUE E HEMODERIVADOS - APERFEIÇOAMENTO E AVALIAÇÃO DOS SERVIÇOS",
-   "orgao": "MINISTERIO DA SAUDE",
-   "natureza": "Administração Pública Municipal",
-   "canal": "beneficiario_especifico",
-   "modalidade": "CONVENIO",
-   "situacao": "DISPONIBILIZADO",
-   "abre": "2026-08-10",
-   "fecha": "2026-12-31",
-   "dias_restantes": 23,
-   "urgente": false,
-   "nova": false,
-   "aderente": false,
-   "temas": [],
-   "codigos": [
-    "3600020260089"
-   ],
-   "propostas_recebidas": 5,
-   "propostas_enviadas": 5,
-   "propostas_em_elaboracao": 0,
-   "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho Aprovados": 5
-   }
-  },
-  {
-   "id": "be1e4e521013",
-   "programa": "ATENÇÃO ESPECIALIZADA À SAÚDE - POLÍTICA NACIONAL DE SANGUE E HEMODERIVADOS - APERFEIÇOAMENTO E AVALIAÇÃO DOS SERVIÇOS",
-   "orgao": "MINISTERIO DA SAUDE",
-   "natureza": "Consórcio Público",
    "canal": "beneficiario_especifico",
    "modalidade": "CONVENIO",
    "situacao": "DISPONIBILIZADO",
@@ -2938,10 +3445,60 @@
    }
   },
   {
-   "id": "f9e96fe964f0",
-   "programa": "ATENÇÃO ESPECIALIZADA À SAÚDE - POLÍTICA NACIONAL DE SANGUE E HEMODERIVADOS - ESTRUTURAÇÃO DOS SERVIÇOS DE HEMATOLOGIA E HEMOTERAPIA",
+   "id": "be1e4e521013",
+   "programa": "ATENÇÃO ESPECIALIZADA À SAÚDE - POLÍTICA NACIONAL DE SANGUE E HEMODERIVADOS - APERFEIÇOAMENTO E AVALIAÇÃO DOS SERVIÇOS",
+   "orgao": "MINISTERIO DA SAUDE",
+   "natureza": "Consórcio Público",
+   "canal": "beneficiario_especifico",
+   "modalidade": "CONVENIO",
+   "situacao": "DISPONIBILIZADO",
+   "abre": "2026-08-10",
+   "fecha": "2026-12-31",
+   "dias_restantes": 23,
+   "urgente": false,
+   "nova": false,
+   "aderente": false,
+   "temas": [],
+   "codigos": [
+    "3600020260089"
+   ],
+   "propostas_recebidas": 5,
+   "propostas_enviadas": 5,
+   "propostas_em_elaboracao": 0,
+   "propostas_por_situacao": {
+    "Proposta/Plano de Trabalho Aprovados": 5
+   }
+  },
+  {
+   "id": "72a5cfafb488",
+   "programa": "ATENÇÃO ESPECIALIZADA À SAÚDE - POLÍTICA NACIONAL DE SANGUE E HEMODERIVADOS - APERFEIÇOAMENTO E AVALIAÇÃO DOS SERVIÇOS",
    "orgao": "MINISTERIO DA SAUDE",
    "natureza": "Administração Pública Municipal",
+   "canal": "beneficiario_especifico",
+   "modalidade": "CONVENIO",
+   "situacao": "DISPONIBILIZADO",
+   "abre": "2026-08-10",
+   "fecha": "2026-12-31",
+   "dias_restantes": 23,
+   "urgente": false,
+   "nova": false,
+   "aderente": false,
+   "temas": [],
+   "codigos": [
+    "3600020260089"
+   ],
+   "propostas_recebidas": 5,
+   "propostas_enviadas": 5,
+   "propostas_em_elaboracao": 0,
+   "propostas_por_situacao": {
+    "Proposta/Plano de Trabalho Aprovados": 5
+   }
+  },
+  {
+   "id": "661da17193be",
+   "programa": "ATENÇÃO ESPECIALIZADA À SAÚDE - POLÍTICA NACIONAL DE SANGUE E HEMODERIVADOS - ESTRUTURAÇÃO DOS SERVIÇOS DE HEMATOLOGIA E HEMOTERAPIA",
+   "orgao": "MINISTERIO DA SAUDE",
+   "natureza": "Consórcio Público",
    "canal": "beneficiario_especifico",
    "modalidade": "CONTRATO DE REPASSE / CONVENIO",
    "situacao": "DISPONIBILIZADO",
@@ -2964,10 +3521,10 @@
    }
   },
   {
-   "id": "661da17193be",
+   "id": "f9e96fe964f0",
    "programa": "ATENÇÃO ESPECIALIZADA À SAÚDE - POLÍTICA NACIONAL DE SANGUE E HEMODERIVADOS - ESTRUTURAÇÃO DOS SERVIÇOS DE HEMATOLOGIA E HEMOTERAPIA",
    "orgao": "MINISTERIO DA SAUDE",
-   "natureza": "Consórcio Público",
+   "natureza": "Administração Pública Municipal",
    "canal": "beneficiario_especifico",
    "modalidade": "CONTRATO DE REPASSE / CONVENIO",
    "situacao": "DISPONIBILIZADO",
@@ -3042,10 +3599,10 @@
    }
   },
   {
-   "id": "c23ba6afa92a",
+   "id": "7e9b53c6cd60",
    "programa": "ATENÇÃO ESPECIALIZADA À SAÚDE - POLÍTICAS DE ATENÇÃO AMBULATORIAL ESPECIALIZADA E SERVIÇOS HOSPITALARES DE ALTA COMPLEXIDADE - HOSPITAL DE ALTA COMPLEXIDADE",
    "orgao": "MINISTERIO DA SAUDE",
-   "natureza": "Administração Pública Estadual ou do Distrito Federal",
+   "natureza": "Consórcio Público",
    "canal": "beneficiario_especifico",
    "modalidade": "CONTRATO DE REPASSE",
    "situacao": "DISPONIBILIZADO",
@@ -3065,10 +3622,10 @@
    "propostas_por_situacao": {}
   },
   {
-   "id": "7e9b53c6cd60",
+   "id": "c23ba6afa92a",
    "programa": "ATENÇÃO ESPECIALIZADA À SAÚDE - POLÍTICAS DE ATENÇÃO AMBULATORIAL ESPECIALIZADA E SERVIÇOS HOSPITALARES DE ALTA COMPLEXIDADE - HOSPITAL DE ALTA COMPLEXIDADE",
    "orgao": "MINISTERIO DA SAUDE",
-   "natureza": "Consórcio Público",
+   "natureza": "Administração Pública Estadual ou do Distrito Federal",
    "canal": "beneficiario_especifico",
    "modalidade": "CONTRATO DE REPASSE",
    "situacao": "DISPONIBILIZADO",
@@ -3301,14 +3858,15 @@
    "codigos": [
     "2629820260003"
    ],
-   "propostas_recebidas": 8,
-   "propostas_enviadas": 8,
+   "propostas_recebidas": 9,
+   "propostas_enviadas": 9,
    "propostas_em_elaboracao": 0,
    "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho Aprovados": 3,
-    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 2,
     "Proposta/Plano de Trabalho em Complementação": 2,
-    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 1
+    "Proposta/Plano de Trabalho Aprovados": 3,
+    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 1,
+    "Proposta/Plano de Trabalho Enviado para Análise": 1,
+    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 2
    }
   },
   {
@@ -3330,14 +3888,13 @@
     "2629820260002"
    ],
    "propostas_recebidas": 42,
-   "propostas_enviadas": 41,
-   "propostas_em_elaboracao": 1,
+   "propostas_enviadas": 42,
+   "propostas_em_elaboracao": 0,
    "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho Aprovados": 33,
-    "Proposta/Plano de Trabalho em Complementação": 4,
+    "Proposta/Plano de Trabalho Aprovados": 34,
     "Proposta/Plano de Trabalho Complementado em Análise": 3,
-    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 1,
-    "Proposta/Plano de Trabalho Cadastrados": 1
+    "Proposta/Plano de Trabalho em Complementação": 4,
+    "Proposta/Plano de Trabalho Enviado para Análise": 1
    }
   },
   {
@@ -3359,14 +3916,13 @@
     "2629820260002"
    ],
    "propostas_recebidas": 42,
-   "propostas_enviadas": 41,
-   "propostas_em_elaboracao": 1,
+   "propostas_enviadas": 42,
+   "propostas_em_elaboracao": 0,
    "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho Aprovados": 33,
-    "Proposta/Plano de Trabalho em Complementação": 4,
+    "Proposta/Plano de Trabalho Aprovados": 34,
     "Proposta/Plano de Trabalho Complementado em Análise": 3,
-    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 1,
-    "Proposta/Plano de Trabalho Cadastrados": 1
+    "Proposta/Plano de Trabalho em Complementação": 4,
+    "Proposta/Plano de Trabalho Enviado para Análise": 1
    }
   },
   {
@@ -3392,8 +3948,8 @@
    "propostas_em_elaboracao": 0,
    "propostas_por_situacao": {
     "Proposta/Plano de Trabalho Complementado Enviado para Análise": 1,
-    "Proposta/Plano de Trabalho em Complementação": 1,
-    "Proposta/Plano de Trabalho Enviado para Análise": 2
+    "Proposta/Plano de Trabalho Enviado para Análise": 2,
+    "Proposta/Plano de Trabalho em Complementação": 1
    }
   },
   {
@@ -3419,8 +3975,8 @@
    "propostas_em_elaboracao": 0,
    "propostas_por_situacao": {
     "Proposta/Plano de Trabalho Complementado Enviado para Análise": 1,
-    "Proposta/Plano de Trabalho em Complementação": 1,
-    "Proposta/Plano de Trabalho Enviado para Análise": 2
+    "Proposta/Plano de Trabalho Enviado para Análise": 2,
+    "Proposta/Plano de Trabalho em Complementação": 1
    }
   },
   {
@@ -3446,8 +4002,8 @@
    "propostas_em_elaboracao": 0,
    "propostas_por_situacao": {
     "Proposta/Plano de Trabalho Complementado Enviado para Análise": 1,
-    "Proposta/Plano de Trabalho em Complementação": 1,
-    "Proposta/Plano de Trabalho Enviado para Análise": 2
+    "Proposta/Plano de Trabalho Enviado para Análise": 2,
+    "Proposta/Plano de Trabalho em Complementação": 1
    }
   },
   {
@@ -3473,8 +4029,8 @@
    "propostas_em_elaboracao": 0,
    "propostas_por_situacao": {
     "Proposta/Plano de Trabalho Complementado Enviado para Análise": 1,
-    "Proposta/Plano de Trabalho em Complementação": 1,
-    "Proposta/Plano de Trabalho Enviado para Análise": 2
+    "Proposta/Plano de Trabalho Enviado para Análise": 2,
+    "Proposta/Plano de Trabalho em Complementação": 1
    }
   },
   {
@@ -3628,10 +4184,10 @@
    }
   },
   {
-   "id": "76d6b86b9e6c",
+   "id": "d044d4794f38",
    "programa": "Ação 00SX - Apoio a Projetos de Desenvolvimento Sustentável Local Integrado - Decisão Judicial - Convênio",
    "orgao": "MINISTÉRIO DA INTEGRAÇÃO E DO DESENVOLVIMENTO REGIONAL",
-   "natureza": "Administração Pública Municipal",
+   "natureza": "Administração Pública Estadual ou do Distrito Federal",
    "canal": "beneficiario_especifico",
    "modalidade": "CONVENIO",
    "situacao": "DISPONIBILIZADO",
@@ -3652,8 +4208,8 @@
     "Proposta/Plano de Trabalho Aprovados": 1,
     "Proposta Aprovada e Plano de Trabalho em Análise": 1,
     "Proposta/Plano de Trabalho Enviado para Análise": 7,
-    "Proposta/Plano de Trabalho em Análise": 1,
-    "Proposta/Plano de Trabalho Complementado em Análise": 1
+    "Proposta/Plano de Trabalho Complementado em Análise": 1,
+    "Proposta/Plano de Trabalho em Análise": 1
    }
   },
   {
@@ -3681,37 +4237,8 @@
     "Proposta/Plano de Trabalho Aprovados": 1,
     "Proposta Aprovada e Plano de Trabalho em Análise": 1,
     "Proposta/Plano de Trabalho Enviado para Análise": 7,
-    "Proposta/Plano de Trabalho em Análise": 1,
-    "Proposta/Plano de Trabalho Complementado em Análise": 1
-   }
-  },
-  {
-   "id": "d044d4794f38",
-   "programa": "Ação 00SX - Apoio a Projetos de Desenvolvimento Sustentável Local Integrado - Decisão Judicial - Convênio",
-   "orgao": "MINISTÉRIO DA INTEGRAÇÃO E DO DESENVOLVIMENTO REGIONAL",
-   "natureza": "Administração Pública Estadual ou do Distrito Federal",
-   "canal": "beneficiario_especifico",
-   "modalidade": "CONVENIO",
-   "situacao": "DISPONIBILIZADO",
-   "abre": "2026-03-10",
-   "fecha": "2026-12-31",
-   "dias_restantes": 23,
-   "urgente": false,
-   "nova": false,
-   "aderente": false,
-   "temas": [],
-   "codigos": [
-    "5300020260030"
-   ],
-   "propostas_recebidas": 11,
-   "propostas_enviadas": 11,
-   "propostas_em_elaboracao": 0,
-   "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho Aprovados": 1,
-    "Proposta Aprovada e Plano de Trabalho em Análise": 1,
-    "Proposta/Plano de Trabalho Enviado para Análise": 7,
-    "Proposta/Plano de Trabalho em Análise": 1,
-    "Proposta/Plano de Trabalho Complementado em Análise": 1
+    "Proposta/Plano de Trabalho Complementado em Análise": 1,
+    "Proposta/Plano de Trabalho em Análise": 1
    }
   },
   {
@@ -3739,19 +4266,19 @@
     "Proposta/Plano de Trabalho Aprovados": 1,
     "Proposta Aprovada e Plano de Trabalho em Análise": 1,
     "Proposta/Plano de Trabalho Enviado para Análise": 7,
-    "Proposta/Plano de Trabalho em Análise": 1,
-    "Proposta/Plano de Trabalho Complementado em Análise": 1
+    "Proposta/Plano de Trabalho Complementado em Análise": 1,
+    "Proposta/Plano de Trabalho em Análise": 1
    }
   },
   {
-   "id": "cc4d0d794cfa",
-   "programa": "Ação 00SX - Apoio a Projetos de Desenvolvimento Sustentável Local Integrado - RP2",
+   "id": "76d6b86b9e6c",
+   "programa": "Ação 00SX - Apoio a Projetos de Desenvolvimento Sustentável Local Integrado - Decisão Judicial - Convênio",
    "orgao": "MINISTÉRIO DA INTEGRAÇÃO E DO DESENVOLVIMENTO REGIONAL",
-   "natureza": "Consórcio Público",
-   "canal": "proposta",
+   "natureza": "Administração Pública Municipal",
+   "canal": "beneficiario_especifico",
    "modalidade": "CONVENIO",
    "situacao": "DISPONIBILIZADO",
-   "abre": "2026-02-19",
+   "abre": "2026-03-10",
    "fecha": "2026-12-31",
    "dias_restantes": 23,
    "urgente": false,
@@ -3759,25 +4286,50 @@
    "aderente": false,
    "temas": [],
    "codigos": [
-    "5300020260001",
+    "5300020260030"
+   ],
+   "propostas_recebidas": 11,
+   "propostas_enviadas": 11,
+   "propostas_em_elaboracao": 0,
+   "propostas_por_situacao": {
+    "Proposta/Plano de Trabalho Aprovados": 1,
+    "Proposta Aprovada e Plano de Trabalho em Análise": 1,
+    "Proposta/Plano de Trabalho Enviado para Análise": 7,
+    "Proposta/Plano de Trabalho Complementado em Análise": 1,
+    "Proposta/Plano de Trabalho em Análise": 1
+   }
+  },
+  {
+   "id": "00d5e2e056ad",
+   "programa": "Ação 00SX - Apoio a Projetos de Desenvolvimento Sustentável Local Integrado - RP2",
+   "orgao": "MINISTÉRIO DA INTEGRAÇÃO E DO DESENVOLVIMENTO REGIONAL",
+   "natureza": "Organização da Sociedade Civil",
+   "canal": "proposta",
+   "modalidade": "CONVENIO",
+   "situacao": "DISPONIBILIZADO",
+   "abre": "2026-05-15",
+   "fecha": "2026-12-31",
+   "dias_restantes": 23,
+   "urgente": false,
+   "nova": false,
+   "aderente": false,
+   "temas": [],
+   "codigos": [
     "5300020260036"
    ],
-   "propostas_recebidas": 7223,
-   "propostas_enviadas": 6865,
-   "propostas_em_elaboracao": 358,
+   "propostas_recebidas": 1181,
+   "propostas_enviadas": 1104,
+   "propostas_em_elaboracao": 77,
    "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho Cadastrados": 358,
-    "Proposta/Plano de Trabalho Aprovados": 554,
-    "Proposta Aprovada e Plano de Trabalho em Análise": 24,
-    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 10,
-    "Proposta/Plano de Trabalho Enviado para Análise": 6201,
-    "Proposta Aprovada e Plano de Trabalho em Complementação": 41,
-    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 13,
-    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 8,
-    "Proposta/Plano de Trabalho em Análise": 5,
-    "Proposta/Plano de Trabalho Rejeitados": 3,
-    "Proposta/Plano de Trabalho em Complementação": 5,
-    "Proposta/Plano de Trabalho Complementado em Análise": 1
+    "Proposta/Plano de Trabalho em Complementação": 8,
+    "Proposta/Plano de Trabalho Enviado para Análise": 1086,
+    "Proposta/Plano de Trabalho Cadastrados": 77,
+    "Proposta/Plano de Trabalho Complementado em Análise": 2,
+    "Proposta Aprovada e Plano de Trabalho em Análise": 2,
+    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 1,
+    "Proposta/Plano de Trabalho em Análise": 2,
+    "Proposta/Plano de Trabalho Aprovados": 2,
+    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 1
    }
   },
   {
@@ -3799,54 +4351,22 @@
     "5300020260001",
     "5300020260036"
    ],
-   "propostas_recebidas": 7223,
-   "propostas_enviadas": 6865,
-   "propostas_em_elaboracao": 358,
+   "propostas_recebidas": 7233,
+   "propostas_enviadas": 6873,
+   "propostas_em_elaboracao": 360,
    "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho Cadastrados": 358,
     "Proposta/Plano de Trabalho Aprovados": 554,
-    "Proposta Aprovada e Plano de Trabalho em Análise": 24,
-    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 10,
-    "Proposta/Plano de Trabalho Enviado para Análise": 6201,
-    "Proposta Aprovada e Plano de Trabalho em Complementação": 41,
-    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 13,
-    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 8,
-    "Proposta/Plano de Trabalho em Análise": 5,
+    "Proposta/Plano de Trabalho Cadastrados": 360,
+    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 10,
+    "Proposta Aprovada e Plano de Trabalho em Análise": 22,
+    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 9,
+    "Proposta/Plano de Trabalho em Complementação": 24,
+    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 16,
+    "Proposta/Plano de Trabalho Enviado para Análise": 6181,
+    "Proposta Aprovada e Plano de Trabalho em Complementação": 44,
+    "Proposta/Plano de Trabalho Complementado em Análise": 5,
     "Proposta/Plano de Trabalho Rejeitados": 3,
-    "Proposta/Plano de Trabalho em Complementação": 5,
-    "Proposta/Plano de Trabalho Complementado em Análise": 1
-   }
-  },
-  {
-   "id": "00d5e2e056ad",
-   "programa": "Ação 00SX - Apoio a Projetos de Desenvolvimento Sustentável Local Integrado - RP2",
-   "orgao": "MINISTÉRIO DA INTEGRAÇÃO E DO DESENVOLVIMENTO REGIONAL",
-   "natureza": "Organização da Sociedade Civil",
-   "canal": "proposta",
-   "modalidade": "CONVENIO",
-   "situacao": "DISPONIBILIZADO",
-   "abre": "2026-05-15",
-   "fecha": "2026-12-31",
-   "dias_restantes": 23,
-   "urgente": false,
-   "nova": false,
-   "aderente": false,
-   "temas": [],
-   "codigos": [
-    "5300020260036"
-   ],
-   "propostas_recebidas": 1180,
-   "propostas_enviadas": 1103,
-   "propostas_em_elaboracao": 77,
-   "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho Enviado para Análise": 1095,
-    "Proposta/Plano de Trabalho Cadastrados": 77,
-    "Proposta/Plano de Trabalho em Análise": 2,
-    "Proposta/Plano de Trabalho Aprovados": 2,
-    "Proposta/Plano de Trabalho Complementado em Análise": 1,
-    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 1,
-    "Proposta/Plano de Trabalho em Complementação": 1,
-    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 1
+    "Proposta/Plano de Trabalho em Análise": 5
    }
   },
   {
@@ -3868,22 +4388,59 @@
     "5300020260001",
     "5300020260036"
    ],
-   "propostas_recebidas": 7223,
-   "propostas_enviadas": 6865,
-   "propostas_em_elaboracao": 358,
+   "propostas_recebidas": 7233,
+   "propostas_enviadas": 6873,
+   "propostas_em_elaboracao": 360,
    "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho Cadastrados": 358,
     "Proposta/Plano de Trabalho Aprovados": 554,
-    "Proposta Aprovada e Plano de Trabalho em Análise": 24,
-    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 10,
-    "Proposta/Plano de Trabalho Enviado para Análise": 6201,
-    "Proposta Aprovada e Plano de Trabalho em Complementação": 41,
-    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 13,
-    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 8,
-    "Proposta/Plano de Trabalho em Análise": 5,
+    "Proposta/Plano de Trabalho Cadastrados": 360,
+    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 10,
+    "Proposta Aprovada e Plano de Trabalho em Análise": 22,
+    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 9,
+    "Proposta/Plano de Trabalho em Complementação": 24,
+    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 16,
+    "Proposta/Plano de Trabalho Enviado para Análise": 6181,
+    "Proposta Aprovada e Plano de Trabalho em Complementação": 44,
+    "Proposta/Plano de Trabalho Complementado em Análise": 5,
     "Proposta/Plano de Trabalho Rejeitados": 3,
-    "Proposta/Plano de Trabalho em Complementação": 5,
-    "Proposta/Plano de Trabalho Complementado em Análise": 1
+    "Proposta/Plano de Trabalho em Análise": 5
+   }
+  },
+  {
+   "id": "cc4d0d794cfa",
+   "programa": "Ação 00SX - Apoio a Projetos de Desenvolvimento Sustentável Local Integrado - RP2",
+   "orgao": "MINISTÉRIO DA INTEGRAÇÃO E DO DESENVOLVIMENTO REGIONAL",
+   "natureza": "Consórcio Público",
+   "canal": "proposta",
+   "modalidade": "CONVENIO",
+   "situacao": "DISPONIBILIZADO",
+   "abre": "2026-02-19",
+   "fecha": "2026-12-31",
+   "dias_restantes": 23,
+   "urgente": false,
+   "nova": false,
+   "aderente": false,
+   "temas": [],
+   "codigos": [
+    "5300020260001",
+    "5300020260036"
+   ],
+   "propostas_recebidas": 7233,
+   "propostas_enviadas": 6873,
+   "propostas_em_elaboracao": 360,
+   "propostas_por_situacao": {
+    "Proposta/Plano de Trabalho Aprovados": 554,
+    "Proposta/Plano de Trabalho Cadastrados": 360,
+    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 10,
+    "Proposta Aprovada e Plano de Trabalho em Análise": 22,
+    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 9,
+    "Proposta/Plano de Trabalho em Complementação": 24,
+    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 16,
+    "Proposta/Plano de Trabalho Enviado para Análise": 6181,
+    "Proposta Aprovada e Plano de Trabalho em Complementação": 44,
+    "Proposta/Plano de Trabalho Complementado em Análise": 5,
+    "Proposta/Plano de Trabalho Rejeitados": 3,
+    "Proposta/Plano de Trabalho em Análise": 5
    }
   },
   {
@@ -3905,49 +4462,22 @@
     "5300020260001",
     "5300020260036"
    ],
-   "propostas_recebidas": 7223,
-   "propostas_enviadas": 6865,
-   "propostas_em_elaboracao": 358,
+   "propostas_recebidas": 7233,
+   "propostas_enviadas": 6873,
+   "propostas_em_elaboracao": 360,
    "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho Cadastrados": 358,
     "Proposta/Plano de Trabalho Aprovados": 554,
-    "Proposta Aprovada e Plano de Trabalho em Análise": 24,
-    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 10,
-    "Proposta/Plano de Trabalho Enviado para Análise": 6201,
-    "Proposta Aprovada e Plano de Trabalho em Complementação": 41,
-    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 13,
-    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 8,
-    "Proposta/Plano de Trabalho em Análise": 5,
+    "Proposta/Plano de Trabalho Cadastrados": 360,
+    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 10,
+    "Proposta Aprovada e Plano de Trabalho em Análise": 22,
+    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 9,
+    "Proposta/Plano de Trabalho em Complementação": 24,
+    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 16,
+    "Proposta/Plano de Trabalho Enviado para Análise": 6181,
+    "Proposta Aprovada e Plano de Trabalho em Complementação": 44,
+    "Proposta/Plano de Trabalho Complementado em Análise": 5,
     "Proposta/Plano de Trabalho Rejeitados": 3,
-    "Proposta/Plano de Trabalho em Complementação": 5,
-    "Proposta/Plano de Trabalho Complementado em Análise": 1
-   }
-  },
-  {
-   "id": "5ea3edc8fa57",
-   "programa": "Ação 00SX - Apoio a Projetos de Desenvolvimento Sustentável Local Integrado - RP7",
-   "orgao": "MINISTÉRIO DA INTEGRAÇÃO E DO DESENVOLVIMENTO REGIONAL",
-   "natureza": "Empresa pública/Sociedade de economia mista",
-   "canal": "emenda",
-   "modalidade": "CONVENIO",
-   "situacao": "DISPONIBILIZADO",
-   "abre": "2026-02-23",
-   "fecha": "2026-12-31",
-   "dias_restantes": 23,
-   "urgente": false,
-   "nova": false,
-   "aderente": false,
-   "temas": [],
-   "codigos": [
-    "5300020260012"
-   ],
-   "propostas_recebidas": 7,
-   "propostas_enviadas": 7,
-   "propostas_em_elaboracao": 0,
-   "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 1,
-    "Proposta/Plano de Trabalho Aprovados": 5,
-    "Proposta Aprovada e Plano de Trabalho em Análise": 1
+    "Proposta/Plano de Trabalho em Análise": 5
    }
   },
   {
@@ -3972,8 +4502,8 @@
    "propostas_enviadas": 7,
    "propostas_em_elaboracao": 0,
    "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 1,
     "Proposta/Plano de Trabalho Aprovados": 5,
+    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 1,
     "Proposta Aprovada e Plano de Trabalho em Análise": 1
    }
   },
@@ -4003,10 +4533,10 @@
    }
   },
   {
-   "id": "5dc78f81c54c",
+   "id": "5ea3edc8fa57",
    "programa": "Ação 00SX - Apoio a Projetos de Desenvolvimento Sustentável Local Integrado - RP7",
    "orgao": "MINISTÉRIO DA INTEGRAÇÃO E DO DESENVOLVIMENTO REGIONAL",
-   "natureza": "Administração Pública Municipal",
+   "natureza": "Empresa pública/Sociedade de economia mista",
    "canal": "emenda",
    "modalidade": "CONVENIO",
    "situacao": "DISPONIBILIZADO",
@@ -4024,8 +4554,8 @@
    "propostas_enviadas": 7,
    "propostas_em_elaboracao": 0,
    "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 1,
     "Proposta/Plano de Trabalho Aprovados": 5,
+    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 1,
     "Proposta Aprovada e Plano de Trabalho em Análise": 1
    }
   },
@@ -4051,14 +4581,14 @@
    "propostas_enviadas": 7,
    "propostas_em_elaboracao": 0,
    "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 1,
     "Proposta/Plano de Trabalho Aprovados": 5,
+    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 1,
     "Proposta Aprovada e Plano de Trabalho em Análise": 1
    }
   },
   {
-   "id": "0082f3628ca1",
-   "programa": "Ação 00SX - Apoio a Projetos de Desenvolvimento Sustentável Local Integrado - RP8 - CDR",
+   "id": "5dc78f81c54c",
+   "programa": "Ação 00SX - Apoio a Projetos de Desenvolvimento Sustentável Local Integrado - RP7",
    "orgao": "MINISTÉRIO DA INTEGRAÇÃO E DO DESENVOLVIMENTO REGIONAL",
    "natureza": "Administração Pública Municipal",
    "canal": "emenda",
@@ -4072,19 +4602,15 @@
    "aderente": false,
    "temas": [],
    "codigos": [
-    "5300020260016"
+    "5300020260012"
    ],
-   "propostas_recebidas": 387,
-   "propostas_enviadas": 385,
-   "propostas_em_elaboracao": 2,
+   "propostas_recebidas": 7,
+   "propostas_enviadas": 7,
+   "propostas_em_elaboracao": 0,
    "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho em Complementação": 2,
-    "Proposta Aprovada e Plano de Trabalho em Análise": 4,
-    "Proposta/Plano de Trabalho Aprovados": 366,
-    "Proposta/Plano de Trabalho Cadastrados": 2,
-    "Proposta Aprovada e Plano de Trabalho em Complementação": 10,
-    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 2,
-    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 1
+    "Proposta/Plano de Trabalho Aprovados": 5,
+    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 1,
+    "Proposta Aprovada e Plano de Trabalho em Análise": 1
    }
   },
   {
@@ -4109,9 +4635,9 @@
    "propostas_enviadas": 5,
    "propostas_em_elaboracao": 0,
    "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 1,
-    "Proposta/Plano de Trabalho Aprovados": 3,
-    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 1
+    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 1,
+    "Proposta/Plano de Trabalho em Complementação": 1,
+    "Proposta/Plano de Trabalho Aprovados": 3
    }
   },
   {
@@ -4136,13 +4662,44 @@
    "propostas_enviadas": 385,
    "propostas_em_elaboracao": 2,
    "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho em Complementação": 2,
-    "Proposta Aprovada e Plano de Trabalho em Análise": 4,
     "Proposta/Plano de Trabalho Aprovados": 366,
-    "Proposta/Plano de Trabalho Cadastrados": 2,
+    "Proposta Aprovada e Plano de Trabalho em Análise": 4,
+    "Proposta/Plano de Trabalho em Complementação": 2,
     "Proposta Aprovada e Plano de Trabalho em Complementação": 10,
     "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 2,
-    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 1
+    "Proposta/Plano de Trabalho Cadastrados": 2,
+    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 1
+   }
+  },
+  {
+   "id": "0082f3628ca1",
+   "programa": "Ação 00SX - Apoio a Projetos de Desenvolvimento Sustentável Local Integrado - RP8 - CDR",
+   "orgao": "MINISTÉRIO DA INTEGRAÇÃO E DO DESENVOLVIMENTO REGIONAL",
+   "natureza": "Administração Pública Municipal",
+   "canal": "emenda",
+   "modalidade": "CONVENIO",
+   "situacao": "DISPONIBILIZADO",
+   "abre": "2026-02-23",
+   "fecha": "2026-12-31",
+   "dias_restantes": 23,
+   "urgente": false,
+   "nova": false,
+   "aderente": false,
+   "temas": [],
+   "codigos": [
+    "5300020260016"
+   ],
+   "propostas_recebidas": 387,
+   "propostas_enviadas": 385,
+   "propostas_em_elaboracao": 2,
+   "propostas_por_situacao": {
+    "Proposta/Plano de Trabalho Aprovados": 366,
+    "Proposta Aprovada e Plano de Trabalho em Análise": 4,
+    "Proposta/Plano de Trabalho em Complementação": 2,
+    "Proposta Aprovada e Plano de Trabalho em Complementação": 10,
+    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 2,
+    "Proposta/Plano de Trabalho Cadastrados": 2,
+    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 1
    }
   },
   {
@@ -4167,13 +4724,13 @@
    "propostas_enviadas": 385,
    "propostas_em_elaboracao": 2,
    "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho em Complementação": 2,
-    "Proposta Aprovada e Plano de Trabalho em Análise": 4,
     "Proposta/Plano de Trabalho Aprovados": 366,
-    "Proposta/Plano de Trabalho Cadastrados": 2,
+    "Proposta Aprovada e Plano de Trabalho em Análise": 4,
+    "Proposta/Plano de Trabalho em Complementação": 2,
     "Proposta Aprovada e Plano de Trabalho em Complementação": 10,
     "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 2,
-    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 1
+    "Proposta/Plano de Trabalho Cadastrados": 2,
+    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 1
    }
   },
   {
@@ -4198,13 +4755,13 @@
    "propostas_enviadas": 385,
    "propostas_em_elaboracao": 2,
    "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho em Complementação": 2,
-    "Proposta Aprovada e Plano de Trabalho em Análise": 4,
     "Proposta/Plano de Trabalho Aprovados": 366,
-    "Proposta/Plano de Trabalho Cadastrados": 2,
+    "Proposta Aprovada e Plano de Trabalho em Análise": 4,
+    "Proposta/Plano de Trabalho em Complementação": 2,
     "Proposta Aprovada e Plano de Trabalho em Complementação": 10,
     "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 2,
-    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 1
+    "Proposta/Plano de Trabalho Cadastrados": 2,
+    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 1
    }
   },
   {
@@ -4225,21 +4782,21 @@
    "codigos": [
     "5300020260014"
    ],
-   "propostas_recebidas": 822,
-   "propostas_enviadas": 818,
+   "propostas_recebidas": 823,
+   "propostas_enviadas": 819,
    "propostas_em_elaboracao": 4,
    "propostas_por_situacao": {
-    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 7,
-    "Proposta Aprovada e Plano de Trabalho em Análise": 25,
-    "Proposta/Plano de Trabalho Aprovados": 732,
+    "Proposta Aprovada e Plano de Trabalho em Análise": 24,
+    "Proposta/Plano de Trabalho Aprovados": 733,
     "Proposta/Plano de Trabalho Cadastrados": 4,
-    "Proposta Aprovada e Plano de Trabalho em Complementação": 32,
+    "Proposta Aprovada e Plano de Trabalho em Complementação": 33,
+    "Proposta/Plano de Trabalho em Complementação": 9,
+    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 6,
+    "Proposta/Plano de Trabalho em Análise": 1,
+    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 1,
+    "Proposta/Plano de Trabalho Enviado para Análise": 4,
     "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 4,
-    "Proposta/Plano de Trabalho Enviado para Análise": 3,
-    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 2,
-    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 4,
-    "Proposta/Plano de Trabalho em Complementação": 8,
-    "Proposta/Plano de Trabalho em Análise": 1
+    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 4
    }
   },
   {
@@ -4260,56 +4817,21 @@
    "codigos": [
     "5300020260014"
    ],
-   "propostas_recebidas": 822,
-   "propostas_enviadas": 818,
+   "propostas_recebidas": 823,
+   "propostas_enviadas": 819,
    "propostas_em_elaboracao": 4,
    "propostas_por_situacao": {
-    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 7,
-    "Proposta Aprovada e Plano de Trabalho em Análise": 25,
-    "Proposta/Plano de Trabalho Aprovados": 732,
+    "Proposta Aprovada e Plano de Trabalho em Análise": 24,
+    "Proposta/Plano de Trabalho Aprovados": 733,
     "Proposta/Plano de Trabalho Cadastrados": 4,
-    "Proposta Aprovada e Plano de Trabalho em Complementação": 32,
+    "Proposta Aprovada e Plano de Trabalho em Complementação": 33,
+    "Proposta/Plano de Trabalho em Complementação": 9,
+    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 6,
+    "Proposta/Plano de Trabalho em Análise": 1,
+    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 1,
+    "Proposta/Plano de Trabalho Enviado para Análise": 4,
     "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 4,
-    "Proposta/Plano de Trabalho Enviado para Análise": 3,
-    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 2,
-    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 4,
-    "Proposta/Plano de Trabalho em Complementação": 8,
-    "Proposta/Plano de Trabalho em Análise": 1
-   }
-  },
-  {
-   "id": "b5c2cb3b037a",
-   "programa": "Ação 00SX - Apoio a Projetos de Desenvolvimento Sustentável Local Integrado - RP8 - CINDRE",
-   "orgao": "MINISTÉRIO DA INTEGRAÇÃO E DO DESENVOLVIMENTO REGIONAL",
-   "natureza": "Consórcio Público",
-   "canal": "emenda",
-   "modalidade": "CONVENIO",
-   "situacao": "DISPONIBILIZADO",
-   "abre": "2026-02-23",
-   "fecha": "2026-12-31",
-   "dias_restantes": 23,
-   "urgente": false,
-   "nova": false,
-   "aderente": false,
-   "temas": [],
-   "codigos": [
-    "5300020260014"
-   ],
-   "propostas_recebidas": 822,
-   "propostas_enviadas": 818,
-   "propostas_em_elaboracao": 4,
-   "propostas_por_situacao": {
-    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 7,
-    "Proposta Aprovada e Plano de Trabalho em Análise": 25,
-    "Proposta/Plano de Trabalho Aprovados": 732,
-    "Proposta/Plano de Trabalho Cadastrados": 4,
-    "Proposta Aprovada e Plano de Trabalho em Complementação": 32,
-    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 4,
-    "Proposta/Plano de Trabalho Enviado para Análise": 3,
-    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 2,
-    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 4,
-    "Proposta/Plano de Trabalho em Complementação": 8,
-    "Proposta/Plano de Trabalho em Análise": 1
+    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 4
    }
   },
   {
@@ -4330,21 +4852,56 @@
    "codigos": [
     "5300020260014"
    ],
-   "propostas_recebidas": 822,
-   "propostas_enviadas": 818,
+   "propostas_recebidas": 823,
+   "propostas_enviadas": 819,
    "propostas_em_elaboracao": 4,
    "propostas_por_situacao": {
-    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 7,
-    "Proposta Aprovada e Plano de Trabalho em Análise": 25,
-    "Proposta/Plano de Trabalho Aprovados": 732,
+    "Proposta Aprovada e Plano de Trabalho em Análise": 24,
+    "Proposta/Plano de Trabalho Aprovados": 733,
     "Proposta/Plano de Trabalho Cadastrados": 4,
-    "Proposta Aprovada e Plano de Trabalho em Complementação": 32,
+    "Proposta Aprovada e Plano de Trabalho em Complementação": 33,
+    "Proposta/Plano de Trabalho em Complementação": 9,
+    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 6,
+    "Proposta/Plano de Trabalho em Análise": 1,
+    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 1,
+    "Proposta/Plano de Trabalho Enviado para Análise": 4,
     "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 4,
-    "Proposta/Plano de Trabalho Enviado para Análise": 3,
-    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 2,
-    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 4,
-    "Proposta/Plano de Trabalho em Complementação": 8,
-    "Proposta/Plano de Trabalho em Análise": 1
+    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 4
+   }
+  },
+  {
+   "id": "b5c2cb3b037a",
+   "programa": "Ação 00SX - Apoio a Projetos de Desenvolvimento Sustentável Local Integrado - RP8 - CINDRE",
+   "orgao": "MINISTÉRIO DA INTEGRAÇÃO E DO DESENVOLVIMENTO REGIONAL",
+   "natureza": "Consórcio Público",
+   "canal": "emenda",
+   "modalidade": "CONVENIO",
+   "situacao": "DISPONIBILIZADO",
+   "abre": "2026-02-23",
+   "fecha": "2026-12-31",
+   "dias_restantes": 23,
+   "urgente": false,
+   "nova": false,
+   "aderente": false,
+   "temas": [],
+   "codigos": [
+    "5300020260014"
+   ],
+   "propostas_recebidas": 823,
+   "propostas_enviadas": 819,
+   "propostas_em_elaboracao": 4,
+   "propostas_por_situacao": {
+    "Proposta Aprovada e Plano de Trabalho em Análise": 24,
+    "Proposta/Plano de Trabalho Aprovados": 733,
+    "Proposta/Plano de Trabalho Cadastrados": 4,
+    "Proposta Aprovada e Plano de Trabalho em Complementação": 33,
+    "Proposta/Plano de Trabalho em Complementação": 9,
+    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 6,
+    "Proposta/Plano de Trabalho em Análise": 1,
+    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 1,
+    "Proposta/Plano de Trabalho Enviado para Análise": 4,
+    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 4,
+    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 4
    }
   },
   {
@@ -4369,8 +4926,8 @@
    "propostas_enviadas": 16,
    "propostas_em_elaboracao": 0,
    "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 5,
     "Proposta/Plano de Trabalho Aprovados": 10,
+    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 5,
     "Proposta/Plano de Trabalho em Complementação": 1
    }
   },
@@ -4398,10 +4955,10 @@
    "propostas_por_situacao": {}
   },
   {
-   "id": "16098b37dbf0",
+   "id": "193dcbaf02c0",
    "programa": "Ação 00VA - Apoio à Implantação de Tecnologias de Acesso à Água - RP2",
    "orgao": "MINISTÉRIO DA INTEGRAÇÃO E DO DESENVOLVIMENTO REGIONAL",
-   "natureza": "Administração Pública Municipal",
+   "natureza": "Empresa pública/Sociedade de economia mista",
    "canal": "beneficiario_especifico",
    "modalidade": "CONVENIO",
    "situacao": "DISPONIBILIZADO",
@@ -4452,10 +5009,10 @@
    }
   },
   {
-   "id": "193dcbaf02c0",
+   "id": "16098b37dbf0",
    "programa": "Ação 00VA - Apoio à Implantação de Tecnologias de Acesso à Água - RP2",
    "orgao": "MINISTÉRIO DA INTEGRAÇÃO E DO DESENVOLVIMENTO REGIONAL",
-   "natureza": "Empresa pública/Sociedade de economia mista",
+   "natureza": "Administração Pública Municipal",
    "canal": "beneficiario_especifico",
    "modalidade": "CONVENIO",
    "situacao": "DISPONIBILIZADO",
@@ -4506,6 +5063,35 @@
    }
   },
   {
+   "id": "b2f0c5f66b59",
+   "programa": "Ação 214S - Rotas de Integração Nacional - RP2",
+   "orgao": "MINISTÉRIO DA INTEGRAÇÃO E DO DESENVOLVIMENTO REGIONAL",
+   "natureza": "Administração Pública Estadual ou do Distrito Federal",
+   "canal": "proposta",
+   "modalidade": "CONVENIO",
+   "situacao": "DISPONIBILIZADO",
+   "abre": "2026-02-19",
+   "fecha": "2026-12-31",
+   "dias_restantes": 23,
+   "urgente": false,
+   "nova": false,
+   "aderente": false,
+   "temas": [],
+   "codigos": [
+    "5300020260002"
+   ],
+   "propostas_recebidas": 604,
+   "propostas_enviadas": 551,
+   "propostas_em_elaboracao": 53,
+   "propostas_por_situacao": {
+    "Proposta/Plano de Trabalho Cadastrados": 53,
+    "Proposta/Plano de Trabalho Enviado para Análise": 544,
+    "Proposta/Plano de Trabalho Aprovados": 5,
+    "Proposta/Plano de Trabalho em Análise": 1,
+    "Proposta Aprovada e Plano de Trabalho em Análise": 1
+   }
+  },
+  {
    "id": "9f8a6c6c72a2",
    "programa": "Ação 214S - Rotas de Integração Nacional - RP2",
    "orgao": "MINISTÉRIO DA INTEGRAÇÃO E DO DESENVOLVIMENTO REGIONAL",
@@ -4524,14 +5110,14 @@
     "5300020260002"
    ],
    "propostas_recebidas": 604,
-   "propostas_enviadas": 550,
-   "propostas_em_elaboracao": 54,
+   "propostas_enviadas": 551,
+   "propostas_em_elaboracao": 53,
    "propostas_por_situacao": {
-    "Proposta Aprovada e Plano de Trabalho em Análise": 1,
-    "Proposta/Plano de Trabalho Cadastrados": 54,
-    "Proposta/Plano de Trabalho Enviado para Análise": 543,
+    "Proposta/Plano de Trabalho Cadastrados": 53,
+    "Proposta/Plano de Trabalho Enviado para Análise": 544,
     "Proposta/Plano de Trabalho Aprovados": 5,
-    "Proposta/Plano de Trabalho em Análise": 1
+    "Proposta/Plano de Trabalho em Análise": 1,
+    "Proposta Aprovada e Plano de Trabalho em Análise": 1
    }
   },
   {
@@ -4553,43 +5139,14 @@
     "5300020260002"
    ],
    "propostas_recebidas": 604,
-   "propostas_enviadas": 550,
-   "propostas_em_elaboracao": 54,
+   "propostas_enviadas": 551,
+   "propostas_em_elaboracao": 53,
    "propostas_por_situacao": {
-    "Proposta Aprovada e Plano de Trabalho em Análise": 1,
-    "Proposta/Plano de Trabalho Cadastrados": 54,
-    "Proposta/Plano de Trabalho Enviado para Análise": 543,
+    "Proposta/Plano de Trabalho Cadastrados": 53,
+    "Proposta/Plano de Trabalho Enviado para Análise": 544,
     "Proposta/Plano de Trabalho Aprovados": 5,
-    "Proposta/Plano de Trabalho em Análise": 1
-   }
-  },
-  {
-   "id": "b2f0c5f66b59",
-   "programa": "Ação 214S - Rotas de Integração Nacional - RP2",
-   "orgao": "MINISTÉRIO DA INTEGRAÇÃO E DO DESENVOLVIMENTO REGIONAL",
-   "natureza": "Administração Pública Estadual ou do Distrito Federal",
-   "canal": "proposta",
-   "modalidade": "CONVENIO",
-   "situacao": "DISPONIBILIZADO",
-   "abre": "2026-02-19",
-   "fecha": "2026-12-31",
-   "dias_restantes": 23,
-   "urgente": false,
-   "nova": false,
-   "aderente": false,
-   "temas": [],
-   "codigos": [
-    "5300020260002"
-   ],
-   "propostas_recebidas": 604,
-   "propostas_enviadas": 550,
-   "propostas_em_elaboracao": 54,
-   "propostas_por_situacao": {
-    "Proposta Aprovada e Plano de Trabalho em Análise": 1,
-    "Proposta/Plano de Trabalho Cadastrados": 54,
-    "Proposta/Plano de Trabalho Enviado para Análise": 543,
-    "Proposta/Plano de Trabalho Aprovados": 5,
-    "Proposta/Plano de Trabalho em Análise": 1
+    "Proposta/Plano de Trabalho em Análise": 1,
+    "Proposta Aprovada e Plano de Trabalho em Análise": 1
    }
   },
   {
@@ -4611,21 +5168,21 @@
     "5300020260002"
    ],
    "propostas_recebidas": 604,
-   "propostas_enviadas": 550,
-   "propostas_em_elaboracao": 54,
+   "propostas_enviadas": 551,
+   "propostas_em_elaboracao": 53,
    "propostas_por_situacao": {
-    "Proposta Aprovada e Plano de Trabalho em Análise": 1,
-    "Proposta/Plano de Trabalho Cadastrados": 54,
-    "Proposta/Plano de Trabalho Enviado para Análise": 543,
+    "Proposta/Plano de Trabalho Cadastrados": 53,
+    "Proposta/Plano de Trabalho Enviado para Análise": 544,
     "Proposta/Plano de Trabalho Aprovados": 5,
-    "Proposta/Plano de Trabalho em Análise": 1
+    "Proposta/Plano de Trabalho em Análise": 1,
+    "Proposta Aprovada e Plano de Trabalho em Análise": 1
    }
   },
   {
-   "id": "fe053c8c08c1",
+   "id": "e9fcb6f2b14e",
    "programa": "Ação Estratégica SUS Digital - Edital nº 1/2026 - Laboratório INOVASUS Digital",
    "orgao": "MINISTERIO DA SAUDE",
-   "natureza": "Administração Pública Estadual ou do Distrito Federal",
+   "natureza": "Empresa pública/Sociedade de economia mista",
    "canal": "beneficiario_especifico",
    "modalidade": "CONVENIO",
    "situacao": "CADASTRADO",
@@ -4645,10 +5202,10 @@
    "propostas_por_situacao": {}
   },
   {
-   "id": "e9fcb6f2b14e",
+   "id": "fe053c8c08c1",
    "programa": "Ação Estratégica SUS Digital - Edital nº 1/2026 - Laboratório INOVASUS Digital",
    "orgao": "MINISTERIO DA SAUDE",
-   "natureza": "Empresa pública/Sociedade de economia mista",
+   "natureza": "Administração Pública Estadual ou do Distrito Federal",
    "canal": "beneficiario_especifico",
    "modalidade": "CONVENIO",
    "situacao": "CADASTRADO",
@@ -4691,10 +5248,10 @@
    "propostas_por_situacao": {}
   },
   {
-   "id": "b4439929cf95",
+   "id": "5ed6b3224fb2",
    "programa": "Ação Estratégica SUS Digital - Telessaúde",
    "orgao": "MINISTERIO DA SAUDE",
-   "natureza": "Administração Pública Municipal",
+   "natureza": "Administração Pública Estadual ou do Distrito Federal",
    "canal": "beneficiario_especifico",
    "modalidade": "CONVENIO",
    "situacao": "DISPONIBILIZADO",
@@ -4716,10 +5273,10 @@
    }
   },
   {
-   "id": "5ed6b3224fb2",
+   "id": "b4439929cf95",
    "programa": "Ação Estratégica SUS Digital - Telessaúde",
    "orgao": "MINISTERIO DA SAUDE",
-   "natureza": "Administração Pública Estadual ou do Distrito Federal",
+   "natureza": "Administração Pública Municipal",
    "canal": "beneficiario_especifico",
    "modalidade": "CONVENIO",
    "situacao": "DISPONIBILIZADO",
@@ -4813,11 +5370,12 @@
    "codigos": [
     "2629120260003"
    ],
-   "propostas_recebidas": 1,
+   "propostas_recebidas": 2,
    "propostas_enviadas": 1,
-   "propostas_em_elaboracao": 0,
+   "propostas_em_elaboracao": 1,
    "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho Enviado para Análise": 1
+    "Proposta/Plano de Trabalho Enviado para Análise": 1,
+    "Proposta/Plano de Trabalho Cadastrados": 1
    }
   },
   {
@@ -4840,11 +5398,12 @@
    "codigos": [
     "2629120260003"
    ],
-   "propostas_recebidas": 1,
+   "propostas_recebidas": 2,
    "propostas_enviadas": 1,
-   "propostas_em_elaboracao": 0,
+   "propostas_em_elaboracao": 1,
    "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho Enviado para Análise": 1
+    "Proposta/Plano de Trabalho Enviado para Análise": 1,
+    "Proposta/Plano de Trabalho Cadastrados": 1
    }
   },
   {
@@ -4867,38 +5426,12 @@
    "codigos": [
     "2629120260003"
    ],
-   "propostas_recebidas": 1,
+   "propostas_recebidas": 2,
    "propostas_enviadas": 1,
-   "propostas_em_elaboracao": 0,
+   "propostas_em_elaboracao": 1,
    "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho Enviado para Análise": 1
-   }
-  },
-  {
-   "id": "ea7bef798acf",
-   "programa": "Ações da Diretoria de Articulação e Inovação em Educação Aberta (DIEA) da Capes - Sistema UAB",
-   "orgao": "MINISTERIO DA EDUCACAO",
-   "natureza": "Administração Pública Estadual ou do Distrito Federal",
-   "canal": "proposta",
-   "modalidade": "CONVENIO",
-   "situacao": "DISPONIBILIZADO",
-   "abre": "2026-03-10",
-   "fecha": "2026-12-31",
-   "dias_restantes": 23,
-   "urgente": false,
-   "nova": false,
-   "aderente": true,
-   "temas": [
-    "inovaç"
-   ],
-   "codigos": [
-    "2629120260004"
-   ],
-   "propostas_recebidas": 4,
-   "propostas_enviadas": 4,
-   "propostas_em_elaboracao": 0,
-   "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho Enviado para Análise": 4
+    "Proposta/Plano de Trabalho Enviado para Análise": 1,
+    "Proposta/Plano de Trabalho Cadastrados": 1
    }
   },
   {
@@ -4933,6 +5466,33 @@
    "programa": "Ações da Diretoria de Articulação e Inovação em Educação Aberta (DIEA) da Capes - Sistema UAB",
    "orgao": "MINISTERIO DA EDUCACAO",
    "natureza": "Administração Pública Municipal",
+   "canal": "proposta",
+   "modalidade": "CONVENIO",
+   "situacao": "DISPONIBILIZADO",
+   "abre": "2026-03-10",
+   "fecha": "2026-12-31",
+   "dias_restantes": 23,
+   "urgente": false,
+   "nova": false,
+   "aderente": true,
+   "temas": [
+    "inovaç"
+   ],
+   "codigos": [
+    "2629120260004"
+   ],
+   "propostas_recebidas": 4,
+   "propostas_enviadas": 4,
+   "propostas_em_elaboracao": 0,
+   "propostas_por_situacao": {
+    "Proposta/Plano de Trabalho Enviado para Análise": 4
+   }
+  },
+  {
+   "id": "ea7bef798acf",
+   "programa": "Ações da Diretoria de Articulação e Inovação em Educação Aberta (DIEA) da Capes - Sistema UAB",
+   "orgao": "MINISTERIO DA EDUCACAO",
+   "natureza": "Administração Pública Estadual ou do Distrito Federal",
    "canal": "proposta",
    "modalidade": "CONVENIO",
    "situacao": "DISPONIBILIZADO",
@@ -5105,9 +5665,9 @@
    "propostas_enviadas": 10,
    "propostas_em_elaboracao": 0,
    "propostas_por_situacao": {
-    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 1,
     "Proposta/Plano de Trabalho Aprovados": 8,
-    "Proposta Aprovada e Plano de Trabalho em Complementação": 1
+    "Proposta Aprovada e Plano de Trabalho em Complementação": 1,
+    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 1
    }
   },
   {
@@ -5135,9 +5695,9 @@
    "propostas_enviadas": 10,
    "propostas_em_elaboracao": 0,
    "propostas_por_situacao": {
-    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 1,
     "Proposta/Plano de Trabalho Aprovados": 8,
-    "Proposta Aprovada e Plano de Trabalho em Complementação": 1
+    "Proposta Aprovada e Plano de Trabalho em Complementação": 1,
+    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 1
    }
   },
   {
@@ -5187,11 +5747,11 @@
    "propostas_enviadas": 26,
    "propostas_em_elaboracao": 0,
    "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho em Complementação": 3,
-    "Proposta/Plano de Trabalho Complementado em Análise": 5,
     "Proposta/Plano de Trabalho Aprovados": 15,
-    "Proposta/Plano de Trabalho Enviado para Análise": 2,
-    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 1
+    "Proposta/Plano de Trabalho em Complementação": 4,
+    "Proposta/Plano de Trabalho Enviado para Análise": 1,
+    "Proposta/Plano de Trabalho Complementado em Análise": 4,
+    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 2
    }
   },
   {
@@ -5216,8 +5776,8 @@
    "propostas_enviadas": 5,
    "propostas_em_elaboracao": 0,
    "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho Aprovados": 4,
-    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 1
+    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 1,
+    "Proposta/Plano de Trabalho Aprovados": 4
    }
   },
   {
@@ -5242,46 +5802,13 @@
    "propostas_enviadas": 82,
    "propostas_em_elaboracao": 0,
    "propostas_por_situacao": {
-    "Proposta Aprovada e Plano de Trabalho em Complementação": 6,
-    "Proposta/Plano de Trabalho em Complementação": 5,
-    "Proposta/Plano de Trabalho Aprovados": 63,
-    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 1,
-    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 2,
-    "Proposta Aprovada e Plano de Trabalho em Análise": 1,
+    "Proposta/Plano de Trabalho em Complementação": 4,
+    "Proposta/Plano de Trabalho Aprovados": 64,
+    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 2,
+    "Proposta Aprovada e Plano de Trabalho em Complementação": 7,
     "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 2,
-    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 2
-   }
-  },
-  {
-   "id": "e06d7a704103",
-   "programa": "Fomento ao Setor Agropecuário - Emendas de Comissão CD",
-   "orgao": "MINISTÉRIO DA AGRICULTURA E PECUÁRIA",
-   "natureza": "Administração Pública Estadual ou do Distrito Federal",
-   "canal": "emenda",
-   "modalidade": "CONTRATO DE REPASSE / CONVENIO / CONVENIO OU CONTRATO DE REPASSE",
-   "situacao": "DISPONIBILIZADO",
-   "abre": "2026-02-11",
-   "fecha": "2026-12-31",
-   "dias_restantes": 23,
-   "urgente": false,
-   "nova": false,
-   "aderente": false,
-   "temas": [],
-   "codigos": [
-    "2200020260014"
-   ],
-   "propostas_recebidas": 82,
-   "propostas_enviadas": 82,
-   "propostas_em_elaboracao": 0,
-   "propostas_por_situacao": {
-    "Proposta Aprovada e Plano de Trabalho em Complementação": 6,
-    "Proposta/Plano de Trabalho em Complementação": 5,
-    "Proposta/Plano de Trabalho Aprovados": 63,
-    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 1,
-    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 2,
-    "Proposta Aprovada e Plano de Trabalho em Análise": 1,
-    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 2,
-    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 2
+    "Proposta/Plano de Trabalho Complementado em Análise": 1,
+    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 2
    }
   },
   {
@@ -5306,14 +5833,44 @@
    "propostas_enviadas": 82,
    "propostas_em_elaboracao": 0,
    "propostas_por_situacao": {
-    "Proposta Aprovada e Plano de Trabalho em Complementação": 6,
-    "Proposta/Plano de Trabalho em Complementação": 5,
-    "Proposta/Plano de Trabalho Aprovados": 63,
-    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 1,
-    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 2,
-    "Proposta Aprovada e Plano de Trabalho em Análise": 1,
+    "Proposta/Plano de Trabalho em Complementação": 4,
+    "Proposta/Plano de Trabalho Aprovados": 64,
+    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 2,
+    "Proposta Aprovada e Plano de Trabalho em Complementação": 7,
     "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 2,
-    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 2
+    "Proposta/Plano de Trabalho Complementado em Análise": 1,
+    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 2
+   }
+  },
+  {
+   "id": "e06d7a704103",
+   "programa": "Fomento ao Setor Agropecuário - Emendas de Comissão CD",
+   "orgao": "MINISTÉRIO DA AGRICULTURA E PECUÁRIA",
+   "natureza": "Administração Pública Estadual ou do Distrito Federal",
+   "canal": "emenda",
+   "modalidade": "CONTRATO DE REPASSE / CONVENIO / CONVENIO OU CONTRATO DE REPASSE",
+   "situacao": "DISPONIBILIZADO",
+   "abre": "2026-02-11",
+   "fecha": "2026-12-31",
+   "dias_restantes": 23,
+   "urgente": false,
+   "nova": false,
+   "aderente": false,
+   "temas": [],
+   "codigos": [
+    "2200020260014"
+   ],
+   "propostas_recebidas": 82,
+   "propostas_enviadas": 82,
+   "propostas_em_elaboracao": 0,
+   "propostas_por_situacao": {
+    "Proposta/Plano de Trabalho em Complementação": 4,
+    "Proposta/Plano de Trabalho Aprovados": 64,
+    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 2,
+    "Proposta Aprovada e Plano de Trabalho em Complementação": 7,
+    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 2,
+    "Proposta/Plano de Trabalho Complementado em Análise": 1,
+    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 2
    }
   },
   {
@@ -5338,84 +5895,13 @@
    "propostas_enviadas": 82,
    "propostas_em_elaboracao": 0,
    "propostas_por_situacao": {
-    "Proposta Aprovada e Plano de Trabalho em Complementação": 6,
-    "Proposta/Plano de Trabalho em Complementação": 5,
-    "Proposta/Plano de Trabalho Aprovados": 63,
-    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 1,
-    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 2,
-    "Proposta Aprovada e Plano de Trabalho em Análise": 1,
+    "Proposta/Plano de Trabalho em Complementação": 4,
+    "Proposta/Plano de Trabalho Aprovados": 64,
+    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 2,
+    "Proposta Aprovada e Plano de Trabalho em Complementação": 7,
     "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 2,
-    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 2
-   }
-  },
-  {
-   "id": "b3e54e09cfb2",
-   "programa": "Fomento ao Setor Agropecuário - Emendas de Comissão SF",
-   "orgao": "MINISTÉRIO DA AGRICULTURA E PECUÁRIA",
-   "natureza": "Administração Pública Estadual ou do Distrito Federal",
-   "canal": "emenda",
-   "modalidade": "CONTRATO DE REPASSE / CONVENIO / CONVENIO OU CONTRATO DE REPASSE",
-   "situacao": "DISPONIBILIZADO",
-   "abre": "2026-02-11",
-   "fecha": "2026-12-31",
-   "dias_restantes": 23,
-   "urgente": false,
-   "nova": false,
-   "aderente": false,
-   "temas": [],
-   "codigos": [
-    "2200020260013"
-   ],
-   "propostas_recebidas": 348,
-   "propostas_enviadas": 346,
-   "propostas_em_elaboracao": 2,
-   "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho Aprovados": 268,
-    "Proposta/Plano de Trabalho Complementado em Análise": 4,
-    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 28,
-    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 5,
-    "Proposta Aprovada e Plano de Trabalho em Análise": 2,
-    "Proposta Aprovada e Plano de Trabalho em Complementação": 23,
-    "Proposta/Plano de Trabalho em Análise": 1,
-    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 2,
-    "Proposta/Plano de Trabalho em Complementação": 10,
-    "Proposta/Plano de Trabalho Cadastrados": 2,
-    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 3
-   }
-  },
-  {
-   "id": "d77b44c027b5",
-   "programa": "Fomento ao Setor Agropecuário - Emendas de Comissão SF",
-   "orgao": "MINISTÉRIO DA AGRICULTURA E PECUÁRIA",
-   "natureza": "Consórcio Público",
-   "canal": "emenda",
-   "modalidade": "CONTRATO DE REPASSE / CONVENIO / CONVENIO OU CONTRATO DE REPASSE",
-   "situacao": "DISPONIBILIZADO",
-   "abre": "2026-02-11",
-   "fecha": "2026-12-31",
-   "dias_restantes": 23,
-   "urgente": false,
-   "nova": false,
-   "aderente": false,
-   "temas": [],
-   "codigos": [
-    "2200020260013"
-   ],
-   "propostas_recebidas": 348,
-   "propostas_enviadas": 346,
-   "propostas_em_elaboracao": 2,
-   "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho Aprovados": 268,
-    "Proposta/Plano de Trabalho Complementado em Análise": 4,
-    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 28,
-    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 5,
-    "Proposta Aprovada e Plano de Trabalho em Análise": 2,
-    "Proposta Aprovada e Plano de Trabalho em Complementação": 23,
-    "Proposta/Plano de Trabalho em Análise": 1,
-    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 2,
-    "Proposta/Plano de Trabalho em Complementação": 10,
-    "Proposta/Plano de Trabalho Cadastrados": 2,
-    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 3
+    "Proposta/Plano de Trabalho Complementado em Análise": 1,
+    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 2
    }
   },
   {
@@ -5440,17 +5926,87 @@
    "propostas_enviadas": 346,
    "propostas_em_elaboracao": 2,
    "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho Aprovados": 268,
-    "Proposta/Plano de Trabalho Complementado em Análise": 4,
+    "Proposta/Plano de Trabalho Aprovados": 270,
     "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 28,
-    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 5,
-    "Proposta Aprovada e Plano de Trabalho em Análise": 2,
-    "Proposta Aprovada e Plano de Trabalho em Complementação": 23,
-    "Proposta/Plano de Trabalho em Análise": 1,
-    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 2,
-    "Proposta/Plano de Trabalho em Complementação": 10,
+    "Proposta/Plano de Trabalho Complementado em Análise": 6,
+    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 4,
+    "Proposta Aprovada e Plano de Trabalho em Análise": 3,
     "Proposta/Plano de Trabalho Cadastrados": 2,
-    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 3
+    "Proposta/Plano de Trabalho em Análise": 1,
+    "Proposta Aprovada e Plano de Trabalho em Complementação": 23,
+    "Proposta/Plano de Trabalho em Complementação": 7,
+    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 1,
+    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 3
+   }
+  },
+  {
+   "id": "d77b44c027b5",
+   "programa": "Fomento ao Setor Agropecuário - Emendas de Comissão SF",
+   "orgao": "MINISTÉRIO DA AGRICULTURA E PECUÁRIA",
+   "natureza": "Consórcio Público",
+   "canal": "emenda",
+   "modalidade": "CONTRATO DE REPASSE / CONVENIO / CONVENIO OU CONTRATO DE REPASSE",
+   "situacao": "DISPONIBILIZADO",
+   "abre": "2026-02-11",
+   "fecha": "2026-12-31",
+   "dias_restantes": 23,
+   "urgente": false,
+   "nova": false,
+   "aderente": false,
+   "temas": [],
+   "codigos": [
+    "2200020260013"
+   ],
+   "propostas_recebidas": 348,
+   "propostas_enviadas": 346,
+   "propostas_em_elaboracao": 2,
+   "propostas_por_situacao": {
+    "Proposta/Plano de Trabalho Aprovados": 270,
+    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 28,
+    "Proposta/Plano de Trabalho Complementado em Análise": 6,
+    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 4,
+    "Proposta Aprovada e Plano de Trabalho em Análise": 3,
+    "Proposta/Plano de Trabalho Cadastrados": 2,
+    "Proposta/Plano de Trabalho em Análise": 1,
+    "Proposta Aprovada e Plano de Trabalho em Complementação": 23,
+    "Proposta/Plano de Trabalho em Complementação": 7,
+    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 1,
+    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 3
+   }
+  },
+  {
+   "id": "b3e54e09cfb2",
+   "programa": "Fomento ao Setor Agropecuário - Emendas de Comissão SF",
+   "orgao": "MINISTÉRIO DA AGRICULTURA E PECUÁRIA",
+   "natureza": "Administração Pública Estadual ou do Distrito Federal",
+   "canal": "emenda",
+   "modalidade": "CONTRATO DE REPASSE / CONVENIO / CONVENIO OU CONTRATO DE REPASSE",
+   "situacao": "DISPONIBILIZADO",
+   "abre": "2026-02-11",
+   "fecha": "2026-12-31",
+   "dias_restantes": 23,
+   "urgente": false,
+   "nova": false,
+   "aderente": false,
+   "temas": [],
+   "codigos": [
+    "2200020260013"
+   ],
+   "propostas_recebidas": 348,
+   "propostas_enviadas": 346,
+   "propostas_em_elaboracao": 2,
+   "propostas_por_situacao": {
+    "Proposta/Plano de Trabalho Aprovados": 270,
+    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 28,
+    "Proposta/Plano de Trabalho Complementado em Análise": 6,
+    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 4,
+    "Proposta Aprovada e Plano de Trabalho em Análise": 3,
+    "Proposta/Plano de Trabalho Cadastrados": 2,
+    "Proposta/Plano de Trabalho em Análise": 1,
+    "Proposta Aprovada e Plano de Trabalho em Complementação": 23,
+    "Proposta/Plano de Trabalho em Complementação": 7,
+    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 1,
+    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 3
    }
   },
   {
@@ -5475,17 +6031,17 @@
    "propostas_enviadas": 346,
    "propostas_em_elaboracao": 2,
    "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho Aprovados": 268,
-    "Proposta/Plano de Trabalho Complementado em Análise": 4,
+    "Proposta/Plano de Trabalho Aprovados": 270,
     "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 28,
-    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 5,
-    "Proposta Aprovada e Plano de Trabalho em Análise": 2,
-    "Proposta Aprovada e Plano de Trabalho em Complementação": 23,
-    "Proposta/Plano de Trabalho em Análise": 1,
-    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 2,
-    "Proposta/Plano de Trabalho em Complementação": 10,
+    "Proposta/Plano de Trabalho Complementado em Análise": 6,
+    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 4,
+    "Proposta Aprovada e Plano de Trabalho em Análise": 3,
     "Proposta/Plano de Trabalho Cadastrados": 2,
-    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 3
+    "Proposta/Plano de Trabalho em Análise": 1,
+    "Proposta Aprovada e Plano de Trabalho em Complementação": 23,
+    "Proposta/Plano de Trabalho em Complementação": 7,
+    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 1,
+    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 3
    }
   },
   {
@@ -5510,87 +6066,17 @@
    "propostas_enviadas": 54,
    "propostas_em_elaboracao": 1,
    "propostas_por_situacao": {
-    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 3,
-    "Proposta Aprovada e Plano de Trabalho em Análise": 4,
     "Proposta/Plano de Trabalho em Complementação": 3,
+    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 11,
+    "Proposta/Plano de Trabalho Enviado para Análise": 1,
+    "Proposta/Plano de Trabalho Aprovados": 8,
+    "Proposta/Plano de Trabalho Rejeitados": 1,
+    "Proposta Aprovada e Plano de Trabalho em Complementação": 22,
+    "Proposta/Plano de Trabalho Complementado em Análise": 2,
     "Proposta/Plano de Trabalho em Análise": 1,
     "Proposta/Plano de Trabalho Cadastrados": 1,
-    "Proposta/Plano de Trabalho Aprovados": 8,
-    "Proposta Aprovada e Plano de Trabalho em Complementação": 22,
-    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 8,
-    "Proposta/Plano de Trabalho Rejeitados": 1,
-    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 3,
-    "Proposta/Plano de Trabalho Enviado para Análise": 1
-   }
-  },
-  {
-   "id": "fa2bce495702",
-   "programa": "Fomento ao Setor Agropecuário - Proponente Específico",
-   "orgao": "MINISTÉRIO DA AGRICULTURA E PECUÁRIA",
-   "natureza": "Administração Pública Municipal",
-   "canal": "beneficiario_especifico",
-   "modalidade": "CONTRATO DE REPASSE / CONVENIO / CONVENIO OU CONTRATO DE REPASSE",
-   "situacao": "DISPONIBILIZADO",
-   "abre": "2026-02-11",
-   "fecha": "2026-12-31",
-   "dias_restantes": 23,
-   "urgente": false,
-   "nova": false,
-   "aderente": false,
-   "temas": [],
-   "codigos": [
-    "2200020260017"
-   ],
-   "propostas_recebidas": 55,
-   "propostas_enviadas": 54,
-   "propostas_em_elaboracao": 1,
-   "propostas_por_situacao": {
-    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 3,
     "Proposta Aprovada e Plano de Trabalho em Análise": 4,
-    "Proposta/Plano de Trabalho em Complementação": 3,
-    "Proposta/Plano de Trabalho em Análise": 1,
-    "Proposta/Plano de Trabalho Cadastrados": 1,
-    "Proposta/Plano de Trabalho Aprovados": 8,
-    "Proposta Aprovada e Plano de Trabalho em Complementação": 22,
-    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 8,
-    "Proposta/Plano de Trabalho Rejeitados": 1,
-    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 3,
-    "Proposta/Plano de Trabalho Enviado para Análise": 1
-   }
-  },
-  {
-   "id": "d3792d180a49",
-   "programa": "Fomento ao Setor Agropecuário - Proponente Específico",
-   "orgao": "MINISTÉRIO DA AGRICULTURA E PECUÁRIA",
-   "natureza": "Empresa pública/Sociedade de economia mista",
-   "canal": "beneficiario_especifico",
-   "modalidade": "CONTRATO DE REPASSE / CONVENIO / CONVENIO OU CONTRATO DE REPASSE",
-   "situacao": "DISPONIBILIZADO",
-   "abre": "2026-02-11",
-   "fecha": "2026-12-31",
-   "dias_restantes": 23,
-   "urgente": false,
-   "nova": false,
-   "aderente": false,
-   "temas": [],
-   "codigos": [
-    "2200020260017"
-   ],
-   "propostas_recebidas": 55,
-   "propostas_enviadas": 54,
-   "propostas_em_elaboracao": 1,
-   "propostas_por_situacao": {
-    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 3,
-    "Proposta Aprovada e Plano de Trabalho em Análise": 4,
-    "Proposta/Plano de Trabalho em Complementação": 3,
-    "Proposta/Plano de Trabalho em Análise": 1,
-    "Proposta/Plano de Trabalho Cadastrados": 1,
-    "Proposta/Plano de Trabalho Aprovados": 8,
-    "Proposta Aprovada e Plano de Trabalho em Complementação": 22,
-    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 8,
-    "Proposta/Plano de Trabalho Rejeitados": 1,
-    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 3,
-    "Proposta/Plano de Trabalho Enviado para Análise": 1
+    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 1
    }
   },
   {
@@ -5615,17 +6101,87 @@
    "propostas_enviadas": 54,
    "propostas_em_elaboracao": 1,
    "propostas_por_situacao": {
-    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 3,
-    "Proposta Aprovada e Plano de Trabalho em Análise": 4,
     "Proposta/Plano de Trabalho em Complementação": 3,
+    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 11,
+    "Proposta/Plano de Trabalho Enviado para Análise": 1,
+    "Proposta/Plano de Trabalho Aprovados": 8,
+    "Proposta/Plano de Trabalho Rejeitados": 1,
+    "Proposta Aprovada e Plano de Trabalho em Complementação": 22,
+    "Proposta/Plano de Trabalho Complementado em Análise": 2,
     "Proposta/Plano de Trabalho em Análise": 1,
     "Proposta/Plano de Trabalho Cadastrados": 1,
+    "Proposta Aprovada e Plano de Trabalho em Análise": 4,
+    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 1
+   }
+  },
+  {
+   "id": "fa2bce495702",
+   "programa": "Fomento ao Setor Agropecuário - Proponente Específico",
+   "orgao": "MINISTÉRIO DA AGRICULTURA E PECUÁRIA",
+   "natureza": "Administração Pública Municipal",
+   "canal": "beneficiario_especifico",
+   "modalidade": "CONTRATO DE REPASSE / CONVENIO / CONVENIO OU CONTRATO DE REPASSE",
+   "situacao": "DISPONIBILIZADO",
+   "abre": "2026-02-11",
+   "fecha": "2026-12-31",
+   "dias_restantes": 23,
+   "urgente": false,
+   "nova": false,
+   "aderente": false,
+   "temas": [],
+   "codigos": [
+    "2200020260017"
+   ],
+   "propostas_recebidas": 55,
+   "propostas_enviadas": 54,
+   "propostas_em_elaboracao": 1,
+   "propostas_por_situacao": {
+    "Proposta/Plano de Trabalho em Complementação": 3,
+    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 11,
+    "Proposta/Plano de Trabalho Enviado para Análise": 1,
     "Proposta/Plano de Trabalho Aprovados": 8,
-    "Proposta Aprovada e Plano de Trabalho em Complementação": 22,
-    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 8,
     "Proposta/Plano de Trabalho Rejeitados": 1,
-    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 3,
-    "Proposta/Plano de Trabalho Enviado para Análise": 1
+    "Proposta Aprovada e Plano de Trabalho em Complementação": 22,
+    "Proposta/Plano de Trabalho Complementado em Análise": 2,
+    "Proposta/Plano de Trabalho em Análise": 1,
+    "Proposta/Plano de Trabalho Cadastrados": 1,
+    "Proposta Aprovada e Plano de Trabalho em Análise": 4,
+    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 1
+   }
+  },
+  {
+   "id": "d3792d180a49",
+   "programa": "Fomento ao Setor Agropecuário - Proponente Específico",
+   "orgao": "MINISTÉRIO DA AGRICULTURA E PECUÁRIA",
+   "natureza": "Empresa pública/Sociedade de economia mista",
+   "canal": "beneficiario_especifico",
+   "modalidade": "CONTRATO DE REPASSE / CONVENIO / CONVENIO OU CONTRATO DE REPASSE",
+   "situacao": "DISPONIBILIZADO",
+   "abre": "2026-02-11",
+   "fecha": "2026-12-31",
+   "dias_restantes": 23,
+   "urgente": false,
+   "nova": false,
+   "aderente": false,
+   "temas": [],
+   "codigos": [
+    "2200020260017"
+   ],
+   "propostas_recebidas": 55,
+   "propostas_enviadas": 54,
+   "propostas_em_elaboracao": 1,
+   "propostas_por_situacao": {
+    "Proposta/Plano de Trabalho em Complementação": 3,
+    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 11,
+    "Proposta/Plano de Trabalho Enviado para Análise": 1,
+    "Proposta/Plano de Trabalho Aprovados": 8,
+    "Proposta/Plano de Trabalho Rejeitados": 1,
+    "Proposta Aprovada e Plano de Trabalho em Complementação": 22,
+    "Proposta/Plano de Trabalho Complementado em Análise": 2,
+    "Proposta/Plano de Trabalho em Análise": 1,
+    "Proposta/Plano de Trabalho Cadastrados": 1,
+    "Proposta Aprovada e Plano de Trabalho em Análise": 4,
+    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 1
    }
   },
   {
@@ -5646,11 +6202,11 @@
    "codigos": [
     "2200020260018"
    ],
-   "propostas_recebidas": 986,
+   "propostas_recebidas": 988,
    "propostas_enviadas": 931,
-   "propostas_em_elaboracao": 55,
+   "propostas_em_elaboracao": 57,
    "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho Cadastrados": 55,
+    "Proposta/Plano de Trabalho Cadastrados": 57,
     "Proposta/Plano de Trabalho Enviado para Análise": 931
    }
   },
@@ -5672,11 +6228,11 @@
    "codigos": [
     "2200020260018"
    ],
-   "propostas_recebidas": 986,
+   "propostas_recebidas": 988,
    "propostas_enviadas": 931,
-   "propostas_em_elaboracao": 55,
+   "propostas_em_elaboracao": 57,
    "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho Cadastrados": 55,
+    "Proposta/Plano de Trabalho Cadastrados": 57,
     "Proposta/Plano de Trabalho Enviado para Análise": 931
    }
   },
@@ -5698,11 +6254,11 @@
    "codigos": [
     "2200020260018"
    ],
-   "propostas_recebidas": 986,
+   "propostas_recebidas": 988,
    "propostas_enviadas": 931,
-   "propostas_em_elaboracao": 55,
+   "propostas_em_elaboracao": 57,
    "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho Cadastrados": 55,
+    "Proposta/Plano de Trabalho Cadastrados": 57,
     "Proposta/Plano de Trabalho Enviado para Análise": 931
    }
   },
@@ -5724,11 +6280,11 @@
    "codigos": [
     "2200020260018"
    ],
-   "propostas_recebidas": 986,
+   "propostas_recebidas": 988,
    "propostas_enviadas": 931,
-   "propostas_em_elaboracao": 55,
+   "propostas_em_elaboracao": 57,
    "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho Cadastrados": 55,
+    "Proposta/Plano de Trabalho Cadastrados": 57,
     "Proposta/Plano de Trabalho Enviado para Análise": 931
    }
   },
@@ -5750,46 +6306,16 @@
    "codigos": [
     "2200020260004"
    ],
-   "propostas_recebidas": 4742,
-   "propostas_enviadas": 4408,
-   "propostas_em_elaboracao": 334,
+   "propostas_recebidas": 4759,
+   "propostas_enviadas": 4420,
+   "propostas_em_elaboracao": 339,
    "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho Cadastrados": 334,
-    "Proposta/Plano de Trabalho Enviado para Análise": 4404,
-    "Proposta/Plano de Trabalho Complementado em Análise": 1,
-    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 1,
+    "Proposta/Plano de Trabalho Cadastrados": 339,
+    "Proposta/Plano de Trabalho Enviado para Análise": 4416,
     "Proposta/Plano de Trabalho Aprovados": 1,
-    "Proposta/Plano de Trabalho em Complementação": 1
-   }
-  },
-  {
-   "id": "b237f52ed9e6",
-   "programa": "Fomento ao Setor Agropecuário - Propostas Voluntárias",
-   "orgao": "MINISTÉRIO DA AGRICULTURA E PECUÁRIA",
-   "natureza": "Administração Pública Estadual ou do Distrito Federal",
-   "canal": "proposta",
-   "modalidade": "CONTRATO DE REPASSE / CONVENIO / CONVENIO OU CONTRATO DE REPASSE",
-   "situacao": "DISPONIBILIZADO",
-   "abre": "2026-02-09",
-   "fecha": "2026-12-31",
-   "dias_restantes": 23,
-   "urgente": false,
-   "nova": false,
-   "aderente": false,
-   "temas": [],
-   "codigos": [
-    "2200020260004"
-   ],
-   "propostas_recebidas": 4742,
-   "propostas_enviadas": 4408,
-   "propostas_em_elaboracao": 334,
-   "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho Cadastrados": 334,
-    "Proposta/Plano de Trabalho Enviado para Análise": 4404,
-    "Proposta/Plano de Trabalho Complementado em Análise": 1,
+    "Proposta/Plano de Trabalho em Complementação": 1,
     "Proposta/Plano de Trabalho Complementado Enviado para Análise": 1,
-    "Proposta/Plano de Trabalho Aprovados": 1,
-    "Proposta/Plano de Trabalho em Complementação": 1
+    "Proposta/Plano de Trabalho Complementado em Análise": 1
    }
   },
   {
@@ -5810,16 +6336,46 @@
    "codigos": [
     "2200020260004"
    ],
-   "propostas_recebidas": 4742,
-   "propostas_enviadas": 4408,
-   "propostas_em_elaboracao": 334,
+   "propostas_recebidas": 4759,
+   "propostas_enviadas": 4420,
+   "propostas_em_elaboracao": 339,
    "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho Cadastrados": 334,
-    "Proposta/Plano de Trabalho Enviado para Análise": 4404,
-    "Proposta/Plano de Trabalho Complementado em Análise": 1,
-    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 1,
+    "Proposta/Plano de Trabalho Cadastrados": 339,
+    "Proposta/Plano de Trabalho Enviado para Análise": 4416,
     "Proposta/Plano de Trabalho Aprovados": 1,
-    "Proposta/Plano de Trabalho em Complementação": 1
+    "Proposta/Plano de Trabalho em Complementação": 1,
+    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 1,
+    "Proposta/Plano de Trabalho Complementado em Análise": 1
+   }
+  },
+  {
+   "id": "b237f52ed9e6",
+   "programa": "Fomento ao Setor Agropecuário - Propostas Voluntárias",
+   "orgao": "MINISTÉRIO DA AGRICULTURA E PECUÁRIA",
+   "natureza": "Administração Pública Estadual ou do Distrito Federal",
+   "canal": "proposta",
+   "modalidade": "CONTRATO DE REPASSE / CONVENIO / CONVENIO OU CONTRATO DE REPASSE",
+   "situacao": "DISPONIBILIZADO",
+   "abre": "2026-02-09",
+   "fecha": "2026-12-31",
+   "dias_restantes": 23,
+   "urgente": false,
+   "nova": false,
+   "aderente": false,
+   "temas": [],
+   "codigos": [
+    "2200020260004"
+   ],
+   "propostas_recebidas": 4759,
+   "propostas_enviadas": 4420,
+   "propostas_em_elaboracao": 339,
+   "propostas_por_situacao": {
+    "Proposta/Plano de Trabalho Cadastrados": 339,
+    "Proposta/Plano de Trabalho Enviado para Análise": 4416,
+    "Proposta/Plano de Trabalho Aprovados": 1,
+    "Proposta/Plano de Trabalho em Complementação": 1,
+    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 1,
+    "Proposta/Plano de Trabalho Complementado em Análise": 1
    }
   },
   {
@@ -5840,16 +6396,16 @@
    "codigos": [
     "2200020260004"
    ],
-   "propostas_recebidas": 4742,
-   "propostas_enviadas": 4408,
-   "propostas_em_elaboracao": 334,
+   "propostas_recebidas": 4759,
+   "propostas_enviadas": 4420,
+   "propostas_em_elaboracao": 339,
    "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho Cadastrados": 334,
-    "Proposta/Plano de Trabalho Enviado para Análise": 4404,
-    "Proposta/Plano de Trabalho Complementado em Análise": 1,
-    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 1,
+    "Proposta/Plano de Trabalho Cadastrados": 339,
+    "Proposta/Plano de Trabalho Enviado para Análise": 4416,
     "Proposta/Plano de Trabalho Aprovados": 1,
-    "Proposta/Plano de Trabalho em Complementação": 1
+    "Proposta/Plano de Trabalho em Complementação": 1,
+    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 1,
+    "Proposta/Plano de Trabalho Complementado em Análise": 1
    }
   },
   {
@@ -5876,8 +6432,8 @@
    "propostas_por_situacao": {
     "Proposta/Plano de Trabalho Cadastrados": 61,
     "Proposta/Plano de Trabalho Enviado para Análise": 128,
-    "Proposta/Plano de Trabalho Aprovados": 1,
     "Proposta/Plano de Trabalho em Análise": 1,
+    "Proposta/Plano de Trabalho Aprovados": 1,
     "Proposta/Plano de Trabalho Rejeitados": 1
    }
   },
@@ -5931,11 +6487,11 @@
    "propostas_por_situacao": {}
   },
   {
-   "id": "41a3ff4c4bd5",
+   "id": "75e6d3a8241d",
    "programa": "INFRA-ESTRUTURA BÁSICA – SR(PB) Superintendência Regional do INCRA na PARAIBA– CONVÊNIO.",
    "orgao": "MINISTÉRIO DO DESENVOLVIMENTO AGRÁRIO E AGRICULTURA FAMILIAR",
    "natureza": "Administração Pública Estadual ou do Distrito Federal",
-   "canal": "proposta",
+   "canal": "emenda",
    "modalidade": "CONVENIO",
    "situacao": "CADASTRADO",
    "abre": "2026-03-11",
@@ -5977,33 +6533,10 @@
    "propostas_por_situacao": {}
   },
   {
-   "id": "75e6d3a8241d",
+   "id": "41a3ff4c4bd5",
    "programa": "INFRA-ESTRUTURA BÁSICA – SR(PB) Superintendência Regional do INCRA na PARAIBA– CONVÊNIO.",
    "orgao": "MINISTÉRIO DO DESENVOLVIMENTO AGRÁRIO E AGRICULTURA FAMILIAR",
    "natureza": "Administração Pública Estadual ou do Distrito Federal",
-   "canal": "emenda",
-   "modalidade": "CONVENIO",
-   "situacao": "CADASTRADO",
-   "abre": "2026-03-11",
-   "fecha": "2026-12-31",
-   "dias_restantes": 23,
-   "urgente": false,
-   "nova": false,
-   "aderente": false,
-   "temas": [],
-   "codigos": [
-    "2220120260023"
-   ],
-   "propostas_recebidas": 0,
-   "propostas_enviadas": 0,
-   "propostas_em_elaboracao": 0,
-   "propostas_por_situacao": {}
-  },
-  {
-   "id": "2364b5f0be18",
-   "programa": "INFRA-ESTRUTURA BÁSICA – SR(PB) Superintendência Regional do INCRA na PARAIBA– CONVÊNIO.",
-   "orgao": "MINISTÉRIO DO DESENVOLVIMENTO AGRÁRIO E AGRICULTURA FAMILIAR",
-   "natureza": "Consórcio Público",
    "canal": "proposta",
    "modalidade": "CONVENIO",
    "situacao": "CADASTRADO",
@@ -6027,6 +6560,29 @@
    "programa": "INFRA-ESTRUTURA BÁSICA – SR(PB) Superintendência Regional do INCRA na PARAIBA– CONVÊNIO.",
    "orgao": "MINISTÉRIO DO DESENVOLVIMENTO AGRÁRIO E AGRICULTURA FAMILIAR",
    "natureza": "Administração Pública Municipal",
+   "canal": "proposta",
+   "modalidade": "CONVENIO",
+   "situacao": "CADASTRADO",
+   "abre": "2026-03-11",
+   "fecha": "2026-12-31",
+   "dias_restantes": 23,
+   "urgente": false,
+   "nova": false,
+   "aderente": false,
+   "temas": [],
+   "codigos": [
+    "2220120260023"
+   ],
+   "propostas_recebidas": 0,
+   "propostas_enviadas": 0,
+   "propostas_em_elaboracao": 0,
+   "propostas_por_situacao": {}
+  },
+  {
+   "id": "2364b5f0be18",
+   "programa": "INFRA-ESTRUTURA BÁSICA – SR(PB) Superintendência Regional do INCRA na PARAIBA– CONVÊNIO.",
+   "orgao": "MINISTÉRIO DO DESENVOLVIMENTO AGRÁRIO E AGRICULTURA FAMILIAR",
+   "natureza": "Consórcio Público",
    "canal": "proposta",
    "modalidade": "CONVENIO",
    "situacao": "CADASTRADO",
@@ -6147,10 +6703,10 @@
    }
   },
   {
-   "id": "9ca9d297cb36",
+   "id": "064113c418fa",
    "programa": "NOVO PAC - HOSPITAIS REGIONAIS",
    "orgao": "MINISTERIO DA SAUDE",
-   "natureza": "Administração Pública Municipal",
+   "natureza": "Administração Pública Estadual ou do Distrito Federal",
    "canal": "beneficiario_especifico",
    "modalidade": "TERMO DE COMPROMISSO",
    "situacao": "DISPONIBILIZADO",
@@ -6172,10 +6728,10 @@
    }
   },
   {
-   "id": "064113c418fa",
+   "id": "9ca9d297cb36",
    "programa": "NOVO PAC - HOSPITAIS REGIONAIS",
    "orgao": "MINISTERIO DA SAUDE",
-   "natureza": "Administração Pública Estadual ou do Distrito Federal",
+   "natureza": "Administração Pública Municipal",
    "canal": "beneficiario_especifico",
    "modalidade": "TERMO DE COMPROMISSO",
    "situacao": "DISPONIBILIZADO",
@@ -6271,8 +6827,8 @@
    "propostas_enviadas": 3,
    "propostas_em_elaboracao": 0,
    "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho Aprovados": 2,
-    "Proposta/Plano de Trabalho Enviado para Análise": 1
+    "Proposta/Plano de Trabalho Enviado para Análise": 1,
+    "Proposta/Plano de Trabalho Aprovados": 2
    }
   },
   {
@@ -6300,8 +6856,8 @@
    "propostas_enviadas": 3,
    "propostas_em_elaboracao": 0,
    "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho Aprovados": 2,
-    "Proposta/Plano de Trabalho Enviado para Análise": 1
+    "Proposta/Plano de Trabalho Enviado para Análise": 1,
+    "Proposta/Plano de Trabalho Aprovados": 2
    }
   },
   {
@@ -6397,10 +6953,10 @@
    "propostas_por_situacao": {}
   },
   {
-   "id": "db73487574e2",
+   "id": "1e46a96cdbef",
    "programa": "Novo PAC - Contenção de Encostas - FIN",
    "orgao": "MINISTERIO DAS CIDADES",
-   "natureza": "Consórcio Público",
+   "natureza": "Administração Pública Estadual ou do Distrito Federal",
    "canal": "beneficiario_especifico",
    "modalidade": "TERMO DE COMPROMISSO",
    "situacao": "DISPONIBILIZADO",
@@ -6420,10 +6976,10 @@
    "propostas_por_situacao": {}
   },
   {
-   "id": "1e46a96cdbef",
+   "id": "db73487574e2",
    "programa": "Novo PAC - Contenção de Encostas - FIN",
    "orgao": "MINISTERIO DAS CIDADES",
-   "natureza": "Administração Pública Estadual ou do Distrito Federal",
+   "natureza": "Consórcio Público",
    "canal": "beneficiario_especifico",
    "modalidade": "TERMO DE COMPROMISSO",
    "situacao": "DISPONIBILIZADO",
@@ -6466,29 +7022,6 @@
    "propostas_por_situacao": {}
   },
   {
-   "id": "79789d9b9503",
-   "programa": "Novo PAC - Esgotamento Sanitário - FIN",
-   "orgao": "MINISTERIO DAS CIDADES",
-   "natureza": "Administração Pública Municipal",
-   "canal": "beneficiario_especifico",
-   "modalidade": "TERMO DE COMPROMISSO",
-   "situacao": "DISPONIBILIZADO",
-   "abre": "2026-01-06",
-   "fecha": "2026-12-31",
-   "dias_restantes": 23,
-   "urgente": false,
-   "nova": false,
-   "aderente": false,
-   "temas": [],
-   "codigos": [
-    "5600020260008"
-   ],
-   "propostas_recebidas": 0,
-   "propostas_enviadas": 0,
-   "propostas_em_elaboracao": 0,
-   "propostas_por_situacao": {}
-  },
-  {
    "id": "3cd0b0a98c64",
    "programa": "Novo PAC - Esgotamento Sanitário - FIN",
    "orgao": "MINISTERIO DAS CIDADES",
@@ -6516,6 +7049,29 @@
    "programa": "Novo PAC - Esgotamento Sanitário - FIN",
    "orgao": "MINISTERIO DAS CIDADES",
    "natureza": "Consórcio Público",
+   "canal": "beneficiario_especifico",
+   "modalidade": "TERMO DE COMPROMISSO",
+   "situacao": "DISPONIBILIZADO",
+   "abre": "2026-01-06",
+   "fecha": "2026-12-31",
+   "dias_restantes": 23,
+   "urgente": false,
+   "nova": false,
+   "aderente": false,
+   "temas": [],
+   "codigos": [
+    "5600020260008"
+   ],
+   "propostas_recebidas": 0,
+   "propostas_enviadas": 0,
+   "propostas_em_elaboracao": 0,
+   "propostas_por_situacao": {}
+  },
+  {
+   "id": "79789d9b9503",
+   "programa": "Novo PAC - Esgotamento Sanitário - FIN",
+   "orgao": "MINISTERIO DAS CIDADES",
+   "natureza": "Administração Pública Municipal",
    "canal": "beneficiario_especifico",
    "modalidade": "TERMO DE COMPROMISSO",
    "situacao": "DISPONIBILIZADO",
@@ -6798,10 +7354,10 @@
    "propostas_por_situacao": {}
   },
   {
-   "id": "7f020e730f95",
+   "id": "84ba20cbde3f",
    "programa": "Novo PAC - Prevenção a desastres - Drenagem Urbana - FIN",
    "orgao": "MINISTERIO DAS CIDADES",
-   "natureza": "Administração Pública Estadual ou do Distrito Federal",
+   "natureza": "Consórcio Público",
    "canal": "beneficiario_especifico",
    "modalidade": "TERMO DE COMPROMISSO",
    "situacao": "DISPONIBILIZADO",
@@ -6821,10 +7377,10 @@
    "propostas_por_situacao": {}
   },
   {
-   "id": "84ba20cbde3f",
+   "id": "7f020e730f95",
    "programa": "Novo PAC - Prevenção a desastres - Drenagem Urbana - FIN",
    "orgao": "MINISTERIO DAS CIDADES",
-   "natureza": "Consórcio Público",
+   "natureza": "Administração Pública Estadual ou do Distrito Federal",
    "canal": "beneficiario_especifico",
    "modalidade": "TERMO DE COMPROMISSO",
    "situacao": "DISPONIBILIZADO",
@@ -6867,10 +7423,10 @@
    "propostas_por_situacao": {}
   },
   {
-   "id": "731ae6e75b0f",
+   "id": "b991f3d08c20",
    "programa": "Novo PAC - Resíduos Sólidos - FIN",
    "orgao": "MINISTERIO DAS CIDADES",
-   "natureza": "Consórcio Público",
+   "natureza": "Empresa pública/Sociedade de economia mista",
    "canal": "beneficiario_especifico",
    "modalidade": "TERMO DE COMPROMISSO",
    "situacao": "DISPONIBILIZADO",
@@ -6913,10 +7469,10 @@
    "propostas_por_situacao": {}
   },
   {
-   "id": "b991f3d08c20",
+   "id": "731ae6e75b0f",
    "programa": "Novo PAC - Resíduos Sólidos - FIN",
    "orgao": "MINISTERIO DAS CIDADES",
-   "natureza": "Empresa pública/Sociedade de economia mista",
+   "natureza": "Consórcio Público",
    "canal": "beneficiario_especifico",
    "modalidade": "TERMO DE COMPROMISSO",
    "situacao": "DISPONIBILIZADO",
@@ -7104,20 +7660,20 @@
    "codigos": [
     "5600020260023"
    ],
-   "propostas_recebidas": 1071,
+   "propostas_recebidas": 1072,
    "propostas_enviadas": 1060,
-   "propostas_em_elaboracao": 11,
+   "propostas_em_elaboracao": 12,
    "propostas_por_situacao": {
-    "Proposta Aprovada e Plano de Trabalho em Análise": 19,
+    "Proposta Aprovada e Plano de Trabalho em Análise": 23,
+    "Proposta/Plano de Trabalho Aprovados": 967,
+    "Proposta/Plano de Trabalho Cadastrados": 12,
+    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 16,
+    "Proposta/Plano de Trabalho em Complementação": 28,
     "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 8,
-    "Proposta/Plano de Trabalho Aprovados": 965,
-    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 18,
-    "Proposta/Plano de Trabalho Cadastrados": 11,
-    "Proposta/Plano de Trabalho em Complementação": 32,
     "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 7,
     "Proposta/Plano de Trabalho Enviado para Análise": 4,
-    "Proposta Aprovada e Plano de Trabalho em Complementação": 6,
-    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 1
+    "Proposta Aprovada e Plano de Trabalho em Complementação": 5,
+    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 2
    }
   },
   {
@@ -7138,20 +7694,20 @@
    "codigos": [
     "5600020260023"
    ],
-   "propostas_recebidas": 1071,
+   "propostas_recebidas": 1072,
    "propostas_enviadas": 1060,
-   "propostas_em_elaboracao": 11,
+   "propostas_em_elaboracao": 12,
    "propostas_por_situacao": {
-    "Proposta Aprovada e Plano de Trabalho em Análise": 19,
+    "Proposta Aprovada e Plano de Trabalho em Análise": 23,
+    "Proposta/Plano de Trabalho Aprovados": 967,
+    "Proposta/Plano de Trabalho Cadastrados": 12,
+    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 16,
+    "Proposta/Plano de Trabalho em Complementação": 28,
     "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 8,
-    "Proposta/Plano de Trabalho Aprovados": 965,
-    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 18,
-    "Proposta/Plano de Trabalho Cadastrados": 11,
-    "Proposta/Plano de Trabalho em Complementação": 32,
     "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 7,
     "Proposta/Plano de Trabalho Enviado para Análise": 4,
-    "Proposta Aprovada e Plano de Trabalho em Complementação": 6,
-    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 1
+    "Proposta Aprovada e Plano de Trabalho em Complementação": 5,
+    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 2
    }
   },
   {
@@ -7172,20 +7728,20 @@
    "codigos": [
     "5600020260023"
    ],
-   "propostas_recebidas": 1071,
+   "propostas_recebidas": 1072,
    "propostas_enviadas": 1060,
-   "propostas_em_elaboracao": 11,
+   "propostas_em_elaboracao": 12,
    "propostas_por_situacao": {
-    "Proposta Aprovada e Plano de Trabalho em Análise": 19,
+    "Proposta Aprovada e Plano de Trabalho em Análise": 23,
+    "Proposta/Plano de Trabalho Aprovados": 967,
+    "Proposta/Plano de Trabalho Cadastrados": 12,
+    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 16,
+    "Proposta/Plano de Trabalho em Complementação": 28,
     "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 8,
-    "Proposta/Plano de Trabalho Aprovados": 965,
-    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 18,
-    "Proposta/Plano de Trabalho Cadastrados": 11,
-    "Proposta/Plano de Trabalho em Complementação": 32,
     "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 7,
     "Proposta/Plano de Trabalho Enviado para Análise": 4,
-    "Proposta Aprovada e Plano de Trabalho em Complementação": 6,
-    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 1
+    "Proposta Aprovada e Plano de Trabalho em Complementação": 5,
+    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 2
    }
   },
   {
@@ -7289,10 +7845,10 @@
    }
   },
   {
-   "id": "5a44230f1beb",
+   "id": "d10e98b45a86",
    "programa": "Programa Nacional de Estradas Rurais - PRONER",
    "orgao": "MINISTÉRIO DA AGRICULTURA E PECUÁRIA",
-   "natureza": "Administração Pública Municipal",
+   "natureza": "Administração Pública Estadual ou do Distrito Federal",
    "canal": "proposta",
    "modalidade": "CONVENIO",
    "situacao": "DISPONIBILIZADO",
@@ -7306,21 +7862,22 @@
    "codigos": [
     "2200020260006"
    ],
-   "propostas_recebidas": 2872,
-   "propostas_enviadas": 2493,
+   "propostas_recebidas": 2879,
+   "propostas_enviadas": 2500,
    "propostas_em_elaboracao": 379,
    "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho em Complementação": 614,
+    "Proposta/Plano de Trabalho em Complementação": 613,
     "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 10,
-    "Proposta/Plano de Trabalho Enviado para Análise": 1176,
-    "Proposta/Plano de Trabalho Complementado em Análise": 1,
-    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 7,
-    "Proposta Aprovada e Plano de Trabalho em Análise": 24,
+    "Proposta/Plano de Trabalho Enviado para Análise": 1181,
+    "Proposta Aprovada e Plano de Trabalho em Complementação": 19,
     "Proposta/Plano de Trabalho Cadastrados": 379,
-    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 590,
-    "Proposta/Plano de Trabalho Aprovados": 44,
+    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 591,
+    "Proposta/Plano de Trabalho Aprovados": 57,
+    "Proposta/Plano de Trabalho em Análise": 1,
+    "Proposta Aprovada e Plano de Trabalho em Análise": 20,
+    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 5,
     "Proposta/Plano de Trabalho Rejeitados": 2,
-    "Proposta Aprovada e Plano de Trabalho em Complementação": 25
+    "Proposta/Plano de Trabalho Complementado em Análise": 1
    }
   },
   {
@@ -7341,28 +7898,29 @@
    "codigos": [
     "2200020260006"
    ],
-   "propostas_recebidas": 2872,
-   "propostas_enviadas": 2493,
+   "propostas_recebidas": 2879,
+   "propostas_enviadas": 2500,
    "propostas_em_elaboracao": 379,
    "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho em Complementação": 614,
+    "Proposta/Plano de Trabalho em Complementação": 613,
     "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 10,
-    "Proposta/Plano de Trabalho Enviado para Análise": 1176,
-    "Proposta/Plano de Trabalho Complementado em Análise": 1,
-    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 7,
-    "Proposta Aprovada e Plano de Trabalho em Análise": 24,
+    "Proposta/Plano de Trabalho Enviado para Análise": 1181,
+    "Proposta Aprovada e Plano de Trabalho em Complementação": 19,
     "Proposta/Plano de Trabalho Cadastrados": 379,
-    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 590,
-    "Proposta/Plano de Trabalho Aprovados": 44,
+    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 591,
+    "Proposta/Plano de Trabalho Aprovados": 57,
+    "Proposta/Plano de Trabalho em Análise": 1,
+    "Proposta Aprovada e Plano de Trabalho em Análise": 20,
+    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 5,
     "Proposta/Plano de Trabalho Rejeitados": 2,
-    "Proposta Aprovada e Plano de Trabalho em Complementação": 25
+    "Proposta/Plano de Trabalho Complementado em Análise": 1
    }
   },
   {
-   "id": "d10e98b45a86",
+   "id": "5a44230f1beb",
    "programa": "Programa Nacional de Estradas Rurais - PRONER",
    "orgao": "MINISTÉRIO DA AGRICULTURA E PECUÁRIA",
-   "natureza": "Administração Pública Estadual ou do Distrito Federal",
+   "natureza": "Administração Pública Municipal",
    "canal": "proposta",
    "modalidade": "CONVENIO",
    "situacao": "DISPONIBILIZADO",
@@ -7376,21 +7934,22 @@
    "codigos": [
     "2200020260006"
    ],
-   "propostas_recebidas": 2872,
-   "propostas_enviadas": 2493,
+   "propostas_recebidas": 2879,
+   "propostas_enviadas": 2500,
    "propostas_em_elaboracao": 379,
    "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho em Complementação": 614,
+    "Proposta/Plano de Trabalho em Complementação": 613,
     "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 10,
-    "Proposta/Plano de Trabalho Enviado para Análise": 1176,
-    "Proposta/Plano de Trabalho Complementado em Análise": 1,
-    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 7,
-    "Proposta Aprovada e Plano de Trabalho em Análise": 24,
+    "Proposta/Plano de Trabalho Enviado para Análise": 1181,
+    "Proposta Aprovada e Plano de Trabalho em Complementação": 19,
     "Proposta/Plano de Trabalho Cadastrados": 379,
-    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 590,
-    "Proposta/Plano de Trabalho Aprovados": 44,
+    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 591,
+    "Proposta/Plano de Trabalho Aprovados": 57,
+    "Proposta/Plano de Trabalho em Análise": 1,
+    "Proposta Aprovada e Plano de Trabalho em Análise": 20,
+    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 5,
     "Proposta/Plano de Trabalho Rejeitados": 2,
-    "Proposta Aprovada e Plano de Trabalho em Complementação": 25
+    "Proposta/Plano de Trabalho Complementado em Análise": 1
    }
   },
   {
@@ -7411,21 +7970,22 @@
    "codigos": [
     "2200020260006"
    ],
-   "propostas_recebidas": 2872,
-   "propostas_enviadas": 2493,
+   "propostas_recebidas": 2879,
+   "propostas_enviadas": 2500,
    "propostas_em_elaboracao": 379,
    "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho em Complementação": 614,
+    "Proposta/Plano de Trabalho em Complementação": 613,
     "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 10,
-    "Proposta/Plano de Trabalho Enviado para Análise": 1176,
-    "Proposta/Plano de Trabalho Complementado em Análise": 1,
-    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 7,
-    "Proposta Aprovada e Plano de Trabalho em Análise": 24,
+    "Proposta/Plano de Trabalho Enviado para Análise": 1181,
+    "Proposta Aprovada e Plano de Trabalho em Complementação": 19,
     "Proposta/Plano de Trabalho Cadastrados": 379,
-    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 590,
-    "Proposta/Plano de Trabalho Aprovados": 44,
+    "Proposta/Plano de Trabalho Complementado Enviado para Análise": 591,
+    "Proposta/Plano de Trabalho Aprovados": 57,
+    "Proposta/Plano de Trabalho em Análise": 1,
+    "Proposta Aprovada e Plano de Trabalho em Análise": 20,
+    "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 5,
     "Proposta/Plano de Trabalho Rejeitados": 2,
-    "Proposta Aprovada e Plano de Trabalho em Complementação": 25
+    "Proposta/Plano de Trabalho Complementado em Análise": 1
    }
   },
   {
@@ -7454,11 +8014,11 @@
    }
   },
   {
-   "id": "dc90984f5cef",
+   "id": "764f847c96d1",
    "programa": "Programa SIMEC/PAR",
    "orgao": "MINISTERIO DA EDUCACAO",
    "natureza": "Administração Pública Estadual ou do Distrito Federal",
-   "canal": "emenda",
+   "canal": "beneficiario_especifico",
    "modalidade": "TERMO DE COMPROMISSO",
    "situacao": "DISPONIBILIZADO",
    "abre": "2026-01-02",
@@ -7471,14 +8031,14 @@
    "codigos": [
     "2629820260001"
    ],
-   "propostas_recebidas": 523,
-   "propostas_enviadas": 485,
-   "propostas_em_elaboracao": 38,
+   "propostas_recebidas": 533,
+   "propostas_enviadas": 494,
+   "propostas_em_elaboracao": 39,
    "propostas_por_situacao": {
     "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 167,
-    "Proposta/Plano de Trabalho Enviado para Análise": 28,
+    "Proposta/Plano de Trabalho Enviado para Análise": 37,
     "Proposta/Plano de Trabalho Aprovados": 290,
-    "Proposta/Plano de Trabalho Cadastrados": 38
+    "Proposta/Plano de Trabalho Cadastrados": 39
    }
   },
   {
@@ -7499,22 +8059,22 @@
    "codigos": [
     "2629820260001"
    ],
-   "propostas_recebidas": 523,
-   "propostas_enviadas": 485,
-   "propostas_em_elaboracao": 38,
+   "propostas_recebidas": 533,
+   "propostas_enviadas": 494,
+   "propostas_em_elaboracao": 39,
    "propostas_por_situacao": {
     "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 167,
-    "Proposta/Plano de Trabalho Enviado para Análise": 28,
+    "Proposta/Plano de Trabalho Enviado para Análise": 37,
     "Proposta/Plano de Trabalho Aprovados": 290,
-    "Proposta/Plano de Trabalho Cadastrados": 38
+    "Proposta/Plano de Trabalho Cadastrados": 39
    }
   },
   {
-   "id": "764f847c96d1",
+   "id": "dc90984f5cef",
    "programa": "Programa SIMEC/PAR",
    "orgao": "MINISTERIO DA EDUCACAO",
    "natureza": "Administração Pública Estadual ou do Distrito Federal",
-   "canal": "beneficiario_especifico",
+   "canal": "emenda",
    "modalidade": "TERMO DE COMPROMISSO",
    "situacao": "DISPONIBILIZADO",
    "abre": "2026-01-02",
@@ -7527,14 +8087,14 @@
    "codigos": [
     "2629820260001"
    ],
-   "propostas_recebidas": 523,
-   "propostas_enviadas": 485,
-   "propostas_em_elaboracao": 38,
+   "propostas_recebidas": 533,
+   "propostas_enviadas": 494,
+   "propostas_em_elaboracao": 39,
    "propostas_por_situacao": {
     "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 167,
-    "Proposta/Plano de Trabalho Enviado para Análise": 28,
+    "Proposta/Plano de Trabalho Enviado para Análise": 37,
     "Proposta/Plano de Trabalho Aprovados": 290,
-    "Proposta/Plano de Trabalho Cadastrados": 38
+    "Proposta/Plano de Trabalho Cadastrados": 39
    }
   },
   {
@@ -7555,14 +8115,14 @@
    "codigos": [
     "2629820260001"
    ],
-   "propostas_recebidas": 523,
-   "propostas_enviadas": 485,
-   "propostas_em_elaboracao": 38,
+   "propostas_recebidas": 533,
+   "propostas_enviadas": 494,
+   "propostas_em_elaboracao": 39,
    "propostas_por_situacao": {
     "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 167,
-    "Proposta/Plano de Trabalho Enviado para Análise": 28,
+    "Proposta/Plano de Trabalho Enviado para Análise": 37,
     "Proposta/Plano de Trabalho Aprovados": 290,
-    "Proposta/Plano de Trabalho Cadastrados": 38
+    "Proposta/Plano de Trabalho Cadastrados": 39
    }
   },
   {
@@ -7583,14 +8143,14 @@
    "codigos": [
     "2629820260001"
    ],
-   "propostas_recebidas": 523,
-   "propostas_enviadas": 485,
-   "propostas_em_elaboracao": 38,
+   "propostas_recebidas": 533,
+   "propostas_enviadas": 494,
+   "propostas_em_elaboracao": 39,
    "propostas_por_situacao": {
     "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 167,
-    "Proposta/Plano de Trabalho Enviado para Análise": 28,
+    "Proposta/Plano de Trabalho Enviado para Análise": 37,
     "Proposta/Plano de Trabalho Aprovados": 290,
-    "Proposta/Plano de Trabalho Cadastrados": 38
+    "Proposta/Plano de Trabalho Cadastrados": 39
    }
   },
   {
@@ -7611,39 +8171,14 @@
    "codigos": [
     "2629820260001"
    ],
-   "propostas_recebidas": 523,
-   "propostas_enviadas": 485,
-   "propostas_em_elaboracao": 38,
+   "propostas_recebidas": 533,
+   "propostas_enviadas": 494,
+   "propostas_em_elaboracao": 39,
    "propostas_por_situacao": {
     "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 167,
-    "Proposta/Plano de Trabalho Enviado para Análise": 28,
+    "Proposta/Plano de Trabalho Enviado para Análise": 37,
     "Proposta/Plano de Trabalho Aprovados": 290,
-    "Proposta/Plano de Trabalho Cadastrados": 38
-   }
-  },
-  {
-   "id": "136030ed81ad",
-   "programa": "Promoção e Apoio ao Desenvolvimento do Futebol Masculino e Feminino - Convênio (RP 2) - SNFDT",
-   "orgao": "MINISTERIO DO ESPORTE",
-   "natureza": "Administração Pública Estadual ou do Distrito Federal",
-   "canal": "beneficiario_especifico",
-   "modalidade": "CONVENIO",
-   "situacao": "DISPONIBILIZADO",
-   "abre": "2026-05-21",
-   "fecha": "2026-12-31",
-   "dias_restantes": 23,
-   "urgente": false,
-   "nova": false,
-   "aderente": false,
-   "temas": [],
-   "codigos": [
-    "5100020260007"
-   ],
-   "propostas_recebidas": 1,
-   "propostas_enviadas": 1,
-   "propostas_em_elaboracao": 0,
-   "propostas_por_situacao": {
-    "Proposta/Plano de Trabalho Complementado em Análise": 1
+    "Proposta/Plano de Trabalho Cadastrados": 39
    }
   },
   {
@@ -7672,10 +8207,35 @@
    }
   },
   {
-   "id": "8feff373fb53",
-   "programa": "Promoção e Apoio ao Desenvolvimento do Futebol Masculino e Feminino - Convênio (RP 6) - SNFDT",
+   "id": "136030ed81ad",
+   "programa": "Promoção e Apoio ao Desenvolvimento do Futebol Masculino e Feminino - Convênio (RP 2) - SNFDT",
    "orgao": "MINISTERIO DO ESPORTE",
    "natureza": "Administração Pública Estadual ou do Distrito Federal",
+   "canal": "beneficiario_especifico",
+   "modalidade": "CONVENIO",
+   "situacao": "DISPONIBILIZADO",
+   "abre": "2026-05-21",
+   "fecha": "2026-12-31",
+   "dias_restantes": 23,
+   "urgente": false,
+   "nova": false,
+   "aderente": false,
+   "temas": [],
+   "codigos": [
+    "5100020260007"
+   ],
+   "propostas_recebidas": 1,
+   "propostas_enviadas": 1,
+   "propostas_em_elaboracao": 0,
+   "propostas_por_situacao": {
+    "Proposta/Plano de Trabalho Complementado em Análise": 1
+   }
+  },
+  {
+   "id": "50747ecfbe6b",
+   "programa": "Promoção e Apoio ao Desenvolvimento do Futebol Masculino e Feminino - Convênio (RP 6) - SNFDT",
+   "orgao": "MINISTERIO DO ESPORTE",
+   "natureza": "Administração Pública Municipal",
    "canal": "emenda",
    "modalidade": "CONVENIO",
    "situacao": "DISPONIBILIZADO",
@@ -7700,10 +8260,10 @@
    }
   },
   {
-   "id": "50747ecfbe6b",
+   "id": "8feff373fb53",
    "programa": "Promoção e Apoio ao Desenvolvimento do Futebol Masculino e Feminino - Convênio (RP 6) - SNFDT",
    "orgao": "MINISTERIO DO ESPORTE",
-   "natureza": "Administração Pública Municipal",
+   "natureza": "Administração Pública Estadual ou do Distrito Federal",
    "canal": "emenda",
    "modalidade": "CONVENIO",
    "situacao": "DISPONIBILIZADO",
@@ -7750,14 +8310,14 @@
    "propostas_em_elaboracao": 0,
    "propostas_por_situacao": {
     "Proposta/Plano de Trabalho Aprovados": 70,
-    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 1,
-    "Proposta/Plano de Trabalho em Complementação": 7,
     "Proposta/Plano de Trabalho Complementado Enviado para Análise": 3,
+    "Proposta/Plano de Trabalho em Complementação": 6,
     "Proposta/Plano de Trabalho em Análise": 2,
-    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 1,
     "Proposta Aprovada e Plano de Trabalho Complementado Enviado para Análise": 1,
     "Proposta Aprovada e Plano de Trabalho em Análise": 3,
-    "Proposta/Plano de Trabalho Complementado em Análise": 1
+    "Proposta/Plano de Trabalho Complementado em Análise": 2,
+    "Proposta/Plano de Trabalho Rejeitados por Impedimento técnico": 1,
+    "Proposta Aprovada e Plano de Trabalho Complementado em Análise": 1
    }
   },
   {
@@ -7982,10 +8542,106 @@
    }
   },
   {
-   "id": "2e359d1da6e2",
+   "id": "e60dae5154f5",
+   "programa": "TRANSFORMAÇÃO DIGITAL NO SUS",
+   "orgao": "MINISTERIO DA SAUDE",
+   "natureza": "Administração Pública Municipal",
+   "canal": "emenda",
+   "modalidade": "CONVENIO",
+   "situacao": "CADASTRADO",
+   "abre": "2026-12-07",
+   "fecha": "2026-12-31",
+   "dias_restantes": 23,
+   "urgente": false,
+   "nova": true,
+   "aderente": false,
+   "temas": [],
+   "codigos": [
+    "3600020260105",
+    "3600020260106"
+   ],
+   "propostas_recebidas": 0,
+   "propostas_enviadas": 0,
+   "propostas_em_elaboracao": 0,
+   "propostas_por_situacao": {}
+  },
+  {
+   "id": "f3be4e28222a",
+   "programa": "TRANSFORMAÇÃO DIGITAL NO SUS",
+   "orgao": "MINISTERIO DA SAUDE",
+   "natureza": "Empresa pública/Sociedade de economia mista",
+   "canal": "emenda",
+   "modalidade": "CONVENIO",
+   "situacao": "CADASTRADO",
+   "abre": "2026-12-07",
+   "fecha": "2026-12-31",
+   "dias_restantes": 23,
+   "urgente": false,
+   "nova": true,
+   "aderente": false,
+   "temas": [],
+   "codigos": [
+    "3600020260105",
+    "3600020260106"
+   ],
+   "propostas_recebidas": 0,
+   "propostas_enviadas": 0,
+   "propostas_em_elaboracao": 0,
+   "propostas_por_situacao": {}
+  },
+  {
+   "id": "688795c93195",
+   "programa": "TRANSFORMAÇÃO DIGITAL NO SUS",
+   "orgao": "MINISTERIO DA SAUDE",
+   "natureza": "Administração Pública Estadual ou do Distrito Federal",
+   "canal": "emenda",
+   "modalidade": "CONVENIO",
+   "situacao": "CADASTRADO",
+   "abre": "2026-12-07",
+   "fecha": "2026-12-31",
+   "dias_restantes": 23,
+   "urgente": false,
+   "nova": true,
+   "aderente": false,
+   "temas": [],
+   "codigos": [
+    "3600020260105",
+    "3600020260106"
+   ],
+   "propostas_recebidas": 0,
+   "propostas_enviadas": 0,
+   "propostas_em_elaboracao": 0,
+   "propostas_por_situacao": {}
+  },
+  {
+   "id": "63daf0735dbc",
+   "programa": "TRANSFORMAÇÃO DIGITAL NO SUS",
+   "orgao": "MINISTERIO DA SAUDE",
+   "natureza": "Consórcio Público",
+   "canal": "emenda",
+   "modalidade": "CONVENIO",
+   "situacao": "CADASTRADO",
+   "abre": "2026-12-07",
+   "fecha": "2026-12-31",
+   "dias_restantes": 23,
+   "urgente": false,
+   "nova": true,
+   "aderente": false,
+   "temas": [],
+   "codigos": [
+    "3600020260105",
+    "3600020260106"
+   ],
+   "propostas_recebidas": 0,
+   "propostas_enviadas": 0,
+   "propostas_em_elaboracao": 0,
+   "propostas_por_situacao": {}
+  },
+  {
+   "id": "e552f6bcca36",
    "programa": "Territórios da Cultura 2026",
    "orgao": "MINISTERIO DA CULTURA",
-   "natureza": "Administração Pública Municipal",
+   "natureza": "Administração Pública Estadual ou do Distrito Federal",
    "canal": "beneficiario_especifico",
    "modalidade": "CONTRATO DE REPASSE",
    "situacao": "DISPONIBILIZADO",
@@ -8010,10 +8666,10 @@
    }
   },
   {
-   "id": "e552f6bcca36",
+   "id": "2e359d1da6e2",
    "programa": "Territórios da Cultura 2026",
    "orgao": "MINISTERIO DA CULTURA",
-   "natureza": "Administração Pública Estadual ou do Distrito Federal",
+   "natureza": "Administração Pública Municipal",
    "canal": "beneficiario_especifico",
    "modalidade": "CONTRATO DE REPASSE",
    "situacao": "DISPONIBILIZADO",
@@ -8114,12 +8770,5 @@
   }
  ],
  "propostas_recentes": [],
- "encerradas": [
-  "2040820260005",
-  "2040820260007",
-  "2626920260008",
-  "3000020260029",
-  "6700020260002",
-  "6700020260003"
- ]
+ "encerradas": []
 }
