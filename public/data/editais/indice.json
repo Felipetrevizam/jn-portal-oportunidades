@@ -177,13 +177,15 @@
  },
  "capes-be605c9ce72e": {
   "arquivo": "capes-be605c9ce72e.md",
-  "convertido_em": "2026-11-24T22:38:47+00:00",
-  "paginas": 2,
+  "conversor": "docling",
+  "convertido_em": "2026-12-10T03:36:54+00:00",
+  "formato": "pdf",
+  "paginas": 3,
   "paginas_com_ocr": 0,
-  "pdf_oficial": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/19022026_Edital_2769828_SEI_2769557_Edital__2_2026.pdf/@@display-file/file",
-  "pdf_sha256": "8019d91ea1cbf16753709f0b5b6c0c8e0dcac4cab03cfca756bfc2fc94d3bf62",
+  "pdf_oficial": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2942662_sei_2942187_edital_2_2026___alteracao.pdf/@@display-file/file",
+  "pdf_sha256": "5d101b52f449c00348963bced648e0ee396f376d18b2706ab5464ba3106e983a",
   "prazo_no_edital": "2026-12-19",
-  "segundos": 5.3
+  "segundos": 9.7
  },
  "capes-d33695100791": {
   "arquivo": "capes-d33695100791.md",
@@ -1287,13 +1289,15 @@
  },
  "finep-1060260": {
   "arquivo": "finep-1060260.md",
-  "convertido_em": "2026-11-24T20:48:00+00:00",
-  "paginas": 30,
+  "conversor": "docling",
+  "convertido_em": "2026-12-10T03:36:43+00:00",
+  "formato": "pdf",
+  "paginas": 29,
   "paginas_com_ocr": 0,
-  "pdf_oficial": "https://www.finep.gov.br/documents/20120/758476/Edital+da+CHAMADA+P%C3%9ABLICA+COOPERAMAIS_ICT.pdf/d73f2a2c-61b9-b0c0-9b3c-81a1eaad6e18?version=1.0&t=1790109255234&download=true&objectDefinitionExternalReferenceCode=5c06f88d-cc8a-003f-94e4-d9ed8cb642f3&objectEntryExternalReferenceCode=eed0d334-6cec-919b-0244-3e7a7f582fbc",
-  "pdf_sha256": "e391a97a2be571abefca5c72bd33f1ea89009c5f295822892205a70f1c55aa84",
-  "prazo_no_edital": "2026-12-08",
-  "segundos": 75.8
+  "pdf_oficial": "https://www.finep.gov.br/documents/20120/758476/Edital+da+CHAMADA+P%C3%9ABLICA+COOPERAMAIS_ICT+%283a.+Rerratifica%C3%A7%C3%A3o%29.pdf/6e8932f4-1dd1-c8ac-923b-acf4a8bd8030?version=1.0&t=1796848115879&download=true&objectDefinitionExternalReferenceCode=5c06f88d-cc8a-003f-94e4-d9ed8cb642f3&objectEntryExternalReferenceCode=210abaf6-4a7f-ff17-465b-95f6d4fd2f3e",
+  "pdf_sha256": "9043f5f1f2acb40b258dfe59ea587c5af051eb07f8f2da01e770c1dc463c697c",
+  "prazo_no_edital": "2026-12-11",
+  "segundos": 56.2
  },
  "finep-1060720": {
   "arquivo": "finep-1060720.md",
