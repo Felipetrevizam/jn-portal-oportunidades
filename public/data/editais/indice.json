@@ -592,14 +592,14 @@
  "fapemig-19-2026": {
   "arquivo": "fapemig-19-2026.md",
   "conversor": "docling",
-  "convertido_em": "2026-12-04T21:18:45+00:00",
+  "convertido_em": "2026-12-11T06:16:15+00:00",
   "formato": "pdf",
-  "paginas": 5,
+  "paginas": 46,
   "paginas_com_ocr": 0,
-  "pdf_oficial": "https://api.site.fapemig.br/wp-content/uploads/Ato-de-Retificacao-no-1.pdf",
-  "pdf_sha256": "2212a556b4f0e4b804023c8ae67613442990cb10f8fc7cd01eebb67647881fa4",
-  "prazo_no_edital": "2029-06-26",
-  "segundos": 19.1
+  "pdf_oficial": "https://api.site.fapemig.br/wp-content/uploads/Chamada-019-2026-Minas-para-o-Mundo-versao-retificada-5.pdf",
+  "pdf_sha256": "447f49d1bb908129fcaf7a9165b6ea5263eff7666326906e46ef9acfec6c3485",
+  "prazo_no_edital": "2027-02-12",
+  "segundos": 174.6
  },
  "fapemig-20-2024": {
   "arquivo": "fapemig-20-2024.md",
@@ -1424,6 +1424,18 @@
   "pdf_sha256": "d63848af2e54f04a39044e08e09a2dbe1aa2b673ffb30524fdf89dd3fe766222",
   "prazo_no_edital": "2026-09-25",
   "segundos": 253.5
+ },
+ "fundect-aa6f65e0540c": {
+  "arquivo": "fundect-aa6f65e0540c.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-11T06:27:38+00:00",
+  "formato": "pdf",
+  "paginas": 12,
+  "paginas_com_ocr": 12,
+  "pdf_oficial": "https://www.fundect.ms.gov.br/wp-content/uploads/2026/07/Chamada-Fundect-n.-132026-PICTEC-6.pdf",
+  "pdf_sha256": "d63848af2e54f04a39044e08e09a2dbe1aa2b673ffb30524fdf89dd3fe766222",
+  "prazo_no_edital": "2026-09-25",
+  "segundos": 251.0
  },
  "fundect-c288f1740742": {
   "arquivo": "fundect-c288f1740742.md",
