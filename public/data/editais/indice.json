@@ -39,6 +39,18 @@
   "prazo_no_edital": null,
   "segundos": 53.0
  },
+ "bnb-fundeci-cd77095e8f00": {
+  "arquivo": "bnb-fundeci-cd77095e8f00.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-12T06:16:53+00:00",
+  "formato": "pdf",
+  "paginas": 52,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://www.bnb.gov.br/documents/45887/10820144/Edital+FUNDECI+01_2026_Bioeconomia+e+Recursos+Naturais.pdf/2e7be3d1-bfce-fb48-8b86-fd5c74bd75fc?t=1796920542589",
+  "pdf_sha256": "a6e0393cab4f3cbe98722d078c7c8deee3b25214252e6643db730f4a0ad1814e",
+  "prazo_no_edital": null,
+  "segundos": 149.0
+ },
  "brde-fundo-verde-5b7441dae0db": {
   "arquivo": "brde-fundo-verde-5b7441dae0db.md",
   "conversor": "docling",
@@ -345,6 +357,30 @@
   "prazo_no_edital": "2027-03-19",
   "segundos": 26.9
  },
+ "embrapii-29963": {
+  "arquivo": "embrapii-29963.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-12T06:17:46+00:00",
+  "formato": "pdf",
+  "paginas": 30,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://storage.googleapis.com/uploads-site-embrapii/2026/12/67ade353-chamada-centro-competencia-01_2026-minerais-criticos-rev0.pdf",
+  "pdf_sha256": "6b3a7c027afaf7da4e6b39e4e600fc7996ab118579f35a6cb71e2c0c16cb4875",
+  "prazo_no_edital": "2027-05-26",
+  "segundos": 47.8
+ },
+ "embrapii-29975": {
+  "arquivo": "embrapii-29975.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-12T06:14:16+00:00",
+  "formato": "pdf",
+  "paginas": 31,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://storage.googleapis.com/uploads-site-embrapii/2026/12/88aee682-chamada-centro-competencia-02_2026-inteligencia-artificial-v.0.pdf",
+  "pdf_sha256": "ea2b82faba4058d95722f7a848bdedc523bc4b67af9f54a5e7a21b7be34fe3eb",
+  "prazo_no_edital": "2027-05-14",
+  "segundos": 51.5
+ },
  "fapac-1-2026": {
   "arquivo": "fapac-1-2026.md",
   "convertido_em": "2026-11-25T01:24:44+00:00",
@@ -592,14 +628,14 @@
  "fapemig-19-2026": {
   "arquivo": "fapemig-19-2026.md",
   "conversor": "docling",
-  "convertido_em": "2026-12-11T06:16:15+00:00",
+  "convertido_em": "2026-12-12T06:12:25+00:00",
   "formato": "pdf",
   "paginas": 46,
   "paginas_com_ocr": 0,
-  "pdf_oficial": "https://api.site.fapemig.br/wp-content/uploads/Chamada-019-2026-Minas-para-o-Mundo-versao-retificada-5.pdf",
-  "pdf_sha256": "447f49d1bb908129fcaf7a9165b6ea5263eff7666326906e46ef9acfec6c3485",
+  "pdf_oficial": "https://api.site.fapemig.br/wp-content/uploads/2026-11-13__198__13037__chamada-fapemig-19-2026-minas-para-o-mundo-texto-completo__fsYlG2W2.pdf",
+  "pdf_sha256": "d11fd5af47d980cea89ce6950c82816b1a4a69bb04f8bb330dc18f9907e964c3",
   "prazo_no_edital": "2027-02-12",
-  "segundos": 174.6
+  "segundos": 174.8
  },
  "fapemig-20-2024": {
   "arquivo": "fapemig-20-2024.md",
@@ -1916,5 +1952,17 @@
   "pdf_sha256": "6f9b512940fd5b2f910c4091d8149f98bc23ee017bec2f56e208cba7d0a25ee3",
   "prazo_no_edital": "2027-01-20",
   "segundos": 0.0
+ },
+ "serrapilheira-c931fe51e0c6": {
+  "arquivo": "serrapilheira-c931fe51e0c6.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-12T06:18:23+00:00",
+  "formato": "pdf",
+  "paginas": 1,
+  "paginas_com_ocr": 1,
+  "pdf_oficial": "https://serrapilheira.org/wp-content/uploads/2026/09/Risco-Serrapilheira.pdf",
+  "pdf_sha256": "88fc06b16b36700c18fc56fe53c4e4b450aba7064e6f8b2b749ed9608e547cf9",
+  "prazo_no_edital": null,
+  "segundos": 34.1
  }
 }
