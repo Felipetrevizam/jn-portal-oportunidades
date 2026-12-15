@@ -209,6 +209,18 @@
   "prazo_no_edital": "2026-11-26",
   "segundos": 5.2
  },
+ "cnpq-22-2026": {
+  "arquivo": "cnpq-22-2026.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-15T10:25:29+00:00",
+  "formato": "pdf",
+  "paginas": 27,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-22-2026/Chamada_22_2026_e_Anexo_com_Linhas_Tematicas.pdf",
+  "pdf_sha256": "e3b65761839707c1c2857309bb2d9471ca4355251480eaf1f0125f9d91d7f951",
+  "prazo_no_edital": "2027-02-26",
+  "segundos": 42.8
+ },
  "cnpq-23-2026": {
   "arquivo": "cnpq-23-2026.md",
   "convertido_em": "2026-11-24T22:50:28+00:00",
@@ -1548,24 +1560,24 @@
  "ics-3886923a55d8": {
   "arquivo": "ics-3886923a55d8.md",
   "conversor": "html",
-  "convertido_em": "2026-12-02T11:33:20+00:00",
+  "convertido_em": "2026-12-15T10:37:01+00:00",
   "formato": "html",
   "paginas": 0,
   "paginas_com_ocr": 0,
   "pdf_oficial": "https://climaesociedade.org/veja-a-lista-de-selecionados-na-primeira-fase-do-edital-clima-na-economia/",
-  "pdf_sha256": "0cb090477abb426f841cc8537e35fe4558bd5698d147a845bc8007db92951b1e",
+  "pdf_sha256": "f24ce8e8ff0ca65a59aa1003162307af8602cfda613924815706b7d091878d80",
   "prazo_no_edital": null,
   "segundos": 0.0
  },
  "ics-572d76384aea": {
   "arquivo": "ics-572d76384aea.md",
   "conversor": "html",
-  "convertido_em": "2026-12-02T11:33:22+00:00",
+  "convertido_em": "2026-12-15T10:37:04+00:00",
   "formato": "html",
   "paginas": 0,
   "paginas_com_ocr": 0,
   "pdf_oficial": "https://climaesociedade.org/conheca-os-projetos-aprovados-no-edital-sobre-transicao-energetica-e-industrial-verde-e-justa/",
-  "pdf_sha256": "55a11c33a2ec2245b04727b1916172f4e9eb9155076186e6736dbbf75ca80d44",
+  "pdf_sha256": "e924e485a67f53bcbd2516ac85d3daba7104b5b30fcf29ad48e408da26346aeb",
   "prazo_no_edital": null,
   "segundos": 0.0
  },
