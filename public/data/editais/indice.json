@@ -133,6 +133,18 @@
   "prazo_no_edital": null,
   "segundos": 7.9
  },
+ "capes-449442d66e87": {
+  "arquivo": "capes-449442d66e87.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-16T06:15:12+00:00",
+  "formato": "pdf",
+  "paginas": 19,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2945980_sei_2945324_edital_29_2026.pdf/@@display-file/file",
+  "pdf_sha256": "feeb74a6f20a1a8871e496813a66dbf63991ed84ee53505b0228f07501f34366",
+  "prazo_no_edital": "2029-02-19",
+  "segundos": 30.3
+ },
  "capes-561fb277d818": {
   "arquivo": "capes-561fb277d818.md",
   "convertido_em": "2026-11-24T22:38:50+00:00",
@@ -208,6 +220,18 @@
   "pdf_sha256": "832aa16a19866312a8bc0397d54c3403ed20236f9cfa7bd46ff667a0dd9510cc",
   "prazo_no_edital": "2026-11-26",
   "segundos": 5.2
+ },
+ "capes-ff61e3bcddfa": {
+  "arquivo": "capes-ff61e3bcddfa.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-16T06:14:24+00:00",
+  "formato": "pdf",
+  "paginas": 13,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2945965_sei_2943660_edital_28_2026.pdf/@@display-file/file",
+  "pdf_sha256": "3fffe2a7fe0a6356f88237b09c514ce357dff913e789ec0e7371dbadeb35417d",
+  "prazo_no_edital": "2027-03-29",
+  "segundos": 26.4
  },
  "cnpq-22-2026": {
   "arquivo": "cnpq-22-2026.md",
@@ -334,6 +358,18 @@
   "pdf_sha256": "095ffc814e34c218108c977e2b4a77aecdc21b1cf9671d9e6125d405187d2189",
   "prazo_no_edital": "2027-02-12",
   "segundos": 204.8
+ },
+ "confap-57b29e144188": {
+  "arquivo": "confap-57b29e144188.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-16T06:14:36+00:00",
+  "formato": "pdf",
+  "paginas": 5,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://news.confap.org.br/wp-content/uploads/2026/12/Chamada-Marie-Sklodowska-Curie-Intercambio-de-Pessoal-2027-Portugues.pdf",
+  "pdf_sha256": "894267483e4d98e03a5b9851bc4d64f0d14b444d83771b4675f5583d4e8548ca",
+  "prazo_no_edital": "2027-04-13",
+  "segundos": 5.8
  },
  "embrapii-29541": {
   "arquivo": "embrapii-29541.md",
@@ -928,12 +964,12 @@
  "fapesp-17648934f35f": {
   "arquivo": "fapesp-17648934f35f.md",
   "conversor": "html",
-  "convertido_em": "2026-12-02T11:19:30+00:00",
+  "convertido_em": "2026-12-16T06:18:53+00:00",
   "formato": "html",
   "paginas": 0,
   "paginas_com_ocr": 0,
   "pdf_oficial": "https://fapesp.br/17293/submissoes-fapespnsf-national-science-foundation-estados-unidos",
-  "pdf_sha256": "88a6df37e8d9be3b643e947ad24a51966bcce0ccf28d29b6b4928c5d68c39761",
+  "pdf_sha256": "11d8a6976ff142fe99b0ad7f54eb110c1fa1c6acf3181ef2e35ac8e90f8c50b5",
   "prazo_no_edital": null,
   "segundos": 0.0
  },
@@ -1461,6 +1497,18 @@
   "prazo_no_edital": "2027-02-15",
   "segundos": 30.9
  },
+ "fundect-893bc0ee4b4a": {
+  "arquivo": "fundect-893bc0ee4b4a.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-16T06:27:58+00:00",
+  "formato": "pdf",
+  "paginas": 12,
+  "paginas_com_ocr": 12,
+  "pdf_oficial": "https://www.fundect.ms.gov.br/wp-content/uploads/2026/07/Chamada-Fundect-n.-132026-PICTEC-6.pdf",
+  "pdf_sha256": "d63848af2e54f04a39044e08e09a2dbe1aa2b673ffb30524fdf89dd3fe766222",
+  "prazo_no_edital": "2026-09-25",
+  "segundos": 377.3
+ },
  "fundect-9034acc6e349": {
   "arquivo": "fundect-9034acc6e349.md",
   "conversor": "docling",
@@ -1560,24 +1608,24 @@
  "ics-3886923a55d8": {
   "arquivo": "ics-3886923a55d8.md",
   "conversor": "html",
-  "convertido_em": "2026-12-15T10:37:01+00:00",
+  "convertido_em": "2026-12-16T06:28:10+00:00",
   "formato": "html",
   "paginas": 0,
   "paginas_com_ocr": 0,
   "pdf_oficial": "https://climaesociedade.org/veja-a-lista-de-selecionados-na-primeira-fase-do-edital-clima-na-economia/",
-  "pdf_sha256": "f24ce8e8ff0ca65a59aa1003162307af8602cfda613924815706b7d091878d80",
+  "pdf_sha256": "53856e8d13afedff99759acddf7c905bc3d06e07afa383cb91125443f285a84a",
   "prazo_no_edital": null,
   "segundos": 0.0
  },
  "ics-572d76384aea": {
   "arquivo": "ics-572d76384aea.md",
   "conversor": "html",
-  "convertido_em": "2026-12-15T10:37:04+00:00",
+  "convertido_em": "2026-12-16T06:28:11+00:00",
   "formato": "html",
   "paginas": 0,
   "paginas_com_ocr": 0,
   "pdf_oficial": "https://climaesociedade.org/conheca-os-projetos-aprovados-no-edital-sobre-transicao-energetica-e-industrial-verde-e-justa/",
-  "pdf_sha256": "e924e485a67f53bcbd2516ac85d3daba7104b5b30fcf29ad48e408da26346aeb",
+  "pdf_sha256": "08d5e803af1f96c27288ae6b73116518c3f841dc41c7d47586d38edb00dae995",
   "prazo_no_edital": null,
   "segundos": 0.0
  },
