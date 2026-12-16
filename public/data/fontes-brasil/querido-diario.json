@@ -4,24 +4,24 @@
     "name": "Querido Diário · Diários oficiais municipais (inovação)",
     "url": "https://queridodiario.ok.org.br/"
   },
-  "checked_at": "2026-12-15T08:35:14+00:00",
+  "checked_at": "2026-12-16T08:32:39+00:00",
   "status": "healthy",
   "error": null,
   "opportunities": [
     {
-      "id": "querido-diario-34b1e5b92d09",
+      "id": "querido-diario-d89ec5a6aa7b",
       "source": {
         "id": "querido-diario",
         "name": "Querido Diário · Diários oficiais municipais (inovação)",
         "official": true,
-        "url": "https://data.queridodiario.ok.org.br/2904506/2026-12-08/40abfc0bce620dcd7a93de8e6e28d832cfb7bb24.pdf",
-        "checked_at": "2026-12-15T08:35:14+00:00",
+        "url": "https://data.queridodiario.ok.org.br/2917607/2026-12-15/1416febba4f8339c8eaf31fc7a5d5893d24600fd.pdf",
+        "checked_at": "2026-12-16T08:32:39+00:00",
         "stale": false
       },
       "external_id": null,
-      "title": "Brotas de Macaúbas/BA – disseminar e premiar experiências bem-sucedidas desenvolvidas nas unidades escolares da rede pública municipal, estimulando o desenvolvimento de práticas de ens",
-      "description": "disseminar e premiar experiências bem-sucedidas desenvolvidas nas unidades escolares da rede pública municipal, estimulando o desenvolvimento de práticas de ensino e aprendizagem que promovam uma cultura de avanço e inovação na educação de Brotas de Macaúbas. 3.3. Conforme estabelecido no Edital SME nº 01/2026, a iniciativa também busca apoiar experiências pedagógicas inovadoras que contemplem a diversidade cultural e a inclusão educacional; estimular a gestão democrática nas unidades escolares, com foco na melhoria dos resultados das aprendizagens; fortalecer o envolvimento",
-      "funder": "Prefeitura de Brotas de Macaúbas",
+      "title": "Jaguaquara/BA – br/diario-oficial __________________________________________________________________________ Praça J. J. Seabra, n. º 172 – 1.º Andar – Centro – CEP: 45345-000",
+      "description": "br/diario-oficial __________________________________________________________________________ Praça J. J. Seabra, n. º 172 – 1.º Andar – Centro – CEP: 45345-000 Fone: (73) 3534-9550 www.jaguaquara.ba.gov.br Página 1 de 1 PROCESSO ADMINISTRATIVO N° 094/2026 CHAMADA PÚBLICA PARA CREDENCIAMENTO Nº 007/2026 - INEXIGIBILIDADE Nº 039/2026 OBJETO: Chamamento Público para credenciamento de microempresas, empresas de pequeno porte e microempreendedores individuais para prestação de serviços de locação de veículos, com disponibilização de motorista, para atender as necessidades",
+      "funder": "Prefeitura de Jaguaquara",
       "instrument": {
         "type": "outros",
         "repayable": false
@@ -29,7 +29,7 @@
       "channel": "chamada_publica",
       "status": "unknown",
       "dates": {
-        "published": "2026-12-08",
+        "published": "2026-12-15",
         "deadline": null
       },
       "eligibility": {
@@ -43,8 +43,7 @@
         ]
       },
       "themes": [
-        "cultura",
-        "educacao"
+        "empreendedorismo"
       ],
       "funding": {
         "program_budget": null
@@ -52,8 +51,64 @@
       "documents": [
         {
           "title": "Diário oficial (texto)",
-          "url": "https://data.queridodiario.ok.org.br/2904506/2026-12-08/40abfc0bce620dcd7a93de8e6e28d832cfb7bb24.txt",
-          "published": "2026-12-08"
+          "url": "https://data.queridodiario.ok.org.br/2917607/2026-12-15/1416febba4f8339c8eaf31fc7a5d5893d24600fd.txt",
+          "published": "2026-12-15"
+        }
+      ],
+      "changes": [],
+      "change_status": "baseline",
+      "matching": {
+        "eligible": false,
+        "ponte_score": 0,
+        "portfolio_tags": [],
+        "matches": []
+      }
+    },
+    {
+      "id": "querido-diario-d89ec5a6aa7b",
+      "source": {
+        "id": "querido-diario",
+        "name": "Querido Diário · Diários oficiais municipais (inovação)",
+        "official": true,
+        "url": "https://data.queridodiario.ok.org.br/2917607/2026-12-15/1416febba4f8339c8eaf31fc7a5d5893d24600fd.pdf",
+        "checked_at": "2026-12-16T08:32:39+00:00",
+        "stale": false
+      },
+      "external_id": null,
+      "title": "Jaguaquara/BA – __________________________________________________________________________ Praça J. J. Seabra, n.º 172 – 1.º Andar – Centro – CEP: 45345-000 Fone: (73) 3534-955",
+      "description": "__________________________________________________________________________ Praça J. J. Seabra, n.º 172 – 1.º Andar – Centro – CEP: 45345-000 Fone: (73) 3534-9550 www.jaguaquara.ba.gov.br Página 1 de 1 RESULTADO DO CREDENCIAMENTO Nº 007/2026 PROCESSO ADMINISTRATIVO N° 094/2026 CHAMADA PÚBLICA PARA CREDENCIAMENTO Nº 007/2026 INEXIGIBILIDADE Nº 035/2026 OBJETO: Chamamento Público para credenciamento de microempresas, empresas de pequeno porte e microempreendedores individuais para prestação de serviços de locação de veículos, com disponibilização de motorista, para atender as",
+      "funder": "Prefeitura de Jaguaquara",
+      "instrument": {
+        "type": "outros",
+        "repayable": false
+      },
+      "channel": "chamada_publica",
+      "status": "unknown",
+      "dates": {
+        "published": "2026-12-15",
+        "deadline": null
+      },
+      "eligibility": {
+        "organization_types": [
+          "startup",
+          "empresa",
+          "pessoa_fisica"
+        ],
+        "geography": [
+          "BA"
+        ]
+      },
+      "themes": [
+        "empreendedorismo"
+      ],
+      "funding": {
+        "program_budget": null
+      },
+      "documents": [
+        {
+          "title": "Diário oficial (texto)",
+          "url": "https://data.queridodiario.ok.org.br/2917607/2026-12-15/1416febba4f8339c8eaf31fc7a5d5893d24600fd.txt",
+          "published": "2026-12-15"
         }
       ],
       "changes": [],
@@ -72,7 +127,7 @@
         "name": "Querido Diário · Diários oficiais municipais (inovação)",
         "official": true,
         "url": "https://data.queridodiario.ok.org.br/4106902/2026-12-14/5f11320fe4b1e75c185b93e6a1ca070199357db9.pdf",
-        "checked_at": "2026-12-15T08:35:14+00:00",
+        "checked_at": "2026-12-16T08:32:39+00:00",
         "stale": false
       },
       "external_id": null,
@@ -128,7 +183,7 @@
         "name": "Querido Diário · Diários oficiais municipais (inovação)",
         "official": true,
         "url": "https://data.queridodiario.ok.org.br/4106902/2026-12-14/5f11320fe4b1e75c185b93e6a1ca070199357db9.pdf",
-        "checked_at": "2026-12-15T08:35:14+00:00",
+        "checked_at": "2026-12-16T08:32:39+00:00",
         "stale": false
       },
       "external_id": null,
@@ -182,7 +237,7 @@
         "name": "Querido Diário · Diários oficiais municipais (inovação)",
         "official": true,
         "url": "https://data.queridodiario.ok.org.br/3548500/2026-12-11/6950018a1d26a6bbe26e2491eb9e235ce277e38f.pdf",
-        "checked_at": "2026-12-15T08:35:14+00:00",
+        "checked_at": "2026-12-16T08:32:39+00:00",
         "stale": false
       },
       "external_id": null,
@@ -236,7 +291,7 @@
         "name": "Querido Diário · Diários oficiais municipais (inovação)",
         "official": true,
         "url": "https://data.queridodiario.ok.org.br/4106902/2026-12-14/5f11320fe4b1e75c185b93e6a1ca070199357db9.pdf",
-        "checked_at": "2026-12-15T08:35:14+00:00",
+        "checked_at": "2026-12-16T08:32:39+00:00",
         "stale": false
       },
       "external_id": null,
@@ -292,7 +347,7 @@
         "name": "Querido Diário · Diários oficiais municipais (inovação)",
         "official": true,
         "url": "https://data.queridodiario.ok.org.br/4106902/2026-12-14/5f11320fe4b1e75c185b93e6a1ca070199357db9.pdf",
-        "checked_at": "2026-12-15T08:35:14+00:00",
+        "checked_at": "2026-12-16T08:32:39+00:00",
         "stale": false
       },
       "external_id": null,
@@ -346,7 +401,7 @@
         "name": "Querido Diário · Diários oficiais municipais (inovação)",
         "official": true,
         "url": "https://data.queridodiario.ok.org.br/3548500/2026-12-11/6950018a1d26a6bbe26e2491eb9e235ce277e38f.pdf",
-        "checked_at": "2026-12-15T08:35:14+00:00",
+        "checked_at": "2026-12-16T08:32:39+00:00",
         "stale": false
       },
       "external_id": null,
@@ -400,7 +455,7 @@
         "name": "Querido Diário · Diários oficiais municipais (inovação)",
         "official": true,
         "url": "https://data.queridodiario.ok.org.br/3548500/2026-12-11/6950018a1d26a6bbe26e2491eb9e235ce277e38f.pdf",
-        "checked_at": "2026-12-15T08:35:14+00:00",
+        "checked_at": "2026-12-16T08:32:39+00:00",
         "stale": false
       },
       "external_id": null,
@@ -454,7 +509,7 @@
         "name": "Querido Diário · Diários oficiais municipais (inovação)",
         "official": true,
         "url": "https://data.queridodiario.ok.org.br/3525300/2026-12-11/72245b1356312687ac19da059dd41e224325b3de.pdf",
-        "checked_at": "2026-12-15T08:35:14+00:00",
+        "checked_at": "2026-12-16T08:32:39+00:00",
         "stale": false
       },
       "external_id": null,
@@ -493,6 +548,118 @@
           "title": "Diário oficial (texto)",
           "url": "https://data.queridodiario.ok.org.br/3525300/2026-12-11/72245b1356312687ac19da059dd41e224325b3de.txt",
           "published": "2026-12-11"
+        }
+      ],
+      "changes": [],
+      "change_status": "baseline",
+      "matching": {
+        "eligible": false,
+        "ponte_score": 0,
+        "portfolio_tags": [],
+        "matches": []
+      }
+    },
+    {
+      "id": "querido-diario-d89ec5a6aa7b",
+      "source": {
+        "id": "querido-diario",
+        "name": "Querido Diário · Diários oficiais municipais (inovação)",
+        "official": true,
+        "url": "https://data.queridodiario.ok.org.br/2917607/2026-12-15/1416febba4f8339c8eaf31fc7a5d5893d24600fd.pdf",
+        "checked_at": "2026-12-16T08:32:39+00:00",
+        "stale": false
+      },
+      "external_id": null,
+      "title": "Jaguaquara/BA – _____________ Praça J. J. Seabra, n. º 172 – 1.º Andar – Centro – CEP: 45345-000 Fone: (73) 3534-9550 www.jaguaquara.ba.gov.br Página 1 de 1 PROCESSO ADMINISTRA",
+      "description": "_____________ Praça J. J. Seabra, n. º 172 – 1.º Andar – Centro – CEP: 45345-000 Fone: (73) 3534-9550 www.jaguaquara.ba.gov.br Página 1 de 1 PROCESSO ADMINISTRATIVO N° 094/2026 CHAMADA PÚBLICA PARA CREDENCIAMENTO Nº 007/2026 - INEXIGIBILIDADE Nº 039/2026 OBJETO: Chamamento Público para credenciamento de microempresas, empresas de pequeno porte e microempreendedores individuais para prestação de serviços de locação de veículos, com disponibilização de motorista, para atender as necessidades das diversas secretarias do município de Jaguaquara, Bahia, em conformidade",
+      "funder": "Prefeitura de Jaguaquara",
+      "instrument": {
+        "type": "outros",
+        "repayable": false
+      },
+      "channel": "chamada_publica",
+      "status": "unknown",
+      "dates": {
+        "published": "2026-12-15",
+        "deadline": null
+      },
+      "eligibility": {
+        "organization_types": [
+          "startup",
+          "empresa",
+          "pessoa_fisica"
+        ],
+        "geography": [
+          "BA"
+        ]
+      },
+      "themes": [
+        "empreendedorismo"
+      ],
+      "funding": {
+        "program_budget": null
+      },
+      "documents": [
+        {
+          "title": "Diário oficial (texto)",
+          "url": "https://data.queridodiario.ok.org.br/2917607/2026-12-15/1416febba4f8339c8eaf31fc7a5d5893d24600fd.txt",
+          "published": "2026-12-15"
+        }
+      ],
+      "changes": [],
+      "change_status": "baseline",
+      "matching": {
+        "eligible": false,
+        "ponte_score": 0,
+        "portfolio_tags": [],
+        "matches": []
+      }
+    },
+    {
+      "id": "querido-diario-d89ec5a6aa7b",
+      "source": {
+        "id": "querido-diario",
+        "name": "Querido Diário · Diários oficiais municipais (inovação)",
+        "official": true,
+        "url": "https://data.queridodiario.ok.org.br/2917607/2026-12-15/1416febba4f8339c8eaf31fc7a5d5893d24600fd.pdf",
+        "checked_at": "2026-12-16T08:32:39+00:00",
+        "stale": false
+      },
+      "external_id": null,
+      "title": "Jaguaquara/BA – n.º 172 – 1.º Andar – Centro – CEP: 45345-000 Fone: (73) 3534-9550 www.jaguaquara.ba.gov.br Página 1 de 1 RESULTADO DO CREDENCIAMENTO Nº 007/2026 PROCESSO ADMIN",
+      "description": "n.º 172 – 1.º Andar – Centro – CEP: 45345-000 Fone: (73) 3534-9550 www.jaguaquara.ba.gov.br Página 1 de 1 RESULTADO DO CREDENCIAMENTO Nº 007/2026 PROCESSO ADMINISTRATIVO N° 094/2026 CHAMADA PÚBLICA PARA CREDENCIAMENTO Nº 007/2026 INEXIGIBILIDADE Nº 035/2026 OBJETO: Chamamento Público para credenciamento de microempresas, empresas de pequeno porte e microempreendedores individuais para prestação de serviços de locação de veículos, com disponibilização de motorista, para atender as necessidades das diversas secretarias do município de Jaguaquara, Bahia. A Prefeitura",
+      "funder": "Prefeitura de Jaguaquara",
+      "instrument": {
+        "type": "outros",
+        "repayable": false
+      },
+      "channel": "chamada_publica",
+      "status": "unknown",
+      "dates": {
+        "published": "2026-12-15",
+        "deadline": null
+      },
+      "eligibility": {
+        "organization_types": [
+          "startup",
+          "empresa",
+          "pessoa_fisica"
+        ],
+        "geography": [
+          "BA"
+        ]
+      },
+      "themes": [
+        "empreendedorismo"
+      ],
+      "funding": {
+        "program_budget": null
+      },
+      "documents": [
+        {
+          "title": "Diário oficial (texto)",
+          "url": "https://data.queridodiario.ok.org.br/2917607/2026-12-15/1416febba4f8339c8eaf31fc7a5d5893d24600fd.txt",
+          "published": "2026-12-15"
         }
       ],
       "changes": [],
