@@ -3,11 +3,11 @@ id: "embrapii-29645"
 titulo: "Chamada Interna nº 03 para Projetos de Alto Impacto em Descarbonização e Circularidade nos Setores de Aço e Cimento – GIZ/IKI"
 fonte: "embrapii"
 pagina_oficial: "https://embrapii.org.br/chamadas-publicas/chamada-interna-no-03-para-projetos-de-alto-impacto-em-descarbonizacao-do-setor-de-aco-e-cimento-giz/"
-pdf_oficial: "https://storage.googleapis.com/uploads-site-embrapii/2026/11/df833c6c-chamada-interna-03-2026-induz-rev.01.pdf"
-pdf_sha256: "3c705fa797eeae78f9dab99a3d4bcbea2b55c82e827dc99fa0e2d420d7c4ae35"
+pdf_oficial: "https://storage.googleapis.com/uploads-site-embrapii/2026/12/3549cc2c-2026.12.16-chamada-interna-03-2026-v-1.1.pdf"
+pdf_sha256: "870f4ed9a42598cecda2dd1590f93a49ad39f82b51d2d48b76b6eac300ba6c47"
 paginas: 86
 paginas_com_ocr: 0
-convertido_em: "2026-12-01T03:02:11+00:00"
+convertido_em: "2026-12-16T21:33:42+00:00"
 conversor: "docling"
 ---
 <!-- image -->
@@ -24,11 +24,13 @@ conversor: "docling"
 
 Chamada Interna 03/2026 para a seleção de Projetos de Alto Impacto para descarbonização e aumento da circularidade nos setores de cimento e aço
 
+Versão 1.1
+
+<!-- image -->
+
+<!-- image -->
+
 1
-
-<!-- image -->
-
-<!-- image -->
 
 <!-- image -->
 
@@ -38,35 +40,35 @@ Chamada Interna 03/2026 para a seleção de Projetos de Alto Impacto para descar
 
 | Sumário ................................................................................................................................ 1                                                                 | Sumário ................................................................................................................................ 1                                                                 | Sumário ................................................................................................................................ 1   |
 |------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------|
-| 1.                                                                                                                                                                                                         | Parceria entre Embrapii e IKI                                                                                                                                                                              | ........................................................................................ 3                                                   |
-| 2.                                                                                                                                                                                                         | Objetivo                                                                                                                                                                                                   | ......................................................................................................................... 4                  |
-| 3.                                                                                                                                                                                                         | Elegibilidade para a submissão das propostas                                                                                                                                                               | .............................................................. 5                                                                             |
-| 4.                                                                                                                                                                                                         | Formalização da participação - Termo de Adesão ........................................................                                                                                                    | 6                                                                                                                                            |
-| 5.                                                                                                                                                                                                         | Modelo de financiamento                                                                                                                                                                                    | .............................................................................................. 7                                             |
-| 6.                                                                                                                                                                                                         | Atividades não apoiáveis                                                                                                                                                                                   | ............................................................................................. 10                                             |
-| 7.                                                                                                                                                                                                         | Quantidade e duração dos projetos .............................................................................                                                                                            | 11                                                                                                                                           |
-| 8.                                                                                                                                                                                                         | Critérios de elegibilidade dos projetos .........................................................................                                                                                          | 11                                                                                                                                           |
-| 9.                                                                                                                                                                                                         | Características dos projetos de Alto Impacto ...............................................................                                                                                               | 12                                                                                                                                           |
-| 10.                                                                                                                                                                                                        | Entregáveis do projeto .............................................................................................                                                                                       | 12                                                                                                                                           |
-| 11.                                                                                                                                                                                                        | Salvaguardas socioambientais ................................................................................                                                                                              | 15                                                                                                                                           |
-| 12.                                                                                                                                                                                                        | Itens financiáveis .....................................................................................................                                                                                   | 16                                                                                                                                           |
-| 13.                                                                                                                                                                                                        | Gestão financeira e prestação de contas .................................................................                                                                                                  | 17                                                                                                                                           |
-| 14.                                                                                                                                                                                                        | Avaliação das propostas                                                                                                                                                                                    | ......................................................................................... 18                                                 |
-| 14.1. Etapas do processo de avaliação das propostas .................................................                                                                                                      | 14.1. Etapas do processo de avaliação das propostas .................................................                                                                                                      | 18                                                                                                                                           |
-| 14.2. Critérios para a avaliação de mérito ....................................................................                                                                                            | 14.2. Critérios para a avaliação de mérito ....................................................................                                                                                            | 19                                                                                                                                           |
-| 14.3. Avaliação Final e Fator de Plausibilidade ............................................................                                                                                               | 14.3. Avaliação Final e Fator de Plausibilidade ............................................................                                                                                               | 23                                                                                                                                           |
-| 14.4. Submissão das propostas da segunda etapa, apresentação online e conclusão da avaliação ...................................................................................................           | 14.4. Submissão das propostas da segunda etapa, apresentação online e conclusão da avaliação ...................................................................................................           | 25                                                                                                                                           |
-| 14.5. Recursos .............................................................................................................                                                                               | 14.5. Recursos .............................................................................................................                                                                               | 26                                                                                                                                           |
-| 15.                                                                                                                                                                                                        | Cronograma ............................................................................................................                                                                                    | 27                                                                                                                                           |
-| 16.                                                                                                                                                                                                        | Acompanhamento técnico                                                                                                                                                                                     | ....................................................................................... 28                                                   |
-| 17.                                                                                                                                                                                                        | Ativos de propriedade intelectual e direitos de uso ..................................................                                                                                                     | 30                                                                                                                                           |
-| 18.                                                                                                                                                                                                        | Confidencialidade e divulgação de resultados .........................................................                                                                                                     | 30                                                                                                                                           |
-| 19.                                                                                                                                                                                                        | Submissão das propostas .......................................................................................                                                                                            | 31                                                                                                                                           |
-| 20.                                                                                                                                                                                                        | Observações ...........................................................................................................                                                                                    | 34                                                                                                                                           |
-| ANEXO 1 - Requisitos técnicos da proposta .......................................................................                                                                                          | ANEXO 1 - Requisitos técnicos da proposta .......................................................................                                                                                          | 35                                                                                                                                           |
-| ANEXO 2 - Lista não exaustiva de tecnologias de referência para a descarbonização para os setores de aço e cimento ....................................................................................... | ANEXO 2 - Lista não exaustiva de tecnologias de referência para a descarbonização para os setores de aço e cimento ....................................................................................... | 41                                                                                                                                           |
-| ANEXO 3 - Formulário de candidatura ................................................................................                                                                                       | ANEXO 3 - Formulário de candidatura ................................................................................                                                                                       | 47                                                                                                                                           |
-| ANEXO 4 - Roteiro para preenchimento da proposta                                                                                                                                                           | ANEXO 4 - Roteiro para preenchimento da proposta                                                                                                                                                           | .......................................................... 61                                                                                |
+| 1.                                                                                                                                                                                                         | Parceria entre Embrapii e IKI                                                                                                                                                                              | ........................................................................................ 4                                                   |
+| 2.                                                                                                                                                                                                         | Objetivo                                                                                                                                                                                                   | ......................................................................................................................... 5                  |
+| 3.                                                                                                                                                                                                         | Elegibilidade para a submissão das propostas                                                                                                                                                               | .............................................................. 6                                                                             |
+| 4.                                                                                                                                                                                                         | Formalização da participação - Termo de Adesão ........................................................                                                                                                    | 7                                                                                                                                            |
+| 5.                                                                                                                                                                                                         | Modelo de financiamento                                                                                                                                                                                    | .............................................................................................. 8                                             |
+| 6.                                                                                                                                                                                                         | Atividades não apoiáveis                                                                                                                                                                                   | ............................................................................................. 11                                             |
+| 7.                                                                                                                                                                                                         | Quantidade e duração dos projetos .............................................................................                                                                                            | 12                                                                                                                                           |
+| 8.                                                                                                                                                                                                         | Critérios de elegibilidade dos projetos .........................................................................                                                                                          | 13                                                                                                                                           |
+| 9.                                                                                                                                                                                                         | Características dos projetos de Alto Impacto ...............................................................                                                                                               | 13                                                                                                                                           |
+| 10.                                                                                                                                                                                                        | Entregáveis do projeto .............................................................................................                                                                                       | 13                                                                                                                                           |
+| 11.                                                                                                                                                                                                        | Salvaguardas socioambientais ................................................................................                                                                                              | 16                                                                                                                                           |
+| 12.                                                                                                                                                                                                        | Itens financiáveis .....................................................................................................                                                                                   | 17                                                                                                                                           |
+| 13.                                                                                                                                                                                                        | Gestão financeira e prestação de contas .................................................................                                                                                                  | 19                                                                                                                                           |
+| 14.                                                                                                                                                                                                        | Avaliação das propostas                                                                                                                                                                                    | ......................................................................................... 20                                                 |
+| 14.1. Etapas do processo de avaliação das propostas .................................................                                                                                                      | 14.1. Etapas do processo de avaliação das propostas .................................................                                                                                                      | 20                                                                                                                                           |
+| 14.2. Critérios para a avaliação de mérito ....................................................................                                                                                            | 14.2. Critérios para a avaliação de mérito ....................................................................                                                                                            | 21                                                                                                                                           |
+| 14.3. Avaliação Final e Fator de Plausibilidade ............................................................                                                                                               | 14.3. Avaliação Final e Fator de Plausibilidade ............................................................                                                                                               | 24                                                                                                                                           |
+| 14.4. Submissão das propostas da segunda etapa, apresentação online e conclusão da avaliação ...................................................................................................           | 14.4. Submissão das propostas da segunda etapa, apresentação online e conclusão da avaliação ...................................................................................................           | 26                                                                                                                                           |
+| 14.5. Recursos .............................................................................................................                                                                               | 14.5. Recursos .............................................................................................................                                                                               | 27                                                                                                                                           |
+| 15.                                                                                                                                                                                                        | Cronograma ............................................................................................................                                                                                    | 28                                                                                                                                           |
+| 16.                                                                                                                                                                                                        | Acompanhamento técnico .......................................................................................                                                                                             | 30                                                                                                                                           |
+| 17.                                                                                                                                                                                                        | Ativos de propriedade intelectual e direitos de uso ..................................................                                                                                                     | 32                                                                                                                                           |
+| 18.                                                                                                                                                                                                        | Confidencialidade e divulgação de resultados .........................................................                                                                                                     | 32                                                                                                                                           |
+| 19.                                                                                                                                                                                                        | Submissão das propostas .......................................................................................                                                                                            | 33                                                                                                                                           |
+| 20.                                                                                                                                                                                                        | Observações ...........................................................................................................                                                                                    | 36                                                                                                                                           |
+| ANEXO 1 - Requisitos técnicos da proposta .......................................................................                                                                                          | ANEXO 1 - Requisitos técnicos da proposta .......................................................................                                                                                          | 37                                                                                                                                           |
+| ANEXO 2 - Lista não exaustiva de tecnologias de referência para a descarbonização para os setores de aço e cimento ....................................................................................... | ANEXO 2 - Lista não exaustiva de tecnologias de referência para a descarbonização para os setores de aço e cimento ....................................................................................... | 43                                                                                                                                           |
+| ANEXO 3 - Formulário de candidatura ................................................................................                                                                                       | ANEXO 3 - Formulário de candidatura ................................................................................                                                                                       | 49                                                                                                                                           |
+| ANEXO 4 - Roteiro para preenchimento da proposta                                                                                                                                                           | ANEXO 4 - Roteiro para preenchimento da proposta                                                                                                                                                           | .......................................................... 62                                                                                |
 
 <!-- image -->
 
@@ -80,24 +82,33 @@ Chamada Interna 03/2026 para a seleção de Projetos de Alto Impacto para descar
 
 <!-- image -->
 
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-| ANEXO 5 - Salvaguardas socioambientais .........................................................................       |   67 |
+| ANEXO 5 - Salvaguardas socioambientais .........................................................................       |   68 |
 |------------------------------------------------------------------------------------------------------------------------|------|
-| ANEXO 6 - Instruções para o Cálculo de Emissões ............................................................           |   68 |
-| ANEXO 7 - Etapas Futuras do Programa Induz ..................................................................          |   70 |
-| ANEXO 8 - Carta de Manifestação Formal de Compromisso .............................................                    |   73 |
-| ANEXO 9 - Termo de Adesão ............................................................................................ |   75 |
+| ANEXO 6 - Instruções para o Cálculo de Emissões ............................................................           |   69 |
+| ANEXO 7 - Etapas Futuras do Programa Induz ..................................................................          |   71 |
+| ANEXO 8 - Carta de Manifestação Formal de Compromisso .............................................                    |   74 |
+| ANEXO 9 - Termo de Adesão ............................................................................................ |   76 |
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+## Controle de Versões
+
+Versão Histórico
+
+- 1.0 Versão publicada em 11/11/2026
+- 1.1 Versão publicada em 16/12/2026 - Revisão da duração dos projetos, do cronograma e dos prazos de submissão e recursos, com inclusão do encontro de articulação de parcerias (seções 7, 14.5, 15 e 19). Ajustes nos entregáveis, nas despesas de suporte operacional e na prestação de contas final, além de correções no Formulário de Candidatura e no Termo de Adesão (item 10.1, seções 12 e 13 e Anexos 3 e 9).
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
 
 <!-- image -->
 
@@ -212,11 +223,9 @@ Cada projeto deverá ser estruturado na forma de aliança tecnológica, composta
 
 Todas as empresas integrantes da Aliança Tecnológica deverão aportar recursos financeiros ao projeto, exceto as startups, para as quais o aporte será facultativo. Os valores, as responsabilidades e o cronograma dos aportes de cada empresa deverão constar no Plano de Trabalho, Anexo 3. Para startups sem aporte financeiro, essa condição deverá ser expressamente registrada.
 
-A composição da aliança deverá ser coerente com o escopo tecnológico do projeto e com a(s) rota(s) de descarbonização proposta(s).
+As Unidades Embrapii e as empresas integrantes constituem a Aliança Tecnológica. A composição da aliança deverá ser coerente com o escopo tecnológico do projeto e com a(s) rota(s) de descarbonização proposta(s).
 
 Para fins desta Chamada, denomina-se empresa âncora a empresa industrial do setor de aço ou cimento, integrante obrigatória da aliança, responsável pela unidade de produção de aplicação da tecnologia, e empresas participantes as demais empresas integrantes da aliança, inclusive startups. A empresa âncora deverá garantir acesso à planta, aos dados e às condições necessárias aos testes, à demonstração e às avaliações, quando necessário.
-
-As Unidades Embrapii e as empresas integrantes constituem a Aliança Tecnológica.
 
 Cada Unidade EMBRAPII poderá integrar uma ou mais Alianças Tecnológicas e participar de mais de uma proposta nesta Chamada, como Coordenadora ou Coexecutora, observados os requisitos aplicáveis a cada papel. A Unidade deverá assegurar a disponibilidade de equipe, infraestrutura e recursos necessários ao cumprimento das responsabilidades assumidas em cada projeto, inclusive em caso de aprovação de mais de uma proposta.
 
@@ -298,6 +307,18 @@ O apoio financeiro não reembolsável dependerá da mitigação estimada de emis
 
 <!-- image -->
 
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
 Para soluções aplicadas a etapas intermediárias, equipamentos ou subsistemas (como clínquer, ferro-esponja/DRI, ferro-gusa, argila calcinada), a proposta deve informar a mitigação específica e demonstrar seu impacto na intensidade de emissões do produto final. A faixa de apoio será determinada exclusivamente pelo percentual global do produto final, e não pelo resultado isolado da etapa.
 
 A proposta deverá explicitar as etapas e fontes de emissão incluídas ou excluídas, as principais premissas técnicas, as fontes de dados, a metodologia de cálculo e as incertezas relevantes. Quando a solução se destinar a uma unidade de produção ainda não implantada, será admitida estimativa baseada na configuração industrial proposta e em dados técnicos justificáveis, com indicação das limitações dessa projeção.
@@ -317,6 +338,18 @@ O reenquadramento dependerá do atendimento aos requisitos específicos da nova 
 
 <!-- image -->
 
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
 Quando o reenquadramento ocorrer na primeira etapa, a Unidade Coordenadora deverá informar sua opção e apresentar os eventuais ajustes no prazo previsto na Seção 15 para a submissão das propostas da segunda etapa. Eventual reenquadramento decorrente da avaliação da segunda etapa será informado no respectivo parecer, com indicação das adequações necessárias ao orçamento e aos aportes, observados os requisitos e os limites desta Chamada.
 
 c) Reenquadramento em faixa inferior: quando o percentual de redução tecnicamente sustentado corresponder a uma faixa inferior à indicada pela proponente. A proposta deverá observar os limites de apoio da nova faixa, com adequação do orçamento e dos aportes, quando necessária, sem alteração do objeto, do escopo, da rota tecnológica ou das atividades do projeto. Quando o reenquadramento ocorrer na primeira etapa, as adequações deverão ser apresentadas no prazo previsto na Seção 15 para a submissão das propostas da segunda etapa. Eventual reenquadramento decorrente da avaliação da segunda etapa será informado no respectivo parecer, com indicação das adequações necessárias ao orçamento e aos aportes. Se houver alteração dos aportes empresariais, deverão ser atualizadas as respectivas cartas de compromisso.
@@ -327,8 +360,6 @@ Antes de decidir pelo reenquadramento ou pela inelegibilidade na análise inicia
 
 A faixa de apoio consolidada após a conclusão do processo de seleção será mantida durante a execução do projeto. Os resultados de redução de emissões obtidos ao longo da execução não implicarão alteração dos limites de apoio, ressalvados os casos de informação falsa ou omissão deliberada na proposta.
 
-## Tabela 1. Limites de apoio financeiro:
-
 <!-- image -->
 
 <!-- image -->
@@ -343,17 +374,19 @@ A faixa de apoio consolidada após a conclusão do processo de seleção será m
 
 <!-- image -->
 
-<!-- image -->
+Tabela 1. Limites de apoio financeiro:
 
-| Redução de emissões de GEE*   | Aporte máximo IKI   | Aporte máximo Embrapii   | Contrapartida mínima da Unidade   | Aporte mínimo da(s) empresa(s)   |
-|-------------------------------|---------------------|--------------------------|-----------------------------------|----------------------------------|
-| De 10% a 20%                  | 15%                 | 10%                      | 5%                                | 10%                              |
-| Superior a 20% até 60%        | 30%                 | 25%                      | 5%                                | 10%                              |
-| Superior a 60%                | 35%                 | 30%                      | 5%                                | 10%                              |
+| Redução de emissões de GEE*   | Aporte máximo IKI   | Aporte máximo Embrapii   | Contrapartida mínima das Unidades   | Aporte mínimo da(s) empresa(s)   |
+|-------------------------------|---------------------|--------------------------|-------------------------------------|----------------------------------|
+| De 10% a 20%                  | 15%                 | 10%                      | 5%                                  | 10%                              |
+| Superior a 20% até 60%        | 30%                 | 25%                      | 5%                                  | 10%                              |
+| Superior a 60%                | 35%                 | 30%                      | 5%                                  | 10%                              |
 
 * Percentual estimado de redução de emissões de gases de efeito estufa, em CO₂ equivalente (CO₂e), por tonelada de produto final (aço bruto ou material cimentício), conforme a Seção 5.
 
 Os percentuais de aporte e de contrapartida referem-se ao valor total do projeto.
+
+A soma das contrapartidas das Unidades EMBRAPII participantes deverá corresponder a, no mínimo, 5% do valor total do projeto. A distribuição da contrapartida entre as Unidades poderá ser pactuada no Plano de Trabalho, observado o mínimo global.
 
 Além dos limites percentuais da Tabela 1, o aporte solicitado ao IKI deverá ser igual à soma do aporte solicitado à EMBRAPII com a contrapartida das Unidades EMBRAPII, incluída a contrapartida não financeira, valorada conforme a metodologia do Manual de Operação EMBRAPII.
 
@@ -366,8 +399,6 @@ Para propostas enquadradas na faixa de apoio superior a 60% de redução de emis
 Não serão apoiadas no âmbito desta chamada:
 
 - Implantação de plantas industriais ou aquisição de ativos produtivos permanentes;
-- Investimentos em infraestrutura industrial definitiva, não relacionadas com as atividades de PD&amp;I;
-- Atividades exclusivamente comerciais ou de mercado não relacionadas ao desenvolvimento tecnológico;
 
 [2 https://www.iea.org/reports/definitions-for-near-zero-and-low-emissions-steel-and-cement-andunderlying-emissions-measurement-methodologies/executive-summary](https://www.iea.org/reports/definitions-for-near-zero-and-low-emissions-steel-and-cement-and-underlying-emissions-measurement-methodologies/executive-summary)
 
@@ -387,6 +418,10 @@ Não serão apoiadas no âmbito desta chamada:
 
 <!-- image -->
 
+<!-- image -->
+
+- Investimentos em infraestrutura industrial definitiva, não relacionadas com as atividades de PD&amp;I;
+- Atividades exclusivamente comerciais ou de mercado não relacionadas ao desenvolvimento tecnológico;
 - Elaboração de projetos de engenharia detalhada ou projetos de implantação industrial completos, tais como:
 - Engenharia industrial básica, executiva ou detalhada;
 - Definição de CAPEX e OPEX para implantação de plantas industriais;
@@ -405,11 +440,7 @@ Embora atividades de engenharia industrial não façam parte do escopo financiá
 
 Serão selecionadas propostas até o limite da disponibilidade de recursos, com base nos critérios definidos na presente chamada interna, conforme valor máximo de aportes não reembolsáveis da Embrapii e do IKI definido na Seção 5.
 
-O prazo de execução dos projetos será de até 30 (trinta) meses, contados da data do início da execução do projeto, não podendo ultrapassar a data-limite de 30/11/2029, fixada em função da vigência do Programa Induz.
-
-## 8. Critérios de elegibilidade dos projetos
-
-O Anexo 2 apresenta uma lista não exaustiva de tecnologias e soluções de descarbonização que podem ser consideradas como exemplos. As proponentes têm liberdade para propor quaisquer dessas alternativas ou outras soluções de descarbonização, desde que compatíveis com as condições regionais de infraestrutura, recursos e operação da empresa âncora nos setores de cimento ou aço, e sempre alinhadas ao objeto e aos requisitos estabelecidos nesta Chamada.
+O prazo de execução dos projetos será de até 30 (trinta) meses, contados da data do início da execução do projeto, não podendo ultrapassar a data-limite de 04/02/2030, fixada em função da vigência do Programa Induz.
 
 [3 https://www.international-climate-initiative.com/en/iki-media/publication/exclusion-criteria-for-ikiprojects-1732/](https://www.international-climate-initiative.com/en/iki-media/publication/exclusion-criteria-for-iki-projects-1732/)
 
@@ -427,7 +458,9 @@ O Anexo 2 apresenta uma lista não exaustiva de tecnologias e soluções de desc
 
 <!-- image -->
 
-<!-- image -->
+## 8. Critérios de elegibilidade dos projetos
+
+O Anexo 2 apresenta uma lista não exaustiva de tecnologias e soluções de descarbonização que podem ser consideradas como exemplos. As proponentes têm liberdade para propor quaisquer dessas alternativas ou outras soluções de descarbonização, desde que compatíveis com as condições regionais de infraestrutura, recursos e operação da empresa âncora nos setores de cimento ou aço, e sempre alinhadas ao objeto e aos requisitos estabelecidos nesta Chamada.
 
 Poderão ser consideradas rotas de transição de menor emissão, desde que:
 
@@ -468,6 +501,8 @@ Os projetos apoiados no âmbito desta Chamada deverão gerar entregáveis técni
 
 <!-- image -->
 
+<!-- image -->
+
 As atividades previstas e os respectivos entregáveis de cada projeto serão detalhados no Formulário de Candidatura (Anexo 3), em especial no plano de trabalho (subitem 3.1) e no cronograma de macroentregas (item 12).
 
 ## 10.1 Entregáveis obrigatórios
@@ -475,35 +510,34 @@ As atividades previstas e os respectivos entregáveis de cada projeto serão det
 Todos os projetos deverão apresentar, ao final da execução, os seguintes entregáveis, que serão verificados na avaliação Stage-gate de encerramento:
 
 - a) Relatório técnico final consolidado das atividades de PD&amp;I, contendo metodologia, resultados obtidos, dificuldades enfrentadas, lições aprendidas e o TRL efetivamente alcançado, com as respectivas evidências;
-- b) Protótipo ou demonstrador integrado validado, com relatório de demonstração em ambiente operacional e avaliação de desempenho em condições representativas da aplicação final, visando ao alcance do TRL 7;
+- b) Protótipo ou demonstrador integrado validado, com relatório de demonstração em ambiente operacional e avaliação de desempenho em condições representativas da aplicação final, visando ao alcance do TRL 7. Quando, por motivo técnico devidamente justificado, a validação não for concluída, deverão ser apresentados, para avaliação no Stage-Gate final, os resultados obtidos, as evidências dos testes realizados, quando houver, a justificativa técnica para a validação incompleta e a indicação fundamentada do TRL efetivamente alcançado. Nessa hipótese, a conclusão do projeto observará a regra da Chamada aplicável ao não alcance do TRL 7, incluindo a verificação da execução das atividades conforme o Plano de Trabalho aprovado e da apresentação dos demais entregáveis obrigatórios;
 - c) Relatório de ensaios e validação, apresentando os ensaios, testes, simulações e modelagens realizados, os critérios de sucesso e as métricas de desempenho definidos no plano de testes da proposta e os resultados obtidos, abrangendo:
 - a capacidade técnica da solução para operar de forma estável e eficiente no contexto proposto;
 - a exequibilidade operacional, incluindo logística, manutenção e integração com processos existentes;
 - os riscos e as barreiras técnicos, regulatórios ou de infraestrutura que possam impactar a implementação no Brasil, considerando a disponibilidade de insumos, infraestrutura e cadeias de valor locais, a conformidade com regulamentações e padrões técnicos nacionais e as condições operacionais e ambientais do país.
-
-d) Pacote de dados técnicos para etapas posteriores, incluindo parâmetros de processo, balanços preliminares de massa e energia, dados de desempenho da tecnologia e estimativas preliminares de custos e prazos, nos termos da Seção 6;
+- d) Pacote de dados técnicos para etapas posteriores, incluindo parâmetros de processo, balanços preliminares de massa e energia, dados de desempenho da tecnologia e estimativas preliminares de custos e prazos, nos termos da Seção 6;
 
 e) Estimativa atualizada do potencial de redução de emissões de GEE, por tonelada de aço bruto ou de material cimentício, com indicação das premissas e da metodologia utilizadas, conforme o Anexo 6.
 
 Para propostas enquadradas na faixa de apoio superior a 60% de redução de emissões, a estimativa deverá demonstrar também o alinhamento com a definição de emissões "quase zero" (near-zero) estabelecida pela Agência Internacional de Energia (AIE, 2024), conforme o Anexo 1.
 
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
 f) Avaliação preliminar de riscos tecnológicos, operacionais, ambientais e de segurança associados à tecnologia, incluindo emissões, efluentes, resíduos e subprodutos, com as medidas de mitigação propostas e a verificação da aderência a boas práticas de segurança de processos e proteção ambiental, com base em normas brasileiras (ex.: ABNT, NRs, resoluções, portarias), padrões internacionais (ex.: IFC Performance Standards, ISO) e regulamentações setoriais aplicáveis;
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
 
 g) Relatório de continuidade, contendo a avaliação do potencial de escalonamento e de aplicação industrial da tecnologia e uma das seguintes conclusões: (i) documentos, dados e informações que apoiem a empresa âncora na submissão de projeto de planta demonstrativa, ou de modificação de processo existente, ao BNDES, à FINEP ou a outros financiadores; (ii) medidas ou estudos recomendados para tornar a rota tecnológica mais atrativa; ou (iii) conclusão fundamentada sobre a inviabilidade de prosseguir com a rota.
 
@@ -535,6 +569,10 @@ O alcance do TRL 7 será verificado ao final do projeto, com base nas evidência
 
 <!-- image -->
 
+<!-- image -->
+
+<!-- image -->
+
 ## 11. Salvaguardas socioambientais
 
 Os projetos apoiados no âmbito desta Chamada deverão observar princípios e salvaguardas socioambientais compatíveis com boas práticas internacionais e com a Política de Salvaguardas da IKI 4 , que compõe os anexos da Orientação Operacional 03/2026.
@@ -547,10 +585,7 @@ Os executores dos projetos devem cumprir com os seguintes padrões de Política 
 - d) Saúde, Segurança e Proteção da Comunidade: Eliminar ou minimizar riscos potenciais para a saúde, segurança e proteção da população afetada decorrentes de atividades ou infraestruturas do projeto, respeitando acordos internacionais de direitos humanos;
 - e) Aquisição de Terras e Reassentamento Involuntário: Eliminar ou minimizar consequências sociais e econômicas negativas da aquisição ou restrição de uso da terra. Projetos que envolvam reassentamento forçado não são financiados pela EMBRAPII/IKI. Se o reassentamento voluntário for inevitável, deve garantir a não deterioração e, se possível, a melhoria das condições de vida, assegurando que o consentimento é verdadeiramente voluntário;
 - f) Conservação da Biodiversidade e Gestão Sustentável dos Recursos Naturais Vivos: Proteger ou usar de forma sustentável da biodiversidade e os serviços ecossistêmicos. A hierarquia de mitigação aplica-se (evitar, minimizar, mitigar, remediar). Atividades que exijam compensações de biodiversidade devido a impactos negativos significativos ou a introdução de espécies exóticas invasoras não são apoiadas pela EMBRAPII/IKI;
-- g) Povos Indígenas e Grupos Marginalizados: Eliminar ou minimizar consequências negativas para os direitos, acesso à terra/recursos e identidade cultural de povos indígenas ou grupos marginalizados. O Consentimento Livre, Prévio e Informado (CLPI) deve ser obtido para medidas que possam ter impacto direto nos seus direitos ou terras tradicionais, e a participação contínua deve ser assegurada;
-- h) Patrimônio Cultural: Proteger e preservar o patrimônio cultural e garantir a justa distribuição de benefícios do seu uso.
-
-Os projetos que envolvam o cultivo, a produção ou o fornecimento de biomassa deverão cumprir requisitos técnicos adicionais de sustentabilidade, baseados nos critérios da Diretiva Europeia de Energias Renováveis (RED II e RED III), além de atender integralmente à Política de Salvaguardas da IKI e às exigências de comprovação documental cabíveis.
+- g) Povos Indígenas e Grupos Marginalizados: Eliminar ou minimizar consequências negativas para os direitos, acesso à terra/recursos e identidade cultural de povos indígenas ou grupos marginalizados. O Consentimento Livre, Prévio e Informado
 
 4 https://www.international-climate-initiative.com/en/about-iki/safeguards/
 
@@ -570,9 +605,11 @@ Os projetos que envolvam o cultivo, a produção ou o fornecimento de biomassa d
 
 <!-- image -->
 
-<!-- image -->
+(CLPI) deve ser obtido para medidas que possam ter impacto direto nos seus direitos ou terras tradicionais, e a participação contínua deve ser assegurada;
 
-<!-- image -->
+- h) Patrimônio Cultural: Proteger e preservar o patrimônio cultural e garantir a justa distribuição de benefícios do seu uso.
+
+Os projetos que envolvam o cultivo, a produção ou o fornecimento de biomassa deverão cumprir requisitos técnicos adicionais de sustentabilidade, baseados nos critérios da Diretiva Europeia de Energias Renováveis (RED II e RED III), além de atender integralmente à Política de Salvaguardas da IKI e às exigências de comprovação documental cabíveis.
 
 - Será priorizada a utilização de resíduos e subprodutos;
 - Os projetos que utilizem exclusivamente resíduos ou subprodutos estarão isentos dos requisitos técnicos adicionais relativos ao cultivo.
@@ -592,35 +629,33 @@ São itens financiáveis em projetos de Alto Impacto:
 - i. Serviços de terceiros - pessoa física e pessoa jurídica:
 - a. O valor dos gastos com serviços de terceiros (pessoa física e pessoa jurídica) não pode ser superior a 30% do valor total do projeto. O limite será aplicado ao projeto como um todo, e não a cada Unidade Embrapii ou fonte de recurso isoladamente, e será verificado tanto no orçamento aprovado quanto na execução do projeto. A especificação da(s) fonte(s) permitida(s) encontra-se na Orientação Operacional 03/2026;
 - b. Empresas, incluindo startups, participantes da Aliança do projeto não podem ser contratadas como prestadoras de serviços nos projetos;
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
 - c. Startups que fazem parte do grupo econômico de empresa participante de uma Aliança não podem ser contratadas como prestadoras de serviços nesta categoria.
 
 Permanecem aplicáveis os demais regramentos da Orientação Operacional 02/2024 relativos aos Projetos em Rede e aos Projetos de Alto Impacto.
 
 - ii. Despesas de suporte operacional:
-- a. Podem cobrir até 15% do valor total do projeto. A especificação da(s) fonte(s)
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-permitida(s) encontra-se na Orientação Operacional 03/2026.
-
+- a. As despesas de suporte operacional estão limitadas a 15% (quinze por cento) do valor total executado do projeto, consideradas em conjunto as despesas dessa natureza realizadas pelas Unidades EMBRAPII participantes. Cada Unidade deverá, adicionalmente, também respeitar o limite de 15% (quinze por cento) da despesa do valor total executado sob sua responsabilidade. As fontes de recursos admitidas e a forma de verificação dos limites estão previstas na Orientação Operacional nº 03/2026.
 - iii. Equipamentos e material permanente para a execução do projeto de Alto Impacto:
 - a. Deverá ser observado o disposto na Orientação Operacional nº 03/2026;
 - b. Fica vedada a aquisição de equipamentos e material permanente não destinados à execução do projeto.
-- c. Os equipamentos e materiais permanentes adquiridos com recursos do projeto, independentemente da fonte de financiamento, serão incorporados ao patrimônio e à infraestrutura de PD&amp;I da Unidade EMBRAPII responsável pela aquisição e deverão permanecer vinculados à execução do projeto durante toda a sua vigência. Os bens deverão possuir identificação específica de sua aquisição no âmbito da parceria entre EMBRAPII, Ministério Alemão BMUKN, IKI e GIZ.
+- c. Os equipamentos e materiais permanentes adquiridos com recursos do projeto serão incorporados ao patrimônio e à infraestrutura de PD&amp;I da Unidade EMBRAPII responsável pela aquisição e deverão permanecer vinculados à execução do projeto durante toda a sua vigência. Os bens deverão possuir identificação específica de sua aquisição no âmbito da parceria entre EMBRAPII, Ministério Alemão BMUKN, IKI e GIZ.
 
 A instalação de equipamentos ou componentes de protótipos ou demonstradores nas dependências da empresa âncora ou de outra empresa da aliança deverá ser prevista na proposta.
 
@@ -634,11 +669,35 @@ Não é permitida a utilização dos recursos financeiros aportados ao projeto, 
 
 Os recursos provenientes da fonte IKI poderão financiar despesas elegíveis pelo Manual de Operação EMBRAPII, desde que sejam observadas as restrições estabelecidas na Orientação Operacional 03/2026 e as regras disponíveis no site da GIZ 5 , aplicáveis ao INDUZ conforme detalhado na Orientação Operacional e eventuais atualizações.
 
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
 Os recursos provenientes da fonte Embrapii e empresas deverão ser aplicados para financiamento das despesas do projeto conforme regramento previsto no Manual de Operação Embrapii, na Orientação Operacional 03/2026 e nesta seção.
 
 ## 13. Gestão financeira e prestação de contas
 
 Os repasses de recursos não reembolsáveis, tanto da fonte Embrapii quanto da fonte IKI, serão realizados pela Embrapii para as Unidades Embrapii em etapas, mediante avanço físico e financeiro do projeto. Durante a execução do projeto, deverão ser solicitados relatórios técnico-financeiros que subsidiem necessidade de novos repasses.
+
+As Unidades Embrapii serão responsáveis pela gestão técnica e financeira dos recursos, devendo manter registros contábeis adequados e documentação comprobatória de todas as despesas realizadas no âmbito do projeto.
+
+Para os itens financiáveis com recurso do IKI no âmbito do projeto, além dos regramentos impostos pela EMBRAPII, aplicam-se as regras disponíveis no site da GIZ e anexas na Orientação Operacional 03/2026, as quais compete à Unidade Embrapii conhecer e dar cumprimento de todas as atualizações. Semestralmente deverão ser encaminhados, pelas Unidades EMBRAPII, demonstrativos financeiros elaborados em língua inglesa conforme modelos disponibilizados, que serão objeto de auditoria anual a ser contratada pela GIZ. Os demais documentos comprobatórios (ex.: notas fiscais, contratos) poderão ser apresentados no idioma original (português), sendo necessária tradução apenas mediante solicitação expressa da GIZ ou do auditor; e a Unidade EMBRAPII deverá contribuir para a elaboração de relatório final em língua inglesa, descrevendo a implementação do projeto.
+
+Todas as despesas, independente da fonte de recurso, deverão ser realizadas em conformidade com o Manual de Operação EMBRAPII, Orientação Operacional 01/2024 e Orientação Operacional 03/2026 sendo devidamente comprovadas e justificadas de acordo com os regramentos estabelecidos em tais instrumentos. Os projetos estarão sujeitos a processos de verificação financeira e auditorias externas, podendo ser exigido o reembolso de valores correspondentes às despesas consideradas não elegíveis ou cuja comprovação seja considerada insuficiente.
+
+Além das prestações de contas semestrais, cada Unidade EMBRAPII participante deverá apresentar a prestação de contas final do projeto, observados os prazos e procedimentos de encerramento, devolução de saldos e envio estabelecidos na Orientação Operacional nº 03/2026.
 
 5 https://www.giz.de/en/partner/funding
 
@@ -652,18 +711,6 @@ Os repasses de recursos não reembolsáveis, tanto da fonte Embrapii quanto da f
 
 <!-- image -->
 
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-As Unidades Embrapii serão responsáveis pela gestão técnica e financeira dos recursos, devendo manter registros contábeis adequados e documentação comprobatória de todas as despesas realizadas no âmbito do projeto.
-
-Para os itens financiáveis com recurso do IKI no âmbito do projeto, além dos regramentos impostos pela EMBRAPII, aplicam-se as regras disponíveis no site da GIZ e anexas na Orientação Operacional 03/2026, as quais compete à Unidade Embrapii conhecer e dar cumprimento de todas as atualizações. Semestralmente deverão ser encaminhados, pelas Unidades EMBRAPII, demonstrativos financeiros elaborados em língua inglesa conforme modelos disponibilizados, que serão objeto de auditoria anual a ser contratada pela GIZ. Os demais documentos comprobatórios (ex.: notas fiscais, contratos) poderão ser apresentados no idioma original (português), sendo necessária tradução apenas mediante solicitação expressa da GIZ ou do auditor; e a Unidade EMBRAPII deverá contribuir para a elaboração de relatório final em língua inglesa, descrevendo a implementação do projeto.
-
-Todas as despesas, independente da fonte de recurso, deverão ser realizadas em conformidade com o Manual de Operação EMBRAPII, Orientação Operacional 01/2024 e Orientação Operacional 03/2026 sendo devidamente comprovadas e justificadas de acordo com os regramentos estabelecidos em tais instrumentos. Os projetos estarão sujeitos a processos de verificação financeira e auditorias externas, podendo ser exigido o reembolso de valores correspondentes às despesas consideradas não elegíveis ou cuja comprovação seja considerada insuficiente.
-
 ## 14. Avaliação das propostas
 
 ## 14.1. Etapas do processo de avaliação das propostas
@@ -675,23 +722,6 @@ O processo compreenderá as seguintes etapas:
 - a) Análise de elegibilidade e enquadramento conduzida pela Embrapii, com apoio técnico da GIZ: verificação dos requisitos de elegibilidade e definição inicial da faixa de apoio financeiro, conforme a Seção 5;
 - b) Análise de mérito conduzida pela GIZ: avaliação das propostas elegíveis conforme os critérios, os pesos e a forma de cálculo previstos nos itens 14.2 e 14.3;
 - c) Conclusão da análise inicial e análise de recursos: divulgação do resultado preliminar quanto à elegibilidade, ao enquadramento e à pontuação, com disponibilização dos pareceres individuais e encaminhamento de proposições de ajustes às propostas habilitadas, quando aplicável, seguida da apreciação dos recursos e da divulgação do resultado da primeira etapa, conforme a Seção 5 e o item 14.5;
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
 - d) Convocação e submissão das propostas da segunda etapa: após a apreciação dos recursos, convocação das Unidades cujas propostas atenderem aos requisitos de elegibilidade e de pontuação para participação na segunda etapa. As propostas com ajustes solicitados deverão ser reenviadas, acompanhadas dos documentos atualizados, quando aplicável, no prazo previsto na Seção 15, antes da apresentação online. As propostas dispensadas de ajustes não precisarão ser reenviadas, sendo considerada sua última versão formalmente apresentada, conforme o item 14.4;
 - e) Apresentação online e conclusão da avaliação: apresentação de todas as propostas habilitadas para a segunda etapa à EMBRAPII e ao IKI, por meio da GIZ, incluindo as propostas ajustadas e as dispensadas de ajustes. A EMBRAPII e a GIZ avaliarão as propostas e os esclarecimentos prestados nas apresentações, consolidando as notas dos critérios de mérito, o FP, a PF e o enquadramento financeiro, com emissão dos pareceres conclusivos, conforme o item 14.4;
 - f) Ranqueamento, divulgação do resultado preliminar de seleção e análise de recursos: classificação das propostas que permanecerem habilitadas, incluindo aquelas dispensadas de ajustes, divulgação do resultado preliminar de seleção e apreciação dos recursos relativos a essa avaliação
@@ -701,27 +731,33 @@ A avaliação de mérito observará os critérios, os pesos e a forma de cálcul
 
 Na divulgação do resultado preliminar da primeira etapa, a EMBRAPII disponibilizará os pareceres individuais e comunicará às Unidades Coordenadoras cujas propostas forem habilitadas a necessidade ou a dispensa de ajustes. As Unidades poderão preparar os ajustes solicitados durante a etapa recursal, observando o prazo de reenvio previsto na Seção 15. As propostas dispensadas de ajustes não precisarão ser reenviadas, sendo considerada sua última versão formalmente apresentada. Após a apreciação dos recursos, todas as propostas que atenderem aos requisitos de elegibilidade e de pontuação serão convocadas para a segunda etapa, incluindo a apresentação online.
 
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
 Os pareceres individuais disponibilizados com o resultado preliminar da primeira etapa identificarão os pontos que demandam esclarecimento, correção ou complementação, os respectivos fundamentos, as providências solicitadas, os documentos a serem atualizados e o prazo de reenvio previsto na Seção 15. Quando houver reenquadramento financeiro, deverão informar o percentual de redução de emissões tecnicamente sustentado, a faixa de apoio correspondente e as adequações necessárias. Para as propostas habilitadas que dispensarem ajustes, essa condição deverá ser expressamente comunicada. Os pareceres conclusivos da segunda etapa deverão apresentar os fundamentos da avaliação, das notas atribuídas, do FP e de eventual revisão do percentual de redução de emissões ou do enquadramento financeiro. As conclusões de ambas as etapas estarão sujeitas à apreciação dos respectivos recursos, conforme o item 14.5.
 
 ## 14.2. Critérios para a avaliação de mérito
 
 A avaliação de mérito das propostas submetidas no âmbito desta chamada será realizada de forma estruturada e comparativa, com base em critérios técnicos e estratégicos que refletem os objetivos do programa e seu potencial de impacto. A pontuação será atribuída em uma escala de 0 a 5 pontos para cada quesito, considerando-se de maneira integrada aspectos relacionados à inovação tecnológica, relevância para a descarbonização industrial, capacidade de execução e alinhamento estratégico das propostas.
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
 
 Os critérios a seguir buscam assegurar a seleção de iniciativas com elevado potencial de geração de valor, avanço tecnológico e contribuição efetiva para a transição para uma economia de baixo carbono:
 
@@ -732,54 +768,58 @@ Para os critérios RGI, CPC, QCE, GCC e CI, a atribuição das notas observará 
 A escala qualitativa de pontuação de 0 a 5 descrita a seguir aplica-se aos critérios RGI, CPC, QCE, GCC e CI. O critério PRE observará a escala percentual específica apresentada na alínea d):
 
 - 0 ponto: a proposta não apresenta informações suficientes para avaliação do critério, apresenta informações incompatíveis com o escopo da Chamada ou não demonstra atendimento mínimo ao requisito avaliado;
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
 - 1 ponto: a proposta apresenta atendimento incipiente ao critério, com informações genéricas, pouco detalhadas ou insuficientemente fundamentadas, sem evidências técnicas ou documentais adequadas;
 - 2 pontos: a proposta apresenta atendimento parcial ao critério, com informações básicas e alguma fundamentação técnica, mas ainda com lacunas relevantes de consistência, detalhamento, comprovação ou aderência aos objetivos da Chamada;
 - 3 pontos: a proposta apresenta atendimento adequado ao critério, com informações coerentes, fundamentação técnica suficiente e evidências compatíveis com o estágio de desenvolvimento do projeto, ainda que existam pontos passíveis de aprofundamento;
 - 4 pontos: a proposta apresenta atendimento robusto ao critério, com boa consistência técnica, evidências relevantes, justificativas claras, articulação adequada entre escopo, metodologia, entregáveis e resultados esperados, e boa aderência aos objetivos estratégicos da Chamada;
 - 5 pontos: a proposta apresenta atendimento excelente ao critério, com elevado grau de consistência técnica, evidências sólidas, justificativas completas, clara contribuição para os objetivos da Chamada, alto potencial de impacto e demonstração convincente de viabilidade, execução e geração de resultados relevantes.
 
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
 Sempre que aplicável, a avaliação considerará a proporcionalidade entre o nível de detalhamento exigido e o estágio de prontidão tecnológica da solução proposta, valorizando propostas que apresentem evidências verificáveis, premissas transparentes, metodologia consistente e coerência entre objetivos, atividades, macroentregas, orçamento, equipe e resultados esperados.
 
-- a) Relevância tecnológica e grau de inovação (RGI): originalidade e caráter inovador da proposta, consistência técnica da(s) rota(s) tecnológica(s) propostas, aderência ao estado da arte e potencial de avanço tecnológico, nível de risco tecnológico e estratégias de mitigação. Promoção de tecnologias disruptivas com potencial de descarbonização e circularidade profunda, que introduzam novas rotas tecnológicas, materiais alternativos, integração com energias renováveis ou abordagens de economia circular embasadas em resultados prévios de pesquisa e desenvolvimento.
-- b) Contribuição estratégica e potencial de continuidade (CPC): alinhamento com as rotas tecnológicas mais impactantes, potencial de geração de conhecimento relevante para o setor, possibilidade de evolução para etapas subsequentes do pipeline de projetos, possibilidade de estabelecer plantas de demonstração industrial capazes de testar e validar, em escala intermediária ou escala demonstrativa avançada, a viabilidade técnica e operacional de soluções inovadoras derivadas de atividades de PD&amp;I direcionadas à redução de emissões, bem como a consistência da previsão de implantação e comissionamento da solução até 2031, avaliada com base no cronograma apresentado no item 6 do Anexo 3 e nas evidências de compromisso da empresa âncora (Anexo 8);
-- c) Qualidade da aliança e capacidade de execução (QCE): composição e complementaridade da aliança tecnológica, alinhamento temático, envolvimento e comprometimento das empresas integrantes da aliança na cadeia de aço e cimento, demonstração de engajamento de consumidores de aço ou cimento de baixo carbono, por meio de participação na aliança ou de cartas de apoio, estrutura de governança do projeto e estudos preliminares realizados sobre a(s) rota(s) tecnológicos escolhida(s);
+a) Relevância tecnológica e grau de inovação (RGI): originalidade e caráter inovador da proposta, consistência técnica da(s) rota(s) tecnológica(s) propostas, aderência ao estado da arte e potencial de avanço tecnológico, nível de risco tecnológico e estratégias de mitigação. Promoção de tecnologias disruptivas com potencial de descarbonização e circularidade profunda, que introduzam novas rotas tecnológicas, materiais alternativos, integração com energias renováveis ou abordagens de economia circular embasadas em resultados prévios de pesquisa e desenvolvimento.
+
+b) Contribuição estratégica e potencial de continuidade (CPC): alinhamento com as rotas tecnológicas mais impactantes, potencial de geração de conhecimento relevante para o setor, possibilidade de evolução para etapas subsequentes do pipeline de projetos, possibilidade de estabelecer plantas de demonstração industrial capazes de testar e validar, em escala intermediária ou escala demonstrativa avançada, a viabilidade técnica e operacional de soluções inovadoras derivadas de atividades de PD&amp;I direcionadas à redução de emissões, bem como a consistência da previsão de implantação e comissionamento da solução até 2031, avaliada com base no cronograma apresentado no item 6 do Anexo 3 e nas evidências de compromisso da empresa âncora (Anexo 8);
+
+c) Qualidade da aliança e capacidade de execução (QCE): composição e complementaridade da aliança tecnológica, alinhamento temático, envolvimento e comprometimento das empresas integrantes da aliança na cadeia de aço e cimento, demonstração de engajamento de consumidores de aço ou cimento de baixo carbono, por meio de participação na aliança ou de cartas de apoio, estrutura de governança do projeto e estudos preliminares realizados sobre a(s) rota(s) tecnológicos escolhida(s);
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
 - d) Potencial de redução de emissões de Gases de Efeito Estufa (GEE) do projeto proposto (PRE): avaliação da magnitude do potencial de mitigação da solução proposta, expressa pelo percentual de redução de emissões tecnicamente sustentado em relação ao cenário de referência, e de sua contribuição para a descarbonização profunda dos setores de aço ou cimento. A nota será atribuída conforme a escala percentual específica do PRE, considerando os esclarecimentos e ajustes admitidos durante a avaliação.
 
 A metodologia, as premissas, os dados, as fronteiras de cálculo e as evidências técnicas serão utilizados para verificar o percentual de redução de emissões tecnicamente sustentado. Para fins de pontuação, as limitações de confiabilidade técnica que permanecerem após os esclarecimentos e ajustes admitidos serão consideradas exclusivamente na atribuição do Fator de Plausibilidade (FP), conforme o item 14.3, sem redução adicional da nota bruta de PRE pelas mesmas lacunas.
 
 A nota bruta do PRE será atribuída conforme o percentual de redução de emissões tecnicamente sustentado, observada a seguinte escala:
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
 
 | Percentual de redução de emissões        |   Nota de PRE |
 |------------------------------------------|---------------|
@@ -794,7 +834,25 @@ Propostas com percentual de redução tecnicamente sustentado inferior a 10%, ou
 A estimativa de redução de emissões deverá observar as instruções do Anexo 6.
 
 - e) Grau de comprometimento climático da empresa âncora constituinte da aliança do setor de aço ou cimento (GCC): nível de formalização, consistência e ambição das metas de descarbonização da empresa âncora, com base em documentos oficiais apresentados na proposta. Serão considerados, principalmente, a existência de metas públicas e quantificadas, com prazos definidos; inventário de emissões publicado e, quando houver, ter sido verificado por terceira parte; plano de descarbonização com metas de curto e longo prazo; alinhamento a compromissos nacionais ou internacionais, incluindo a validação das metas por iniciativa reconhecida (ex.: SBTi); e mecanismos de monitoramento e reporte público do progresso.
-- f) Capacidade de investimento e de mobilização de recursos para a continuidade (CI): capacidade de investimento da empresa âncora para suportar o desenvolvimento e a possível continuidade do projeto, considerando sua estrutura societária e capacidade operacional; capacidade da aliança de mobilizar recursos de terceiros para a implementação da tecnologia em escala industrial, evidenciada, por exemplo, por financiamentos já obtidos para projetos de inovação ou descarbonização, interlocução com instituições financeiras ou de fomento, participação de investidores ou acordos de compra com consumidores de aço ou cimento de baixo carbono; e conteúdo da manifestação de interesse na continuidade constante do Anexo 8.
+- f) Capacidade de investimento e de mobilização de recursos para a continuidade (CI): capacidade de investimento da empresa âncora para suportar o desenvolvimento e a possível continuidade do projeto, considerando sua estrutura societária e capacidade
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+operacional; capacidade da aliança de mobilizar recursos de terceiros para a implementação da tecnologia em escala industrial, evidenciada, por exemplo, por financiamentos já obtidos para projetos de inovação ou descarbonização, interlocução com instituições financeiras ou de fomento, participação de investidores ou acordos de compra com consumidores de aço ou cimento de baixo carbono; e conteúdo da manifestação de interesse na continuidade constante do Anexo 8.
 
 ## Forma de avaliação:
 
@@ -807,23 +865,9 @@ Tabela 2 - Pesos relacionados aos critérios
 | RGI        | 15%                           |
 | CPC        | 15%                           |
 | QCE        | 15%                           |
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-| PRE   | 25%   |
-|-------|-------|
-| GCC   | 15%   |
-| CI    | 15%   |
+| PRE        | 25%                           |
+| GCC        | 15%                           |
+| CI         | 15%                           |
 
 ## 14.3. Avaliação Final e Fator de Plausibilidade
 
@@ -831,35 +875,30 @@ A avaliação estabelecerá o percentual de redução de emissões tecnicamente 
 
 O Fator de Plausibilidade (FP) avaliará a confiabilidade técnica da estimativa, considerando a metodologia, as premissas, os dados, as fronteiras de cálculo e as evidências técnicas. Sua atribuição observará as limitações de confiabilidade que permanecerem após os esclarecimentos e ajustes admitidos, conforme as seguintes condições:
 
-a) Aceitável, FP = 1,0: a estimativa apresenta fundamentação técnica consistente e suficiente para sustentar o percentual adotado, em conformidade com as instruções do Anexo 6. O cenário de referência, a unidade funcional, as fronteiras de cálculo, as premissas, a metodologia e as fontes de dados deverão estar identificados e tecnicamente justificados, com evidências compatíveis com o estágio de prontidão tecnológica da solução.
+- a) Aceitável, FP = 1,0: a estimativa apresenta fundamentação técnica consistente e suficiente para sustentar o percentual adotado, em conformidade com as instruções do Anexo 6. O cenário de referência, a unidade funcional, as fronteiras de cálculo, as premissas, a metodologia e as fontes de dados deverão estar identificados e tecnicamente justificados, com evidências compatíveis com o estágio de prontidão tecnológica da solução.
+- b) Parcial, FP = 0,7: existe base técnica suficiente para verificar o percentual de redução e determinar a faixa de apoio financeiro, mas permanecem lacunas relevantes que comprometem parcialmente a confiabilidade da estimativa. Essas lacunas poderão envolver a explicitação das premissas, a qualidade ou origem dos dados, a delimitação das fronteiras, a aplicação da metodologia, a rastreabilidade dos cálculos ou divergências em relação a referências técnicas, sem justificativa suficiente.
 
-b) Parcial, FP = 0,7: existe base técnica suficiente para verificar o percentual de redução e determinar a faixa de apoio financeiro, mas permanecem lacunas relevantes que comprometem parcialmente a confiabilidade da estimativa. Essas lacunas poderão envolver a explicitação das premissas, a qualidade ou origem dos dados, a delimitação das fronteiras, a aplicação da metodologia, a rastreabilidade dos cálculos ou divergências em relação a referências técnicas, sem justificativa suficiente.
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
 
 c) Insuficiente, FP = 0,0: não existe base técnica suficiente para verificar o percentual de redução e determinar a faixa de apoio financeiro. Nessa situação, a proposta será considerada inelegível na etapa de elegibilidade e enquadramento, mediante decisão fundamentada. O FP = 0,0 identificará essa condição, não sendo aplicado à fórmula de pontuação.
 
 O FP será aplicado exclusivamente à nota bruta de PRE. Sua aplicação não reduzirá, por operação matemática, o percentual de redução de emissões utilizado no enquadramento financeiro.
 
 Quando o percentual de redução de emissões tecnicamente sustentado diferir do declarado, a nota bruta de PRE será recalculada e o enquadramento financeiro será revisto, quando cabível, tanto para faixa superior quanto inferior, observadas as condições da Seção 5. Essa revisão poderá ocorrer na análise inicial ou na avaliação da segunda etapa, considerando os esclarecimentos prestados, os ajustes formalmente apresentados antes da apresentação online, quando aplicáveis, e as informações e os esclarecimentos prestados nessa apresentação, conforme o item 14.4.
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
 
 A revisão do percentual ou o reenquadramento não implicará, por si só, redução do FP. Deficiências integralmente sanadas não justificarão sua redução, podendo ser atribuído FP = 1,0 mesmo após o reenquadramento.
 
@@ -869,7 +908,7 @@ A análise será proporcional ao estágio de prontidão tecnológica da soluçã
 
 Assim sendo, a pontuação final (PF) será calculada pela fórmula:
 
-<!-- formula-not-decoded -->
+## 𝐏𝐅 = (𝐑𝐆𝐈 ×𝟎, 𝟏𝟓) + (𝐂𝐏𝐂 ×𝟎, 𝟏𝟓) + (𝐐𝐂𝐄 ×𝟎, 𝟏𝟓) + (𝐏𝐑𝐄 ×𝐅𝐏 ×𝟎, 𝟐𝟓) + (𝐆𝐂𝐂 × 𝟎, 𝟏𝟓) + (𝐂𝐈 × 𝟎, 𝟏𝟓)
 
 A pontuação final (PF) será apresentada com duas casas decimais, mediante arredondamento realizado somente após a conclusão do cálculo. Não serão realizados arredondamentos intermediários nos produtos das notas pelos respectivos pesos ou pelo Fator de Plausibilidade (FP).
 
@@ -877,34 +916,32 @@ Serão consideradas aptas à etapa de apresentação online apenas as propostas 
 
 A convocação para apresentação online dependerá da consolidação do resultado da primeira etapa após a apreciação dos recursos. O atendimento aos requisitos mínimos de pontuação não assegura a seleção da proposta, que dependerá da conclusão das etapas seguintes e da disponibilidade orçamentária.
 
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
 Em caso de empate na pontuação final, a ordem de classificação será definida pelos seguintes critérios, aplicados sucessivamente:
 
 - a) Maior nota no critério Potencial de redução de emissões (PRE), após a aplicação do Fator de Plausibilidade;
 - b) Maior nota no critério Relevância tecnológica e grau de inovação (RGI);
-
-c) O projeto cuja unidade de produção esteja localizada na região geográfica do Brasil, conforme a divisão oficial do IBGE, com menor número de unidades de produção entre as propostas classificadas em posição superior;
-
-d) O projeto do setor industrial (aço ou cimento) com menor número de unidades de produção entre as propostas classificadas em posição superior.
+- c) O projeto cuja unidade de produção esteja localizada na região geográfica do Brasil, conforme a divisão oficial do IBGE, com menor número de unidades de produção entre as propostas classificadas em posição superior;
+- d) O projeto do setor industrial (aço ou cimento) com menor número de unidades de produção entre as propostas classificadas em posição superior.
 
 A classificação das propostas para seleção será definida após a conclusão da avaliação prevista no item 14.4, abrangendo as propostas ajustadas e ressubmetidas e aquelas dispensadas de ajustes. Serão observados os critérios, os pesos, a forma de cálculo da pontuação e os critérios de desempate estabelecidos nesta seção. A seleção dos projetos considerará o atendimento aos requisitos mínimos de pontuação, a aderência ao escopo da Chamada e a disponibilidade orçamentária, sem prejuízo de eventuais alterações decorrentes da análise dos recursos.
 
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-As propostas classificadas que não forem selecionadas por insuficiência orçamentária comporão lista de espera, podendo ser convocadas, observada a ordem de classificação, em caso de desistência de proposta selecionada, de não contratação ou de encerramento antecipado de projeto, desde que haja disponibilidade orçamentária e prazo compatível com a data-limite de encerramento dos projetos (30/11/2029).
+As propostas classificadas que não forem selecionadas por insuficiência orçamentária comporão lista de espera, podendo ser convocadas, observada a ordem de classificação, em caso de desistência de proposta selecionada, de não contratação ou de encerramento antecipado de projeto, desde que haja disponibilidade orçamentária e prazo compatível com a data-limite de encerramento dos projetos (04/02/2030).
 
 ## 14.4. Submissão das propostas da segunda etapa, apresentação online e conclusão da avaliação
 
@@ -916,27 +953,27 @@ Os ajustes para a segunda etapa, quando necessários, serão solicitados nos par
 
 As Unidades Coordenadoras cujas propostas tiverem ajustes solicitados deverão encaminhar as versões revisadas e os documentos atualizados, quando aplicável, no prazo previsto na Seção 15 para a submissão das propostas da segunda etapa, antes da apresentação online. O reenvio deverá contemplar as solicitações constantes do parecer, consideradas eventuais alterações decorrentes da apreciação dos recursos da primeira etapa.
 
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
 Quando os ajustes alterarem os valores dos aportes dos integrantes da aliança, a proposta ressubmetida deverá incluir o orçamento atualizado e as respectivas cartas de manifestação de interesse e compromisso, conforme o Anexo 8, com os valores revisados.
 
 Os ajustes deverão se limitar às recomendações constantes do parecer e preservar o objeto, o escopo e a rota tecnológica da proposta originalmente submetida. Eventuais adequações do orçamento deverão observar a faixa de apoio indicada no parecer e os limites estabelecidos nesta Chamada.
 
 Após a apresentação online, a EMBRAPII e a GIZ concluirão a avaliação da segunda etapa, abrangendo todas as propostas habilitadas, ajustadas ou dispensadas de ajustes. Serão consideradas as versões formalmente apresentadas, os documentos e os esclarecimentos admitidos durante o processo de avaliação, inclusive aqueles prestados na apresentação online, observados os mesmos critérios, pesos, fórmula de cálculo e requisitos mínimos de pontuação estabelecidos nos itens 14.2 e 14.3.
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
 
 As notas de todos os critérios de mérito e o FP poderão ser mantidos ou revistos, mediante fundamentação, considerando as informações, os esclarecimentos e os ajustes admitidos durante a avaliação, inclusive a apresentação online. A dispensa de ressubmissão não implica manutenção automática das notas ou do FP atribuídos na análise inicial. A nota bruta de PRE refletirá o percentual de redução de emissões tecnicamente sustentado, enquanto o FP considerará exclusivamente as limitações de confiabilidade técnica remanescentes. Deficiências integralmente sanadas não justificarão a redução do FP.
 
@@ -954,6 +991,22 @@ O resultado preliminar da primeira etapa informará, para cada proposta, a situa
 
 O resultado preliminar de seleção apresentará essas informações atualizadas após a conclusão da avaliação prevista no item 14.4, abrangendo as propostas ressubmetidas e aquelas dispensadas de ajustes, além da classificação e da indicação das propostas selecionadas e da lista de espera.
 
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
 Os recursos deverão ser interpostos exclusivamente pela Unidade Coordenadora, por meio de ticket, com indicação fundamentada dos pontos contestados, nos seguintes prazos, contados da divulgação do respectivo resultado preliminar: 3 (três) dias úteis para os recursos contra o resultado preliminar da primeira etapa e 4 (quatro) dias úteis para os recursos contra o resultado preliminar de seleção, conforme o cronograma da Seção 15.
 
 Os recursos contra o resultado preliminar da primeira etapa deverão se limitar às informações e aos documentos apresentados na submissão inicial e aos esclarecimentos e às correções formalmente admitidos durante a análise dessa etapa. Os ajustes solicitados para a segunda etapa serão apresentados no prazo específico da Seção 15 e não integrarão o recurso.
@@ -961,22 +1014,6 @@ Os recursos contra o resultado preliminar da primeira etapa deverão se limitar 
 Os recursos contra o resultado preliminar de seleção deverão se limitar às informações e aos documentos apresentados na submissão e na ressubmissão da proposta, bem como os esclarecimentos e às adequações formalmente apresentados durante a avaliação. Não caberá, nesse segundo momento, nova contestação de decisões já apreciadas na primeira etapa recursal, salvo quanto a alterações decorrentes da avaliação posterior.
 
 Não será admitida a apresentação de informações ou documentos novos em qualquer das etapas recursais.
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
 
 Os recursos serão analisados pela Embrapii e pela GIZ nos períodos estabelecidos no cronograma da Seção 15. O deferimento poderá resultar na revisão da elegibilidade, do enquadramento, das notas ou da classificação, conforme o objeto do recurso.
 
@@ -986,16 +1023,12 @@ A convocação para a segunda etapa, incluindo a apresentação online, ocorrer�
 
 Esta Chamada será realizada conforme as seguintes etapas, descritas no quadro a seguir.
 
-| Etapa                                                                             | Descrição e prazo                                                                                                                                                                                                                              | Data ou período         |
-|-----------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------|
-| Publicação da Chamada e da Orientação Operacional                                 | Disponibilização dos documentos no site da EMBRAPII.                                                                                                                                                                                           | 11/11/2026              |
-| Pedidos de esclarecimentos                                                        | Prazo final para envio de dúvidas pelo e- mail da Chamada.                                                                                                                                                                                     | 22/01/2027              |
-| Submissão inicial das propostas                                                   | Encaminhamento das propostas e dos documentos obrigatórios pela Unidade Coordenadora, via ticket.                                                                                                                                              | 29/01/2027              |
-| Análise da primeira etapa                                                         | Verificação da elegibilidade, enquadramento financeiro e avaliação de mérito. Dez dias úteis.                                                                                                                                                  | 01 a 17/02/2027         |
-| Resultado preliminar da primeira etapa e encaminhamento de proposições de ajustes | Divulgação da elegibilidade, do enquadramento, das notas, do FP, da PF e da condição de habilitada para a segunda etapa, quando aplicáveis. Disponibilização dos pareceres individuais e encaminhamento de proposições de ajustes às propostas | 18/02/2027              |
-| Interposição dos primeiros recursos                                               | habilitadas, quando aplicável. Apresentação de recursos pelas Unidades Coordenadoras. 3 dias úteis.                                                                                                                                            | 19 a 23/02/2027         |
-| Análise de recursos                                                               | Análise de recursos 5 dias uteis                                                                                                                                                                                                               | 24/02/2027 a 02/03/2027 |
-| Resultado final primeira etapa e chamamento para segunda etapa                    | Divulgação do resultado da primeira etapa após a análise dos recursos, com indicação das propostas habilitadas para a segunda etapa, disponibilização dos pareceres individuais e convocação para a apresentação online.                       | 02/03/2027              |
+| Etapa                                                                                         | Descrição e prazo                                                                                                              | Data ou período   |
+|-----------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------|-------------------|
+| Publicação da Chamada e da Orientação Operacional                                             | Disponibilização dos documentos no site da EMBRAPII.                                                                           | 11/11/2026        |
+| Encontro para a apresentação da Chamada e articulação de parcerias para a Aliança Tecnológica | Encontro para aproximar Unidades EMBRAPII e empresas dos setores de aço e cimento e apoiar a formação de Alianças Tecnológicas | 27/01/2027        |
+| Pedidos de esclarecimentos                                                                    | Prazo final para envio de dúvidas pelo e- mail da Chamada.                                                                     | 19/02/2027        |
+| Submissão inicial das propostas                                                               | Encaminhamento das propostas e dos documentos obrigatórios pela Unidade Coordenadora, via ticket.                              | 26/02/2027        |
 
 <!-- image -->
 
@@ -1013,52 +1046,76 @@ Esta Chamada será realizada conforme as seguintes etapas, descritas no quadro a
 
 <!-- image -->
 
-| Submissão das propostas da segunda etapa, quando aplicável   | Encaminhamento das propostas com ajustes solicitados e dos documentos atualizados. Oito dias úteis.                                                  | 12/03/2027                                                                    |
-|--------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------|
-| Apresentação online das propostas habilitadas                | Apresentação de todas as propostas habilitadas, incluindo as ajustadas e as dispensadas de ajustes. Dois dias.                                       | 18 e 19/03/2027                                                               |
-| Avaliação da segunda etapa e elaboração dos pareceres finais | Avaliação das propostas e das apresentações, consolidação das notas, do FP, da PF, do enquadramento financeiro e da classificação. cinco dias úteis. | 22 a 29/03/2027                                                               |
-| Resultado preliminar de seleção                              | Divulgação da classificação, das propostas selecionadas e da lista de espera, com disponibilização dos pareceres individuais.                        | 29/03/2027                                                                    |
-| Interposição dos segundos recursos                           | Apresentação de recursos contra o resultado preliminar de seleção. 04 dias úteis.                                                                    | 30/03 a 02/04/2027                                                            |
-| Análise dos segundos recursos                                | Apreciação dos recursos e eventual revisão da avaliação e da classificação. Cinco dias úteis.                                                        | 05 a 09/04/2027                                                               |
-| Resultado final de seleção                                   | Divulgação das propostas selecionadas e da lista de espera após a segunda etapa recursal.                                                            | 12/04/2027                                                                    |
-| Contratação dos projetos                                     | Envio dos Termos assinados pelas Unidades EMBRAPII integrantes das propostas selecionadas e Formalização da contratação                              | Até 90 dias corridos, contados da do resultado final da seleção.              |
-| Conclusão dos projetos                                       | Conclusão da execução e apresentação dos entregáveis obrigatórios.                                                                                   | Até 30 meses de execução do projeto, respeitada a data- limite de 30/11/2029. |
+| Análise da primeira etapa                                                         | Verificação da elegibilidade, enquadramento financeiro e avaliação de mérito: 10 dias úteis.                                                                                                                                                                                                                         | 01 a 12/03/2027   |
+|-----------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------|
+| Resultado preliminar da primeira etapa e encaminhamento de proposições de ajustes | Divulgação da elegibilidade, do enquadramento, das notas, do FP, da PF e da condição de habilitada para a segunda etapa, quando aplicáveis. Disponibilização dos pareceres individuais e encaminhamento de proposições de ajustes às propostas habilitadas, quando aplicável.                                        | 15/03/2027        |
+| Interposição dos primeiros recursos                                               | Apresentação de recursos pelas Unidades Coordenadoras: 03 dias úteis.                                                                                                                                                                                                                                                | 16 a 18/03/2027   |
+| Análise de recursos                                                               | Análise de recursos: 05 dias uteis                                                                                                                                                                                                                                                                                   | 19 a 25/03/2027   |
+| Resultado final primeira etapa e chamamento para segunda etapa                    | Divulgação do resultado da primeira etapa após a análise dos recursos, com indicação das propostas habilitadas para a segunda etapa, disponibilização dos pareceres individuais e convocação para a apresentação online. A divulgação ocorrerá após a conclusão da respectiva análise e a finalização dos pareceres. | 25/03/2027        |
+| Submissão das propostas da segunda etapa, quando aplicável                        | Encaminhamento das propostas com ajustes solicitados e dos documentos atualizados. 08 dias úteis.                                                                                                                                                                                                                    | 07/04/2027        |
+| Apresentação online das propostas habilitadas                                     | Apresentação de todas as propostas habilitadas, incluindo as ajustadas e as dispensadas de ajustes. 02 dias.                                                                                                                                                                                                         | 13 e 14/04/2027   |
+| Avaliação da segunda etapa e elaboração dos pareceres finais                      | Avaliação das propostas e das apresentações, consolidação das notas, do FP, da PF, do enquadramento financeiro e da classificação: 05 dias úteis.                                                                                                                                                                    | 15 a 22/04/2027   |
+| Resultado preliminar de seleção                                                   | Divulgação da classificação, das propostas selecionadas e da lista de espera, com disponibilização dos pareceres individuais. A divulgação ocorrerá após a conclusão da respectiva análise e a finalização dos pareceres.                                                                                            | 22/04/2027        |
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+| Interposição dos segundos recursos   | Apresentação de recursos contra o resultado preliminar de seleção: 04 dias úteis.                                       | 23 a 28/04/2027                                                               |
+|--------------------------------------|-------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------|
+| Análise dos segundos recursos        | Apreciação dos recursos e eventual revisão da avaliação e da classificação: 05 dias úteis.                              | 29/04 a 05/05/2027                                                            |
+| Resultado final de seleção           | Divulgação das propostas selecionadas e da lista de espera após a segunda etapa recursal.                               | 06/05/2027                                                                    |
+| Contratação dos projetos             | Envio dos Termos assinados pelas Unidades EMBRAPII integrantes das propostas selecionadas e Formalização da contratação | Até 90 dias corridos, contados do resultado final da seleção.                 |
+| Conclusão dos projetos               | Conclusão da execução e apresentação dos entregáveis obrigatórios.                                                      | Até 30 meses de execução do projeto, respeitada a data- limite de 04/02/2030. |
+
+* Na contagem dos prazos expressos em dias úteis, exclui-se o dia da divulgação do resultado ou da comunicação que der início ao prazo e inclui-se o dia do vencimento. Consideram-se úteis os dias em que houver expediente na EMBRAPII, observados os feriados e as suspensões de expediente aplicáveis. A abertura e o encerramento de cada etapa observarão as datas do quadro desta seção ou de comunicado oficial que as altere. As propostas, os documentos complementares e os recursos deverão ser protocolados até as 23h59, horário de Brasília, da respectiva data-limite.
 
 ## 16. Acompanhamento técnico
 
 Os projetos apoiados no âmbito desta Chamada serão acompanhados pela EMBRAPII conforme o regramento vigente aplicável aos projetos de PD&amp;I, incluindo o Manual de Operação EMBRAPII e metodologia detalhada na Orientação Operacional nº 03/2026.
 
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
 Além do acompanhamento técnico previsto no Manual de Operação Embrapii e nos demais instrumentos aplicáveis aos projetos de PD&amp;I, os projetos apoiados no âmbito desta Chamada contarão com uma modalidade complementar de acompanhamento baseada na metodologia Stage-gate, em razão de sua natureza estruturante, complexidade tecnológica e importância estratégica para a iniciativa.
 
 A metodologia Stage-gate consistirá na realização de avaliações técnicas presenciais em marcos relevantes da execução dos projetos, com o objetivo de verificar a evolução das atividades de PD&amp;I, a consistência dos resultados parciais, o grau de atendimento às macroentregas previstas e a aderência do projeto aos objetivos estratégicos da Chamada. As avaliações serão programadas pela Embrapii, em articulação com a GIZ, considerando o cronograma de execução aprovado, a finalização de macroentregas relevantes, o avanço do nível de prontidão tecnológica da solução desenvolvida e outros marcos técnicos considerados pertinentes ao acompanhamento do projeto.
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
 
 Cada Stage-gate deverá permitir a análise técnica estruturada do progresso do projeto, incluindo a verificação das evidências geradas, dos resultados experimentais obtidos, das dificuldades enfrentadas, dos riscos tecnológicos e operacionais identificados e das medidas de mitigação adotadas. As visitas presenciais também poderão subsidiar recomendações de ajustes no plano de trabalho, no cronograma de execução, nos indicadores de acompanhamento ou na forma de organização dos resultados, de modo a fortalecer a qualidade técnica do projeto e sua contribuição para a redução de emissões, a circularidade e a preparação de etapas futuras do pipeline de desenvolvimento tecnológico.
 
 Cada projeto será submetido a avaliações Stage-Gate, conforme a Orientação Operacional nº 03/2026. Cada avaliação resultará em decisão fundamentada da Embrapii, em articulação com a GIZ, que poderá ser:
 
 - a) continuidade do projeto, conforme o plano de trabalho aprovado;
-
-b) continuidade condicionada à adoção de ajustes no plano de trabalho, no cronograma ou nas metas, a serem implementados no prazo definido na decisão;
-
+- b) continuidade condicionada à adoção de ajustes no plano de trabalho, no cronograma ou nas metas, a serem implementados no prazo definido na decisão;
 - c) suspensão temporária dos repasses de recursos não reembolsáveis, até o atendimento das condições estabelecidas na decisão;
-
-d) encerramento antecipado do projeto, quando constatada a inviabilidade técnica da rota tecnológica ou o descumprimento reiterado das condições estabelecidas em decisões anteriores.
+- d) encerramento antecipado do projeto, quando constatada a inviabilidade técnica da rota tecnológica ou o descumprimento reiterado das condições estabelecidas em decisões anteriores.
 
 Antes da adoção das decisões previstas nas alíneas "c" e "d", a Unidade Coordenadora será notificada e poderá se manifestar no prazo de 10 (dez) dias úteis.
 
@@ -1066,25 +1123,25 @@ No caso de encerramento antecipado por inviabilidade técnica, será observado o
 
 Os recursos não reembolsáveis não repassados em razão de encerramento antecipado poderão ser destinados ao apoio de proposta da lista de espera, conforme o item 14.3.
 
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
 A Orientação Operacional nº 03/2026 apresentará o detalhamento do modelo operacional do Stage-gate a ser adotado, incluindo suas etapas, critérios de avaliação e procedimentos aplicáveis.
 
 Adicionalmente, os projetos contarão com pelo menos uma avaliação técnica conduzida pelo Instituto Fraunhofer. Essa avaliação terá caráter orientativo, não se confundindo com as decisões das avaliações Stage-gate, e contribuirá para o fortalecimento do projeto, oferecendo recomendações para aprimorar a qualidade técnico-científica, ampliar o impacto estratégico e apoiar a consolidação dos resultados. Para viabilizar esse processo de melhorias contínua, a Unidade deverá disponibilizar as informações, equipes e evidências necessárias, nos prazos e formatos definidos pela EMBRAPII, sem prejuízo do cronograma de execução.
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
 
 ## 17. Ativos de propriedade intelectual e direitos de uso
 
@@ -1106,31 +1163,31 @@ Ao submeter a proposta, as instituições integrantes da Aliança Tecnológica a
 
 O compartilhamento de informações dos projetos com instituições financeiras ou de fomento, para fins de avaliação das etapas subsequentes descritas no Anexo 7, dependerá de autorização prévia da empresa âncora. O compartilhamento de informações confidenciais com quaisquer outros terceiros dependerá de autorização prévia e expressa das instituições integrantes da aliança.
 
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
 A divulgação de resultados em publicações, eventos ou materiais institucionais deverá preservar as informações confidenciais e os resultados passíveis de proteção, conforme os procedimentos definidos no instrumento contratual.
 
 O tratamento de dados pessoais constantes das propostas e dos projetos observará a Lei nº 13.709/2018 - Lei Geral de Proteção de Dados Pessoais (LGPD).
 
 As publicações, apresentações, materiais de divulgação e demais comunicações relativas aos projetos apoiados deverão mencionar o apoio da Embrapii e da Iniciativa Internacional para o Clima (IKI), por meio da GIZ, no âmbito do Programa Induz, e observar as regras de uso de marcas e de identidade visual definidas pela Embrapii e pela GIZ, a serem detalhadas na Orientação Operacional nº 03/2026.
 
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
 ## 19. Submissão das propostas
 
-A proposta deverá ser submetida pela Unidade Coordenadora à EMBRAPII, via sistema de comunicação ticket, até as 23h59, horário de Brasília/DF, do dia 29 de janeiro de 2027, conforme o cronograma estabelecido na Seção 15 desta Chamada.
+A proposta deverá ser submetida pela Unidade Coordenadora à EMBRAPII, via sistema de comunicação ticket, endereçado à Coordenação de Redes de Unidades Embrapii com Título do ticket: Submissão de Proposta da Chamada Interna IKI, até as 23h59, horário de Brasília/DF, do dia 26 de fevereiro de 2027, conforme o cronograma estabelecido na Seção 15 desta Chamada.
 
 A proposta deverá ser apresentada de forma completa, onde constem todos os documentos obrigatórios, utilizando os modelos disponibilizados. Não serão aceitos quaisquer outros documentos além dos solicitados na chamada.
 
@@ -1144,7 +1201,7 @@ Eventuais ajustes nas condições ou no local de demonstração da tecnologia de
 
 Caso a unidade de produção indicada seja uma nova planta (greenfield), a proposta deverá detalhar a localização prevista e os processos a serem implantados, e indicar o ambiente operacional em que será realizada a demonstração correspondente ao TRL 7. Esse ambiente poderá ser outra planta em operação da empresa âncora ou de outra empresa da aliança, ou instalação que reproduza condições operacionais representativas da aplicação prevista, observado o disposto na Seção 10. Para fins de cálculo da redução de emissões, o cenário de referência será a rota convencional de produção do setor, conforme o Anexo 6.
 
-<!-- image -->
+O Formulário de Candidatura (Anexo 3), preenchido conforme o roteiro do Anexo 4, deverá ser encaminhado em arquivo PDF, com limite máximo de 35 (trinta e cinco) páginas para os itens 1 a 11, em formato A4, com fonte Arial tamanho 11, espaçamento simples e margens de 2 cm. A contagem compreenderá todo o conteúdo desses itens, incluindo títulos, textos, tabelas, quadros, figuras e referências bibliográficas. Eventuais páginas de capa, sumário ou separadores também serão computadas. Não serão computados os itens 12 a 15
 
 <!-- image -->
 
@@ -1160,7 +1217,9 @@ Caso a unidade de produção indicada seja uma nova planta (greenfield), a propo
 
 <!-- image -->
 
-O Formulário de Candidatura (Anexo 3), preenchido conforme o roteiro do Anexo 4, deverá ser encaminhado em arquivo PDF, com limite máximo de 35 (trinta e cinco) páginas para os itens 1 a 11, em formato A4, com fonte Arial tamanho 11, espaçamento simples e margens de 2 cm. A contagem compreenderá todo o conteúdo desses itens, incluindo títulos, textos, tabelas, quadros, figuras e referências bibliográficas. Eventuais páginas de capa, sumário ou separadores também serão computadas. Não serão computados os itens 12 a 15 do formulário nem os demais documentos exigidos nesta Seção, que deverão observar as respectivas condições de apresentação.
+<!-- image -->
+
+do formulário nem os demais documentos exigidos nesta Seção, que deverão observar as respectivas condições de apresentação.
 
 O limite de páginas constitui um teto, não sendo necessário utilizá-lo integralmente. As informações deverão ser apresentadas de forma objetiva, evitando repetições entre os itens do formulário. Quando necessário, deverão ser feitas remissões ao item em que a informação já foi apresentada. O formulário deverá ser datado e assinado pelo(a) Coordenador(a) da Unidade Coordenadora, admitida a assinatura eletrônica. O formulário que exceder o limite de páginas ou não estiver devidamente datado e assinado será desclassificado.
 
@@ -1178,22 +1237,6 @@ Para fins de submissão, os anexos desta Chamada têm funções complementares e
 - Anexo 8: contém o modelo de carta de manifestação de interesse e compromisso das empresas integrantes da aliança, incluindo o compromisso de aporte ao projeto e o interesse na continuidade em etapas subsequentes.
 - Anexo 9: Termo de Adesão
 
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
 A proposta deverá ser instruída com todos os documentos obrigatórios indicados nesta seção, observando-se o conteúdo mínimo, os modelos aplicáveis e as orientações específicas constantes dos respectivos anexos.
 
 Os seguintes documentos devem compor as propostas:
@@ -1201,11 +1244,28 @@ Os seguintes documentos devem compor as propostas:
 - a. Formulário de candidatura: conforme modelo do Anexo 3, preenchido de acordo com o roteiro do Anexo 4 e observados os requisitos técnicos do Anexo 1;
 - b. Memória de cálculo da estimativa de redução de emissões: conforme as orientações do Anexo 6;
 - c. Declaração de responsabilidade socioambiental: conforme modelo do Anexo 5, preenchida e assinada por todas as empresas e Unidades Embrapii da aliança;
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
 - d. Carta de manifestação de interesse e compromisso: conforme modelo do Anexo 8, assinada pelo representante legal de cada empresa integrante da aliança;
 - e. Instrumentos contratuais da Aliança: instrumentos assinados pelas respectivas partes, formalizando as relações entre as Unidades EMBRAPII e as empresas participantes, conforme os requisitos da Seção 4.
 - f. Documentação das empresas: extrato do CNPJ, Certidão Negativa de Débitos (CND) ou Certidão Positiva com Efeitos de Negativa (CPEN) e contrato social de cada empresa integrante da aliança. As empresas participantes deverão ter atividade econômica compatível com o seu papel no projeto.
 - g. Documentos de comprometimento climático da empresa âncora: plano de descarbonização, projetos e documentos oficiais da empresa que comprovem o comprometimento da empresa na descarbonização, tais como: metas Net Zero validadas por instituição reconhecida (ex. SBTi), inventário de emissões estruturado formalizado pela empresa, compromissos declaratórios públicos são exemplos de documentos comprobatórios;
-- g) Comprovação da experiência prévia da Unidade Embrapii: documentos que comprovem o atendimento ao requisito previsto na Seção 3, acompanhados das informações solicitadas no item 8 do Anexo 3.
+- h. Comprovação da experiência prévia da Unidade Embrapii: documentos que comprovem o atendimento ao requisito previsto na Seção 3, acompanhados das informações solicitadas no item 8 do Anexo 3.
 
 ## Documentos comprobatórios complementares, quando existentes:
 
@@ -1216,33 +1276,33 @@ Os seguintes documentos devem compor as propostas:
 
 Os documentos comprobatórios complementares deverão ser encaminhados em arquivo PDF único, limitado a 30 (trinta) páginas, não computadas no limite estabelecido para o Formulário de Candidatura nesta Seção. Deverão ser selecionados os conteúdos diretamente relacionados à comprovação das informações da proposta, admitida a apresentação de trechos de documentos, desde que preservadas a identificação da fonte e as informações necessárias à sua compreensão. Caso a EMBRAPII divulgue oficialmente a ampliação do limite de páginas, o novo limite será aplicado a todas as proponentes. A proposta cujo arquivo de documentos comprobatórios complementares exceder o limite estabelecido, ou o novo limite oficialmente divulgado, será desclassificada.
 
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
 Eventuais solicitações de ampliação do limite de páginas dos documentos comprobatórios complementares deverão ser apresentadas pelo canal de esclarecimentos, dentro do prazo previsto para esclarecimento de dúvidas no cronograma, acompanhadas de justificativa. Caso acolhidas pela EMBRAPII, a ampliação será divulgada pelos canais oficiais da Chamada e aplicada a todas as proponentes. O encaminhamento da solicitação não autoriza o envio de páginas adicionais enquanto a alteração não for oficialmente divulgada.
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
 
 ## 20. Observações
 
 O envio da proposta pela instituição proponente implica o conhecimento dos documentos e a concordância integral com os termos e regras desta Chamada, bem como o compromisso da Unidade Embrapii em cumprir as atividades previstas no plano de trabalho submetido, conforme descritas neste documento e em seus anexos.
 
-Esclarecimentos sobre esta chamada poderão ser feitos, exclusivamente pelo e-mail chamada.iki2026@embrapii.org.br até 5 (cinco) dias úteis antes da data limite para submissão das propostas.
+Esclarecimentos sobre esta chamada poderão ser feitos, exclusivamente pelo e-mail chamada.iki2026@embrapii.org.br conforme prazo previsto no cronograma da seção 15.
 
 Esta Chamada Interna poderá ser suspensa ou interrompida, e os prazos do processo de seleção revistos, a qualquer tempo e a juízo exclusivo da Embrapii, sem qualquer indenização aos participantes.
 
 Quaisquer questões omissas relativas aos Projetos de Alto Impacto serão deliberadas pela Embrapii.
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
 
 <!-- image -->
 
@@ -1451,8 +1511,6 @@ Os projetos apoiados no âmbito desta chamada deverão apresentar resultados té
 
 <!-- image -->
 
-<!-- image -->
-
 ## ANEXO 2 - Lista não exaustiva de tecnologias de referência para a descarbonização para os setores de aço e cimento
 
 Este Anexo apresenta, em caráter referencial, uma lista de tecnologias elegíveis no âmbito da Chamada. A lista não é exaustiva, podendo ser consideradas outras tecnologias nela não contempladas, desde que atendam aos requisitos e às condições estabelecidos na Chamada.
@@ -1508,12 +1566,12 @@ Este Anexo apresenta, em caráter referencial, uma lista de tecnologias elegíve
 
 ## Setor cimenteiro
 
-| Etapa    | Tecnologia                                      | Descrição da Tecnologia                                                                                                                                                                                                                                                                                                                                                                                                                                             |
-|----------|-------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Processo | Eletrificação da calcinação de argila/xisto     | Aplicação de aquecimento elétrico via elementos resistivos ou plasma no processo de calcinação de argilas utilizadas como SCMs (Supplementary Cementitious Materials). Esta tecnologia elimina o uso de combustíveis fósseis nesta etapa, permitindo o uso de eletricidade renovável e melhorando a eficiência energética do sistema. Pode levar a uma redução de até 50% nas emissões de CO₂ por tonelada de cimento, especialmente quando integrada a sistemas de |
-| Produto  | Cimento celular de baixo carbono (geopolímeros) | controle térmico e fontes de energia limpa. Desenvolvimento de cimentos alternativos com ligações químicas distintas das encontradas no clínquer Portland comum, baseados em geopolímeros quimicamente ativados. Estas formulações utilizam resíduos industriais, oferecendo potencial de redução de 70 a 80% nas emissões de CO₂ em comparação ao cimento Portland convencional.                                                                                   |
-| Produto  | Cimento com fases minerais de baixa energia     | Substituição do clínquer Portland por fases minerais como belita e outros componentes com menor energia incorporada. Esta abordagem é aplicável à formulação de concreto estrutural e elementos pré-moldados, reduzindo significativamente a demanda de energia térmica do processo de produção.                                                                                                                                                                    |
-| Produto  | Cimento com argila calcinada e calcário         | Uso de argila calcinada de baixo teor de caulinita combinada com calcário, gerando reações sinérgicas que permitem alta substituição de                                                                                                                                                                                                                                                                                                                             |
+| Etapa    | Tecnologia                                      | Descrição da Tecnologia                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
+|----------|-------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Processo | Eletrificação da calcinação de argila/xisto     | Aplicação de aquecimento elétrico via elementos resistivos ou plasma no processo de calcinação de argilas utilizadas como SCMs (Supplementary Cementitious Materials). Esta tecnologia elimina o uso de combustíveis fósseis nesta etapa, permitindo o uso de eletricidade renovável e melhorando a eficiência energética do sistema. Pode levar a uma redução de até 50% nas emissões de CO₂ por tonelada de cimento, especialmente quando integrada a sistemas de controle térmico e fontes de energia limpa. |
+| Produto  | Cimento celular de baixo carbono (geopolímeros) | Desenvolvimento de cimentos alternativos com ligações químicas distintas das encontradas no clínquer Portland comum, baseados em geopolímeros quimicamente ativados. Estas formulações utilizam resíduos industriais, oferecendo potencial de redução de 70 a 80% nas emissões de CO₂ em comparação ao cimento Portland convencional.                                                                                                                                                                           |
+| Produto  | Cimento com fases minerais de baixa energia     | Substituição do clínquer Portland por fases minerais como belita e outros componentes com menor energia incorporada. Esta abordagem é aplicável à formulação de concreto estrutural e elementos pré-moldados, reduzindo significativamente a demanda de energia térmica do processo de produção.                                                                                                                                                                                                                |
+| Produto  | Cimento com argila calcinada e calcário         | Uso de argila calcinada de baixo teor de caulinita combinada com calcário, gerando reações sinérgicas que permitem alta substituição de                                                                                                                                                                                                                                                                                                                                                                         |
 
 <!-- image -->
 
@@ -1640,21 +1698,10 @@ Quando a demonstração ocorrer em outra instalação, justificar sua utilizaç�
 
 ## 1.1 IDENTIFICAÇÃO DAS UNIDADES EMBRAPII - Replicar tantas quanto forem as Unidades que fazem parte da Aliança
 
-UNIDADE EMBRAPII
-
-PAPEL NA ALIANÇA
-
-COORDENADOR(A) DO PROJETO NA UNIDADE
-
-- [ ] ( ) Coordenadora ( ) Coexecutora
-
-CARGO
-
-E-MAIL
-
-TELEFONE
-
-1.2 IDENTIFICAÇÃO DAS EMPRESAS PARTICIPANTES DA ALIANÇA - Replicar tantas quanto forem as empresas participantes
+| UNIDADE EMBRAPII                     | PAPEL NA ALIANÇA ( ) Coordenadora ( ) Coexecutora   |
+|--------------------------------------|-----------------------------------------------------|
+| COORDENADOR(A) DO PROJETO NA UNIDADE | CARGO                                               |
+| E-MAIL                               | TELEFONE                                            |
 
 <!-- image -->
 
@@ -1663,18 +1710,20 @@ TELEFONE
 <!-- image -->
 
 <!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+## 1.2 IDENTIFICAÇÃO DAS EMPRESAS PARTICIPANTES DA ALIANÇA - Replicar tantas quanto forem as empresas participantes
 
 ## EMPRESA 1
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
 
 NOME DA EMPRESA
 
@@ -1831,9 +1880,8 @@ Deverão ser apresentados:
 
 - g) Hipóteses que serão avaliadas;
 - i) Para propostas na faixa de apoio superior a 60%: intensidade de emissões estimada com a tecnologia implantada (kg CO₂e por tonelada de aço bruto ou de material cimentício), fração de sucata ou fator clínquer considerado e limite near-zero aplicável, conforme o Anexo 1;
-- j) j) Outros benefícios ambientais, não considerados no cálculo da redução de emissões (quando aplicável): aumento da circularidade e da eficiência energética;
+- j) Outros benefícios ambientais, não considerados no cálculo da redução de emissões (quando aplicável): aumento da circularidade e da eficiência energética;
 - k) Forma como o projeto gerará dados adicionais para refinar ou validar a estimativa ao longo da execução;
-- l) Forma como o projeto gerará dados adicionais para refinar ou validar a estimativa ao longo da execução.
 
 - h) Descrição das evidências que suportam a estimativa;
 
@@ -2009,15 +2057,7 @@ Independentemente da existência de metas, informar:
 
 Valor total do projeto (R$):
 
-Recursos IKI (R$ e %):
-
-Recursos Embrapii (R$ e %):
-
-Contrapartida das Unidades Embrapii (R$ e %):
-
-Aporte da(s) empresa(s) (R$ e %):
-
-<!-- image -->
+Recursos IKI (R$ e %): Recursos Embrapii (R$ e %): Contrapartida das Unidades Embrapii (R$ e %): Aporte da(s) empresa(s) (R$ e %):
 
 Os valores deverão observar os limites percentuais da faixa de apoio indicada no item 1, conforme a Tabela 1 e as condições da Seção 5 da Chamada. O aporte solicitado ao IKI deverá ser igual à soma do aporte solicitado à EMBRAPII com a contrapartida das Unidades EMBRAPII, incluída a contrapartida não financeira, valorada conforme a metodologia do Manual de Operação EMBRAPII.
 
@@ -2047,8 +2087,6 @@ Recomenda-se que cada macroentrega explicite sua contribuição para o avanço d
 
 ## UNIDADE COORDENADORA:
 
-<!-- image -->
-
 | MACRO- ENTREGA   | ETAPA   | TRL ESPERADO   | ESPECIFICAÇÃO   | INDICADOR FÍSICO - UNIDADE DE MEDIDA   | INDICADOR FÍSICO - QTDE.   | EVIDÊNCIA DE COMPROVAÇÃO   | PREVISÃO DE EXECUÇÃO (MÊS DO PROJETO) - INÍCIO   | PREVISÃO DE EXECUÇÃO (MÊS DO PROJETO) - TÉRMINO   |
 |------------------|---------|----------------|-----------------|----------------------------------------|----------------------------|----------------------------|--------------------------------------------------|---------------------------------------------------|
 | M1               | M1.1    |                |                 |                                        |                            |                            |                                                  |                                                   |
@@ -2061,30 +2099,9 @@ Recomenda-se que cada macroentrega explicite sua contribuição para o avanço d
 
 ## UNIDADE EMBRAPII COEXECUTORA:
 
-| MACRO- ENTREGA   | ETAPA   | TRL ESPERADO ESPECIFICAÇÃO   | INDICADOR FÍSICO - UNIDADE DE MEDIDA QTDE.   | EVIDÊNCIA DE COMPROVAÇÃO   | PREVISÃO DE EXECUÇÃO (MÊS DO PROJETO) - INÍCIO   | PREVISÃO DE EXECUÇÃO (MÊS DO PROJETO) - TÉRMINO   |
-|------------------|---------|------------------------------|----------------------------------------------|----------------------------|--------------------------------------------------|---------------------------------------------------|
-| M1               | M1.1    |                              |                                              |                            |                                                  |                                                   |
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
 | MACRO- ENTREGA   | ETAPA   | TRL ESPERADO   | ESPECIFICAÇÃO   | INDICADOR FÍSICO - UNIDADE DE MEDIDA   | INDICADOR FÍSICO - QTDE.   | EVIDÊNCIA DE COMPROVAÇÃO   | PREVISÃO DE EXECUÇÃO (MÊS DO PROJETO) - INÍCIO   | PREVISÃO DE EXECUÇÃO (MÊS DO PROJETO) - TÉRMINO   |
 |------------------|---------|----------------|-----------------|----------------------------------------|----------------------------|----------------------------|--------------------------------------------------|---------------------------------------------------|
+| M1               | M1.1    |                |                 |                                        |                            |                            |                                                  |                                                   |
 |                  | M1.2    |                |                 |                                        |                            |                            |                                                  |                                                   |
 | M2               | M2.1    |                |                 |                                        |                            |                            |                                                  |                                                   |
 |                  | M2.2    |                |                 |                                        |                            |                            |                                                  |                                                   |
@@ -2106,7 +2123,7 @@ Recomenda-se que cada macroentrega explicite sua contribuição para o avanço d
 - b) TRL esperado: nível de prontidão tecnológica a ser alcançado ao término da etapa. A última macroentrega do projeto deve prever o alcance do TRL 7;
 - c) Indicador físico: Indicador físico: unidade de medida e quantidade que permitam verificar objetivamente a conclusão da etapa. Exemplos: unidade de medida "relatório técnico" e quantidade "1"; unidade de medida "ensaio realizado" e quantidade "12"; unidade de medida "protótipo validado" e quantidade "1";
 - d) Evidência de comprovação: documento ou resultado a ser apresentado para comprovar a conclusão da etapa (ex.: relatório de ensaios, memória de cálculo, balanço de massa e energia, registro de testes, estimativa atualizada de redução de emissões);
-- e) Previsão de execução: informar os meses de início e término de cada etapa (ex.: mês 1 ao mês 6), considerando como mês 1 o mês de início da execução do projeto, conforme estabelecido no instrumento contratual. O prazo total não poderá exceder 30 meses nem ultrapassar a data-limite de 30/11/2029, definida em função da vigência do Programa INDUZ;
+- e) Previsão de execução: informar os meses de início e término de cada etapa (ex.: mês 1 ao mês 6), considerando como mês 1 o mês de início da execução do projeto, conforme estabelecido no instrumento contratual. O prazo total não poderá exceder 30 meses nem ultrapassar a data-limite de 04/02/2030, definida em função da vigência do Programa INDUZ;
 - f) As macroentregas deverão ser compatíveis com o cronograma físico-financeiro e servirão de referência para o acompanhamento técnico, inclusive para as avaliações presenciais no modelo Stage-Gate;
 - g) Os entregáveis obrigatórios previstos na Seção 10.1 da Chamada deverão estar contemplados nas macroentregas, com a indicação da etapa em que cada um será apresentado.
 13. APLICAÇÃO DE RECURSOS POR UNIDADE (Especifique, para cada Unidade Embrapii, as rubricas em que se estima que sejam aplicados os recursos previstos para o projeto, indicando a origem (IKI, Embrapii, Unidade Embrapii ou empresas), os valores totais e os percentuais correspondentes. Em caso de aprovação da proposta, poderá haver necessidade de detalhamento das informações com vistas à solicitação da liberação dos recursos.)
@@ -2174,83 +2191,85 @@ Recomenda-se que cada macroentrega explicite sua contribuição para o avanço d
 | TOTAL GERAL                                                      |                     |                          |                         |                            |              |
 | PARTICIPAÇÃO NO TOTAL (%)                                        |                     |                          |                         |                            | 100%         |
 
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
 ## Observações:
 
 - a) Informar os valores em reais (R$), por fonte de recurso, referentes às atividades executadas por esta Unidade Embrapii;
 - b) Fica vedada a aquisição de equipamentos e material permanente não destinados à execução do projeto;
 - c) Não é permitida a utilização de recursos, de nenhuma das fontes, para obras civis ou ampliação/criação de instalações físicas da Unidade Embrapii;
 - d) A verificação dos percentuais de participação de cada fonte em relação à faixa de apoio da Tabela 1 da Chamada será realizada sobre o orçamento consolidado (item 14).
+14. APLICAÇÃO DE RECURSOS CONSOLIDADO (Consolide os valores das Unidades Embrapii informados no item 13, indicando por rubrica a origem dos recursos (IKI, Embrapii, Unidade Embrapii ou empresas), os valores totais e os percentuais correspondentes. Os valores deste item devem coincidir com a soma dos valores do item 13 e com o orçamento
 
-14. APLICAÇÃO DE RECURSOS CONSOLIDADO (Consolide os valores das Unidades Embrapii informados no item 13, indicando por rubrica a origem dos recursos (IKI, Embrapii, Unidade Embrapii ou empresas), os valores totais e os percentuais correspondentes. Os valores deste item devem coincidir com a soma dos valores do item 13 e com o orçamento resumido do item 11. Em caso de aprovação da proposta, poderá haver necessidade de detalhamento das informações com vistas à solicitação da liberação dos recursos).
+<!-- image -->
 
-| DISCRIMINAÇÃO                                                    | RECURSOS IKI (R$)         | RECURSOS EMBRAPII (R$)    | RECURSOS UNIDADE (R$)     | RECURSOS EMPRESA(S) (R$)   | TOTAL (R$)   |
-|------------------------------------------------------------------|---------------------------|---------------------------|---------------------------|----------------------------|--------------|
-| Pessoal                                                          |                           |                           |                           |                            |              |
-| Material de consumo                                              |                           |                           |                           |                            |              |
-| Diárias                                                          |                           |                           |                           |                            |              |
-| Passagens e despesas de locomoção                                |                           |                           |                           |                            |              |
-| Serviços de terceiros - Pessoa Física                            |                           |                           |                           |                            |              |
-| Serviços de terceiros - Pessoa Jurídica                          |                           |                           |                           |                            |              |
-| Despesas de suporte operacional                                  |                           |                           |                           |                            |              |
-| Outras despesas correntes                                        |                           |                           |                           |                            |              |
-| SUBTOTAL - DESPESAS CORRENTES                                    |                           |                           |                           |                            |              |
-| Equipamentos e material permanente (inclui licenças de software) |                           |                           |                           |                            |              |
-| SUBTOTAL - DESPESAS DE CAPITAL                                   |                           |                           |                           |                            |              |
-| TOTAL GERAL                                                      |                           |                           |                           |                            |              |
-| PARTICIPAÇÃO NO TOTAL (%)                                        | PARTICIPAÇÃO NO TOTAL (%) | PARTICIPAÇÃO NO TOTAL (%) | PARTICIPAÇÃO NO TOTAL (%) |                            | 100%         |
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+resumido do item 11. Em caso de aprovação da proposta, poderá haver necessidade de detalhamento das informações com vistas à solicitação da liberação dos recursos).
+
+| DISCRIMINAÇÃO                                                    | RECURSOS IKI (R$)   | RECURSOS EMBRAPII (R$)   | RECURSOS UNIDADE (R$)   | RECURSOS EMPRESA(S) (R$)   | TOTAL (R$)   |
+|------------------------------------------------------------------|---------------------|--------------------------|-------------------------|----------------------------|--------------|
+| Pessoal                                                          |                     |                          |                         |                            |              |
+| Material de consumo                                              |                     |                          |                         |                            |              |
+| Diárias                                                          |                     |                          |                         |                            |              |
+| Passagens e despesas de locomoção                                |                     |                          |                         |                            |              |
+| Serviços de terceiros - Pessoa Física                            |                     |                          |                         |                            |              |
+| Serviços de terceiros - Pessoa Jurídica                          |                     |                          |                         |                            |              |
+| Despesas de suporte operacional                                  |                     |                          |                         |                            |              |
+| Outras despesas correntes                                        |                     |                          |                         |                            |              |
+| SUBTOTAL - DESPESAS CORRENTES                                    |                     |                          |                         |                            |              |
+| Equipamentos e material permanente (inclui licenças de software) |                     |                          |                         |                            |              |
+| SUBTOTAL - DESPESAS DE CAPITAL                                   |                     |                          |                         |                            |              |
+| TOTAL GERAL                                                      |                     |                          |                         |                            |              |
+| PARTICIPAÇÃO NO TOTAL (%)                                        |                     |                          |                         |                            | 100%         |
 
 ## Observações:
 
 - a. Os valores deste quadro devem corresponder à soma dos valores informados pelas Unidades Embrapii no item 13 e coincidir com o orçamento resumido do item 11;
 - b. Os percentuais de participação de cada fonte deverão observar os limites da faixa de apoio indicada na proposta, conforme a Tabela 1 da Chamada;
-- c. Os valores deverão observar as condições da Seção 5: o aporte solicitado ao IKI deverá ser igual à soma do aporte solicitado à EMBRAPII com a contrapartida das Unidades
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-EMBRAPII, incluída a contrapartida não financeira, valorada conforme a metodologia do Manual de Operação EMBRAPII.
+- c. Os valores deverão observar as condições da Seção 5: o aporte solicitado ao IKI deverá ser igual à soma do aporte solicitado à EMBRAPII com a contrapartida das Unidades EMBRAPII, incluída a contrapartida não financeira, valorada conforme a metodologia do Manual de Operação EMBRAPII.
 
 ## 15. DECLARAÇÕES
 
-Declaramos que:
+## Declaramos que:
 
 - Nenhuma das empresas integrantes da aliança encontra-se em processo de falência (ou de recuperação judicial);
 - A unidade de produção indicada nesta proposta não integra outra proposta submetida a esta Chamada;
 - Temos ciência do contrato firmado entre a Embrapii e a GIZ e do modelo de Termo de Adesão (Anexo 9), conforme o item 4 da Chamada;
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
 - As informações prestadas são verdadeiras e consistentes com os documentos anexados à proposta;
 - A proposta atende aos requisitos desta Chamada;
 - Estamos cientes de que inconsistências poderão impactar a avaliação.
 
-Local e data:
+## Local e data:
 
 Nome do(a) Coordenador(a) da Unidade Embrapii Coordenadora:
 
@@ -2294,23 +2313,23 @@ Assinatura:
 
 ## 3. RELAÇÃO ENTRE OS ITENS DO FORMULÁRIO E A AVALIAÇÃO
 
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
 O quadro a seguir indica, para cada item do formulário, a etapa de análise ou o critério de avaliação de mérito em que as informações serão consideradas. Ele permite ao proponente identificar quais informações serão determinantes para o enquadramento e para a pontuação da proposta.
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
 
 Os critérios RGI, CPC, QCE, GCC e CI serão pontuados conforme a escala qualitativa de 0 a 5 prevista no item 14.2 da Chamada, considerando as informações e evidências apresentadas.
 
@@ -2322,6 +2341,7 @@ A nota bruta de PRE será atribuída conforme a escala percentual específica do
 
 - Cada proposta deverá identificar uma única unidade de produção de aplicação da tecnologia, informando seu nome, a empresa responsável, a localização e se é existente (brownfield) ou nova (greenfield). Para plantas novas, informar a localização prevista, os processos planejados e os dados disponíveis para caracterizá-las.
 - Identificar separadamente o local de demonstração da tecnologia, indicando se corresponde à própria unidade de produção de aplicação ou a outra instalação. Quando os locais forem distintos, informar o nome, a instituição responsável e a localização da instalação de demonstração, apresentando a justificativa técnica no subitem 3.1. A indicação de outra instalação para demonstração não caracteriza substituição da unidade de produção de aplicação.
+- Uma mesma empresa poderá participar de mais de uma proposta, desde que cada uma se refira a uma unidade de produção distinta. Se a mesma unidade de produção
 
 <!-- image -->
 
@@ -2339,7 +2359,7 @@ A nota bruta de PRE será atribuída conforme a escala percentual específica do
 
 <!-- image -->
 
-- Uma mesma empresa poderá participar de mais de uma proposta, desde que cada uma se refira a uma unidade de produção distinta. Se a mesma unidade de produção for indicada em mais de uma proposta, será considerada a proposta com o maior potencial de redução de emissões, conforme a Seção 19.;
+- for indicada em mais de uma proposta, será considerada a proposta com o maior potencial de redução de emissões, conforme a Seção 19.;
 - A faixa de apoio pretendida deve corresponder ao percentual de redução calculado no item 4;
 - As evidências do TRL inicial devem ser apresentadas no subitem 3.1.
 
@@ -2440,6 +2460,7 @@ Item 11 - Orçamento resumido: observar os limites percentuais da Tabela 1 e as 
 - Percentual de redução plausível inferior ao mínimo da Tabela 1;
 - Unidade de produção indicada em mais de uma proposta;
 - Omissão das informações específicas exigidas para rotas de transição, CCUS, hidrogênio ou biomassa (item 3);
+- Formulário de Candidatura ou arquivo de documentos comprobatórios complementares que exceda o respectivo limite de páginas estabelecido na Seção 19
 
 <!-- image -->
 
@@ -2457,7 +2478,7 @@ Item 11 - Orçamento resumido: observar os limites percentuais da Tabela 1 e as 
 
 <!-- image -->
 
-- Formulário de Candidatura ou arquivo de documentos comprobatórios complementares que exceda o respectivo limite de páginas estabelecido na Seção 19 da Chamada, observadas eventuais ampliações oficialmente divulgadas pela EMBRAPII.
+da Chamada, observadas eventuais ampliações oficialmente divulgadas pela EMBRAPII.
 
 ## 6. ENVIO E PRAZOS
 
@@ -2705,7 +2726,7 @@ Exclusivamente para startups que optarem por participar sem aporte financeiro, s
 
 (Preenchimento obrigatório para a empresa âncora e facultativo para as demais empresas.)
 
-A empresa reconhece a relevância estratégica do projeto para o desenvolvimento e a validação da rota tecnológica proposta, especialmente quanto ao seu potencial de contribuir para a mitigação de CO2e, o aumento da eficiência de processos, o uso eficiente de recursos e/ou a circularidade nos setores de aço ou cimento (indicar o setor, de acordo com o tema da proposta).
+A empresa reconhece a relevância estratégica do projeto para o desenvolvimento e a validação da rota tecnológica proposta, especialmente quanto ao seu potencial de contribuir para a mitigação de CO2e, o aumento da eficiência de processos, o uso eficiente de recursos
 
 <!-- image -->
 
@@ -2722,6 +2743,8 @@ A empresa reconhece a relevância estratégica do projeto para o desenvolvimento
 <!-- image -->
 
 <!-- image -->
+
+e/ou a circularidade nos setores de aço ou cimento (indicar o setor, de acordo com o tema da proposta).
 
 A empresa compromete-se a acompanhar e avaliar os resultados técnicos e tecnológicos obtidos ao longo do projeto e declara seu interesse em, a partir dos resultados, das evidências de desempenho e do nível de TRL alcançados.
 
@@ -2803,7 +2826,7 @@ resolvem celebrar o presente TERMO DE ADESÃO E COMPROMISSO, mediante as cláusu
 
 2.2. A UNIDADE EMBRAPII obriga-se a adotar todos os procedimentos, controles e providências que se mostrem necessários para permitir à EMBRAPII cumprir suas obrigações perante a GIZ, especialmente aquelas relacionadas à execução técnica e financeira; aquisições e contratações; registros contábeis e documentais; comprovação de despesas; monitoramento e reporte; auditorias e inspeções; comunicação e visibilidade; proteção de dados; salvaguardas ambientais e sociais; igualdade de gênero; integridade e prevenção à corrupção; conflitos de interesse; sanções e embargos; inventário de bens; direitos de uso sobre resultados; e restituição de recursos.
 
-2.3. A adesão da UNIDADE EMBRAPII às disposições do Grant Agreement, nos termos deste instrumento, tem por finalidade assegurar o cumprimento das obrigações operacionais e de conformidade assumidas pela EMBRAPII perante a GIZ. As obrigações da UNIDADE EMBRAPII são assumidas perante a EMBRAPII, não implicando relação contratual direta com a GIZ.
+2.3. A adesão da UNIDADE EMBRAPII às disposições do Grant Agreement, nos termos deste instrumento, tem por finalidade assegurar o cumprimento das obrigações operacionais e de conformidade assumidas pela EMBRAPII perante a GIZ.
 
 As obrigações previstas neste Termo são assumidas pela UNIDADE EMBRAPII perante a EMBRAPII, não estabelecendo relação contratual direta entre a UNIDADE EMBRAPII e a GIZ nem tornando a UNIDADE parte do Grant Agreement.
 
@@ -2817,23 +2840,21 @@ As obrigações previstas neste Termo são assumidas pela UNIDADE EMBRAPII peran
 
 3.3. As atualizações das políticas de comunicação e visibilidade, salvaguardas, critérios de exclusão e estratégia de gênero da IKI serão observadas pela UNIDADE a partir de sua comunicação pela EMBRAPII, quando sua aplicação ao Programa decorrer do próprio Grant Agreement.
 
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
 3.4. Em caso de dúvida, divergência ou aparente incompatibilidade entre as regras aplicáveis, a UNIDADE deverá consultar previamente a EMBRAPII e se abster de praticar o ato ou realizar a despesa até o recebimento da orientação correspondente, sempre observada a legislação brasileira de aplicação obrigatória.
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
 
 ## CLÁUSULA QUARTA - DA UTILIZAÇÃO E DO CONTROLE DOS RECURSOS
 
@@ -2841,7 +2862,7 @@ As obrigações previstas neste Termo são assumidas pela UNIDADE EMBRAPII peran
 
 4.2. Os recursos deverão ser utilizados de forma eficiente, econômica e estritamente vinculada aos objetivos do projeto, sendo vedado o duplo financiamento da mesma despesa.
 
-4.3. A UNIDADE deverá manter identificação e controle segregados e rastreáveis dos recursos e despesas relativos ao projeto, mediante conta, centro de custo, unidade contábil ou mecanismo equivalente que permita sua individualização.
+4.3. A UNIDADE deverá manter identificação e controle segregados e rastreáveis dos recursos e despesas relativos ao projeto, mediante conta, centro de custo, unidade contábil ou mecanismo equivalente que permita sua individualização. Os mecanismos de controle contábil complementam a segregação bancária. A Unidade deverá manter as contas bancárias exclusivas exigidas pela Orientação Operacional nº 03/2026, com segregação por fonte conforme ali especificado.
 
 4.4. Somente poderão ser reconhecidos como custos do projeto aqueles efetivamente incorridos, elegíveis, previstos no orçamento e devidamente comprovados.
 
@@ -2859,25 +2880,27 @@ As obrigações previstas neste Termo são assumidas pela UNIDADE EMBRAPII peran
 
 5.4. A realização de novo repasse poderá ser condicionada à apresentação das informações financeiras e técnicas devidas, à regularidade da execução e à adequada comprovação dos recursos anteriormente recebidos.
 
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
 ## CLÁUSULA SEXTA - DOS REGISTROS CONTÁBEIS E DA COMPROVAÇÃO DAS DESPESAS
 
 6.1. Todas as despesas deverão possuir documentação idônea, suficiente e rastreável que permita verificar a natureza, o valor, a data, o beneficiário ou fornecedor, a vinculação ao projeto e a correspondente rubrica orçamentária.
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
 
 6.2. Cada documento comprobatório deverá possuir identificação única nos registros da UNIDADE e ser registrado individualmente e em ordem cronológica.
 
@@ -2899,25 +2922,23 @@ As obrigações previstas neste Termo são assumidas pela UNIDADE EMBRAPII peran
 
 7.4. Os registros deverão conter, no mínimo, identificação do profissional, função, período, dias e horas efetivamente dedicadas ao projeto e demais informações necessárias à comprovação da parcela do custo imputada.
 
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
 7.5. A UNIDADE utilizará os modelos de cálculo de custos salariais e timesheets estabelecidos para o Programa ou modelos próprios que contenham informações equivalentes, quando previamente aceitos pela EMBRAPII.
 
 7.6. Folhas de pagamento, contratos, comprovantes de encargos e demais documentos pertinentes deverão ser mantidos pela UNIDADE e disponibilizados quando solicitados.
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
 
 ## CLÁUSULA OITAVA - DAS AQUISIÇÕES E CONTRATAÇÕES
 
@@ -2941,67 +2962,71 @@ c) O Manual de Operação EMBRAPII.
 
 8.7. Os termos de referência, especificações e critérios de seleção deverão ser objetivos, proporcionais e não poderão ser direcionados injustificadamente a determinado fornecedor, produto ou prestador.
 
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-- 8.8. As decisões relativas ao processo de contratação, as pessoas envolvidas, as propostas recebidas, os critérios aplicados e a justificativa da decisão deverão ser integralmente documentadas, utilizando-se o Annex 4b - Procurement Documentation Template ou outro instrumento expressamente aceito pela EMBRAPII que contenha, no mínimo, as mesmas informações.
+8.8. As decisões relativas ao processo de contratação, as pessoas envolvidas, as propostas recebidas, os critérios aplicados e a justificativa da decisão deverão ser integralmente documentadas, utilizando-se o Annex 4b - Procurement Documentation Template ou outro instrumento expressamente aceito pela EMBRAPII que contenha, no mínimo, as mesmas informações.
 
 8.9. A UNIDADE deverá assegurar preços e condições compatíveis com o mercado e demonstrar a economicidade da contratação.
 
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
 ## CLÁUSULA NONA - DAS CONSEQUÊNCIAS DE IRREGULARIDADES NAS CONTRATAÇÕES
 
-- 9.1. A inobservância dos procedimentos de aquisição e contratação poderá resultar na inelegibilidade total ou parcial da despesa.
-- 9.2. Quando a GIZ ou a EMBRAPII considerar despesa inelegível em decorrência de ato ou omissão imputável à UNIDADE, esta será responsável pela correspondente recomposição ou restituição dos recursos.
+9.1. A inobservância dos procedimentos de aquisição e contratação poderá resultar na inelegibilidade total ou parcial da despesa.
+
+9.2. Quando a GIZ ou a EMBRAPII considerar despesa inelegível em decorrência de ato ou omissão imputável à UNIDADE, esta será responsável pela correspondente recomposição ou restituição dos recursos.
 
 9.3. A responsabilidade prevista nesta cláusula inclui os valores que venham a ser descontados, glosados ou reclamados da EMBRAPII pela GIZ em decorrência da irregularidade atribuível à UNIDADE.
 
 ## CLÁUSULA DÉCIMA - DOS RELATÓRIOS E DO MONITORAMENTO
 
-- 10.1. A UNIDADE deverá apresentar à EMBRAPII relatórios técnicos e financeiros relativos à execução do projeto, nos prazos, formatos e periodicidade estabelecidos para o Programa.
+10.1. A UNIDADE deverá apresentar à EMBRAPII relatórios técnicos e financeiros relativos à execução do projeto, nos prazos, formatos e periodicidade estabelecidos para o Programa.
 
 10.2. A Unidade autoriza a EMBRAPII a compartilhar com a GIZ, a IKI e seus auditores os Relatórios de Progresso e documentos correlatos necessários ao acompanhamento do programa, preservadas as informações confidenciais e os direitos de propriedade intelectual protegidos.
 
-- 10.3. A UNIDADE deverá fornecer, no mínimo semestralmente, as informações necessárias à consolidação da prestação de contas da EMBRAPII perante a GIZ, sem prejuízo de informações intermediárias necessárias aos ciclos de desembolso.
+10.3. A UNIDADE deverá fornecer, no mínimo semestralmente, as informações necessárias à consolidação da prestação de contas da EMBRAPII perante a GIZ, sem prejuízo de informações intermediárias necessárias aos ciclos de desembolso.
 
 10.4. Os prazos internos estabelecidos pela EMBRAPII para entrega dos relatórios pelas Unidades poderão anteceder os prazos previstos no Grant Agreement, de modo a permitir a análise, validação, eventual correção e consolidação das informações.
 
-- 10.5. A UNIDADE deverá fornecer prontamente informações adicionais, esclarecimentos, documentos ou evidências solicitadas pela EMBRAPII em decorrência de verificação própria, solicitação da GIZ ou procedimento de auditoria.
-- 10.6. A UNIDADE deverá informar imediatamente à EMBRAPII qualquer circunstância capaz de comprometer objetivos, cronograma, orçamento, resultados, segurança dos envolvidos, direitos humanos, meio ambiente, clima, igualdade de gênero ou demais condições relevantes do projeto.
+10.5. A UNIDADE deverá fornecer prontamente informações adicionais, esclarecimentos, documentos ou evidências solicitadas pela EMBRAPII em decorrência de verificação própria, solicitação da GIZ ou procedimento de auditoria.
 
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
+10.6. A UNIDADE deverá informar imediatamente à EMBRAPII qualquer circunstância capaz de comprometer objetivos, cronograma, orçamento, resultados, segurança dos envolvidos, direitos humanos, meio ambiente, clima, igualdade de gênero ou demais condições relevantes do projeto.
 
 ## CLÁUSULA DÉCIMA PRIMEIRA - DA GUARDA DOCUMENTAL, AUDITORIA E ACESSO
 
 11.1. A UNIDADE deverá manter arquivados todos os documentos técnicos, administrativos, financeiros e contábeis relacionados ao projeto, incluindo livros, registros, processos de contratação, contratos, documentos fiscais, timesheets e evidências técnicas, pelo prazo mínimo de 10 (dez) anos contados da aprovação, pela GIZ, do relatório financeiro final apresentado pela EMBRAPII ou por prazo superior previsto na legislação aplicável.
 
 11.2. A EMBRAPII informará à UNIDADE a data a partir da qual será contado o prazo previsto no item anterior.
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
 
 11.3. A UNIDADE deverá permitir, mediante coordenação da EMBRAPII e nos termos do Grant Agreement, acesso aos registros, documentos, sistemas e instalações pertinentes ao projeto pela EMBRAPII, GIZ, auditores contratados pela GIZ, órgão comissionador, Bundesrechnungshof e demais entidades legitimadas pelo Grant Agreement.
 
@@ -3023,22 +3048,6 @@ c) O Manual de Operação EMBRAPII.
 
 13.1. Todas as ações de comunicação, divulgação e visibilidade relacionadas ao Programa ou ao projeto deverão observar as orientações da EMBRAPII e as diretrizes aplicáveis da GIZ e da International Climate Initiative - IKI.
 
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
 13.2. As publicações, eventos e materiais relacionados ao projeto deverão reconhecer adequadamente o financiamento e apoio institucional, conforme orientações de identidade e comunicação fornecidas pela EMBRAPII.
 
 13.3. A UNIDADE não poderá utilizar marcas, logotipos, elementos de identidade ou mensagens institucionais da GIZ, IKI ou de outros parceiros em desacordo com os respectivos manuais e orientações.
@@ -3046,6 +3055,22 @@ c) O Manual de Operação EMBRAPII.
 ## CLÁUSULA DÉCIMA QUARTA - DOS DIREITOS SOBRE RESULTADOS
 
 14.1. Nenhum direito de ativos de propriedade intelectual fará jus a GIZ decorrente das relações entre Unidades e empresas da Aliança Tecnológica.
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
 
 14.2. Qualquer negociação de ativos de propriedade intelectual decorrente dos contratos da Aliança deverá seguir o Manual de Operação da Embrapii e a legislação brasileira aplicável.
 
@@ -3067,22 +3092,6 @@ c) O Manual de Operação EMBRAPII.
 
 ## CLÁUSULA DÉCIMA SÉTIMA - DA INTEGRIDADE, CONFLITO DE INTERESSES E SANÇÕES
 
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
 17.1. A UNIDADE deverá prevenir e combater fraude, corrupção, lavagem de dinheiro, financiamento ao terrorismo e demais práticas ilícitas relacionadas à execução do projeto.
 
 17.2. A UNIDADE deverá evitar conflitos de interesse e adotar medidas adequadas para sua identificação, declaração, tratamento e mitigação.
@@ -3092,6 +3101,22 @@ c) O Manual de Operação EMBRAPII.
 17.4. A UNIDADE deverá comunicar imediatamente à EMBRAPII qualquer indício ou ocorrência relacionada às hipóteses desta cláusula que possa afetar o projeto.
 
 17.5. A UNIDADE deverá assegurar que terceiros por ela contratados para atividades financiadas com recursos do Programa observem, naquilo que lhes for aplicável, as obrigações de integridade previstas nesta cláusula.
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
 
 ## CLÁUSULA DÉCIMA OITAVA - DOS PARCEIROS, FORNECEDORES E DEMAIS TERCEIROS
 
@@ -3109,22 +3134,6 @@ c) O Manual de Operação EMBRAPII.
 
 19.3. A restituição poderá compreender encargos, juros ou outros valores que sejam imputados à EMBRAPII pela GIZ em decorrência da irregularidade atribuível à UNIDADE, observada a correspondente demonstração.
 
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
 19.4. Saldos não utilizados ao término do projeto deverão ser restituídos ou receber a destinação indicada pela EMBRAPII.
 
 ## CLÁUSULA VIGÉSIMA - DAS RESPONSABILIDADES DA EMBRAPII
@@ -3134,6 +3143,22 @@ c) O Manual de Operação EMBRAPII.
 20.2. Caberá à EMBRAPII analisar as informações e documentos encaminhados pela UNIDADE e solicitar ajustes, complementações ou medidas corretivas quando necessárias ao cumprimento das obrigações do Programa.
 
 ## CLÁUSULA VIGÉSIMA PRIMEIRA - DA VIGÊNCIA E DO ENCERRAMENTO
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
 
 21.1. O presente Termo vigorará a partir de sua assinatura até o cumprimento integral das obrigações relativas ao projeto, sem prejuízo da subsistência das obrigações que, por sua natureza, permaneçam após seu encerramento.
 
@@ -3153,22 +3178,6 @@ c) O Manual de Operação EMBRAPII.
 
 [Local], [data].
 
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-<!-- image -->
-
-## ASSOCIAÇÃO BRASILEIRA DE PESQUISA E INOVAÇÃO INDUSTRIAL - EMBRAPII [UNIDADE EMBRAPII]
-
-<!-- image -->
+## [UNIDADE EMBRAPII]
 
 <!-- image -->

@@ -359,6 +359,18 @@
   "prazo_no_edital": "2027-02-12",
   "segundos": 204.8
  },
+ "confap-44ec0291a3a0": {
+  "arquivo": "confap-44ec0291a3a0.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-16T21:33:58+00:00",
+  "formato": "pdf",
+  "paginas": 5,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://news.confap.org.br/wp-content/uploads/2026/12/Chamada-Marie-Sklodowska-Curie-Intercambio-de-Pessoal-2027-Portugues.pdf",
+  "pdf_sha256": "894267483e4d98e03a5b9851bc4d64f0d14b444d83771b4675f5583d4e8548ca",
+  "prazo_no_edital": "2027-04-13",
+  "segundos": 5.7
+ },
  "confap-57b29e144188": {
   "arquivo": "confap-57b29e144188.md",
   "conversor": "docling",
@@ -384,14 +396,14 @@
  "embrapii-29645": {
   "arquivo": "embrapii-29645.md",
   "conversor": "docling",
-  "convertido_em": "2026-12-01T03:02:11+00:00",
+  "convertido_em": "2026-12-16T21:33:42+00:00",
   "formato": "pdf",
   "paginas": 86,
   "paginas_com_ocr": 0,
-  "pdf_oficial": "https://storage.googleapis.com/uploads-site-embrapii/2026/11/df833c6c-chamada-interna-03-2026-induz-rev.01.pdf",
-  "pdf_sha256": "3c705fa797eeae78f9dab99a3d4bcbea2b55c82e827dc99fa0e2d420d7c4ae35",
-  "prazo_no_edital": "2029-11-30",
-  "segundos": 106.5
+  "pdf_oficial": "https://storage.googleapis.com/uploads-site-embrapii/2026/12/3549cc2c-2026.12.16-chamada-interna-03-2026-v-1.1.pdf",
+  "pdf_sha256": "870f4ed9a42598cecda2dd1590f93a49ad39f82b51d2d48b76b6eac300ba6c47",
+  "prazo_no_edital": "2030-02-04",
+  "segundos": 156.2
  },
  "embrapii-29867": {
   "arquivo": "embrapii-29867.md",
