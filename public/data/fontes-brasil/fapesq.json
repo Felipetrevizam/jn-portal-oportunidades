@@ -4,7 +4,7 @@
     "name": "FAPESQ-PB",
     "url": "https://fapesq.rpp.br/"
   },
-  "checked_at": "2026-12-16T08:31:07+00:00",
+  "checked_at": "2026-12-17T00:01:22+00:00",
   "status": "healthy",
   "error": null,
   "opportunities": [
@@ -15,7 +15,7 @@
         "name": "FAPESQ-PB",
         "official": true,
         "url": "https://fapesq.rpp.br/editais/editais-2025/27-06-25-resultado-parcial-apos-recursos-edital-02_2025-ppsus-programa-pesquisa-para-o-sus_-gestao-compartilhada-em-saude-docx.pdf",
-        "checked_at": "2026-12-16T08:31:07+00:00",
+        "checked_at": "2026-12-17T00:01:22+00:00",
         "stale": false
       },
       "external_id": "2-2025",
@@ -103,7 +103,7 @@
         "name": "FAPESQ-PB",
         "official": true,
         "url": "https://fapesq.rpp.br/editais/2026/edital-no-72-2026-selecao-de-equipes-para-o-circuito-game-dev-quest-3deg-edicao-desenvolvimento-de-jogos-digitais",
-        "checked_at": "2026-12-16T08:31:07+00:00",
+        "checked_at": "2026-12-17T00:01:22+00:00",
         "stale": false
       },
       "external_id": "72-2026",
@@ -156,7 +156,7 @@
         "name": "FAPESQ-PB",
         "official": true,
         "url": "https://fapesq.rpp.br/editais/2026/edital-no-71-2026-apoio-a-organizacao-e-realizacao-de-eventos-cientificos-tecnologicos-e-de-inovacao",
-        "checked_at": "2026-12-16T08:31:07+00:00",
+        "checked_at": "2026-12-17T00:01:22+00:00",
         "stale": false
       },
       "external_id": "71-2026",
@@ -204,6 +204,11 @@
           "title": "EDITAL Nº 71/2026 - APOIO À ORGANIZAÇÃO E REALIZAÇÃO DE EVENTOS CIENTÍFICOS, TECNOLÓGICOS E DE INOVAÇÃO (Retificado em 14/12/26, Item 2)",
           "url": "https://fapesq.rpp.br/editais/editais-2026/14_12_26-edital-no-71-2026-apoio-a-organizacao-e-realizacao-de-eventos_retificado-em-14-12-2026.pdf",
           "published": null
+        },
+        {
+          "title": "EDITAL Nº 71/2026 - APOIO À ORGANIZAÇÃO E REALIZAÇÃO DE EVENTOS CIENTÍFICOS TECNOLÓGICOS E DE INOVAÇÃO - FASE 1 (Resultado preliminar)",
+          "url": "https://fapesq.rpp.br/editais/editais-2026/16_12_26-resultado-preliminar-edital-ndeg-71-2026-apoio-a-organizacao-e-realizacao-de-eventos-fase-1.pdf",
+          "published": null
         }
       ],
       "changes": [],
@@ -225,7 +230,7 @@
         "name": "FAPESQ-PB",
         "official": true,
         "url": "https://fapesq.rpp.br/editais/2026/edital-no-33-2026-selecao-de-equipes-para-o-programa-celso-furtado-de-inovacao-educacional-e-desenvolvimento-regional-no-sistema-prisional",
-        "checked_at": "2026-12-16T08:31:07+00:00",
+        "checked_at": "2026-12-17T00:01:22+00:00",
         "stale": false
       },
       "external_id": "33-2026",
