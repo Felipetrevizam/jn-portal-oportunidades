@@ -125,13 +125,15 @@
  },
  "capes-3582e5c0cd02": {
   "arquivo": "capes-3582e5c0cd02.md",
-  "convertido_em": "2026-11-25T01:21:09+00:00",
-  "paginas": 7,
+  "conversor": "docling",
+  "convertido_em": "2026-12-17T18:09:43+00:00",
+  "formato": "pdf",
+  "paginas": 2,
   "paginas_com_ocr": 0,
-  "pdf_oficial": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2878169_edital_24_2026___pci.pdf/@@display-file/file",
-  "pdf_sha256": "2eb79b9c8959296e0293255286a55561f515297fb320b166b1a8ba92f916c002",
-  "prazo_no_edital": null,
-  "segundos": 7.9
+  "pdf_oficial": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2948431_sei_2948086_edital_24_2026___alteracao.pdf/@@display-file/file",
+  "pdf_sha256": "50f2a174150c833d1b8d55146e43474f58da527015ea5190c81c2ea29ed8bdd6",
+  "prazo_no_edital": "2027-01-18",
+  "segundos": 13.7
  },
  "capes-449442d66e87": {
   "arquivo": "capes-449442d66e87.md",
