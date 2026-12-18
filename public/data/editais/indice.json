@@ -54,14 +54,14 @@
  "brde-fundo-verde-5b7441dae0db": {
   "arquivo": "brde-fundo-verde-5b7441dae0db.md",
   "conversor": "docling",
-  "convertido_em": "2026-12-01T03:15:12+00:00",
+  "convertido_em": "2026-12-18T18:09:11+00:00",
   "formato": "pdf",
-  "paginas": 21,
+  "paginas": 19,
   "paginas_com_ocr": 1,
-  "pdf_oficial": "https://www.brde.com.br/wp-content/uploads/2026/07/Regulamento-Sprint-Chuvas-do-El-Nino.pdf",
-  "pdf_sha256": "9348fe061a85e4ea67332fe62fa0d4e768f3d51ee7fde0ca03d2491bc4753fad",
-  "prazo_no_edital": "2026-08-31",
-  "segundos": 40.9
+  "pdf_oficial": "https://www.brde.com.br/wp-content/uploads/2026/12/Edital_Comunidades_Quilombolas-vf_-1.pdf",
+  "pdf_sha256": "8b1eebc1f81c65a2ae0be8531cd756ad97d62fca185bec6a93ab9c08d147d8e7",
+  "prazo_no_edital": "2027-02-05",
+  "segundos": 441.1
  },
  "brde-fundo-verde-c8e85eaf92ed": {
   "arquivo": "brde-fundo-verde-c8e85eaf92ed.md",
@@ -204,14 +204,14 @@
  "capes-be605c9ce72e": {
   "arquivo": "capes-be605c9ce72e.md",
   "conversor": "docling",
-  "convertido_em": "2026-12-10T03:36:54+00:00",
+  "convertido_em": "2026-12-18T17:57:44+00:00",
   "formato": "pdf",
   "paginas": 3,
   "paginas_com_ocr": 0,
-  "pdf_oficial": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2942662_sei_2942187_edital_2_2026___alteracao.pdf/@@display-file/file",
-  "pdf_sha256": "5d101b52f449c00348963bced648e0ee396f376d18b2706ab5464ba3106e983a",
-  "prazo_no_edital": "2026-12-19",
-  "segundos": 9.7
+  "pdf_oficial": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2949181_sei_2949040_edital_2_2026___alteracao.pdf/@@display-file/file",
+  "pdf_sha256": "20aba626be75e63b9f40a2abc6bd2d14517b34b6e2a9ee0b60a633c1533cf832",
+  "prazo_no_edital": "2026-12-30",
+  "segundos": 20.9
  },
  "capes-d33695100791": {
   "arquivo": "capes-d33695100791.md",
@@ -238,14 +238,14 @@
  "cnpq-22-2026": {
   "arquivo": "cnpq-22-2026.md",
   "conversor": "docling",
-  "convertido_em": "2026-12-15T10:25:29+00:00",
+  "convertido_em": "2026-12-18T17:59:55+00:00",
   "formato": "pdf",
   "paginas": 27,
   "paginas_com_ocr": 0,
-  "pdf_oficial": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-22-2026/Chamada_22_2026_e_Anexo_com_Linhas_Tematicas.pdf",
-  "pdf_sha256": "e3b65761839707c1c2857309bb2d9471ca4355251480eaf1f0125f9d91d7f951",
+  "pdf_oficial": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-22-2026/Chamada_22_2026_e_Anexo_com_Linhas_Tematicas_final.pdf",
+  "pdf_sha256": "6db26ef908e3a73e2a6e31aab19eef9fd23d3aae34f60b5bb3067f92ee5feafc",
   "prazo_no_edital": "2027-02-26",
-  "segundos": 42.8
+  "segundos": 61.5
  },
  "cnpq-23-2026": {
   "arquivo": "cnpq-23-2026.md",
@@ -975,6 +975,18 @@
   "prazo_no_edital": null,
   "segundos": 70.8
  },
+ "fapesp-01ae06bc49bc": {
+  "arquivo": "fapesp-01ae06bc49bc.md",
+  "conversor": "html",
+  "convertido_em": "2026-12-18T17:58:51+00:00",
+  "formato": "html",
+  "paginas": 0,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://fapesp.br/18570/auxilio-a-inovacao-regular-iniciacao-tecnologica-bolsa-fapesp-de-iniciacao-tecnologica-it",
+  "pdf_sha256": "d4816d8fd4b88588fa18481a4513bee862fd26a2502325ad9a5f037fb8eea90b",
+  "prazo_no_edital": "2027-01-29",
+  "segundos": 0.0
+ },
  "fapesp-17648934f35f": {
   "arquivo": "fapesp-17648934f35f.md",
   "conversor": "html",
@@ -1416,6 +1428,18 @@
   "pdf_sha256": "53b94b240212b24ecb14de37d9f56e06a92baae52a0c7db46f90acbf37f3b515",
   "prazo_no_edital": "2027-03-04",
   "segundos": 74.4
+ },
+ "finep-1336861": {
+  "arquivo": "finep-1336861.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-18T18:01:41+00:00",
+  "formato": "pdf",
+  "paginas": 20,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://www.finep.gov.br/documents/20120/758476/Minuta+Edital+Cooperativas+Reciclagem.pdf/1abc5fc2-ff74-1668-ee47-61746fad52db?version=1.0&t=1797611044823&download=true&objectDefinitionExternalReferenceCode=5c06f88d-cc8a-003f-94e4-d9ed8cb642f3&objectEntryExternalReferenceCode=50a9f85b-b27d-1b2c-bed4-ff2d75467235",
+  "pdf_sha256": "a50fd12aa99f212470d29f35f136c86bcf38fe801294ed14941cbc1b990d86f4",
+  "prazo_no_edital": null,
+  "segundos": 38.3
  },
  "finep-754473": {
   "arquivo": "finep-754473.md",

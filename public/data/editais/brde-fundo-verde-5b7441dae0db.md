@@ -3,465 +3,478 @@ id: "brde-fundo-verde-5b7441dae0db"
 titulo: "Chamada Jornada da Descarbonização 2026"
 fonte: "brde-fundo-verde"
 pagina_oficial: "https://www.brde.com.br/fundo-verde/"
-pdf_oficial: "https://www.brde.com.br/wp-content/uploads/2026/07/Regulamento-Sprint-Chuvas-do-El-Nino.pdf"
-pdf_sha256: "9348fe061a85e4ea67332fe62fa0d4e768f3d51ee7fde0ca03d2491bc4753fad"
-paginas: 21
+pdf_oficial: "https://www.brde.com.br/wp-content/uploads/2026/12/Edital_Comunidades_Quilombolas-vf_-1.pdf"
+pdf_sha256: "8b1eebc1f81c65a2ae0be8531cd756ad97d62fca185bec6a93ab9c08d147d8e7"
+paginas: 19
 paginas_com_ocr: 1
-convertido_em: "2026-12-01T03:15:12+00:00"
+convertido_em: "2026-12-18T18:09:11+00:00"
 conversor: "docling"
 ---
-## REGULAMENTO
-
-<!-- image -->
-
-Realização regeneraes
-
 <!-- image -->
 
 <!-- image -->
 
+## EDITAL DE CHAMADA PÚBLICA
+
+## BRDE - BANCO REGIONAL DE DESENVOLVIMENTO DO EXTREMO SUL MUNICÍPIO DE TAVARES/RS
+
+O BRDE e o Município de Tavares, em consonância com a Política Nacional de Desenvolvimento Sustentável dos Povos e Comunidades Tradicionais (Decreto n° 6.040/2007), ao reconhecer a centralidade das práticas produtivas tradicionais como eixo de desenvolvimento econômico e social, e de vasta disposição legal constitucional e infraconstitucional disponível, lançam este Edital de Chamada Pública com a finalidade de fomentar o desenvolvimento produtivo, a infraestrutura e o fortalecimento socioeconômico das comunidades quilombolas do município, através do financiamento de projetos que promovam soluções perenes que impulsionem o desenvolvimento das famílias quilombolas, com consequente crescimento econômico; que fomentem a geração de trabalho, emprego e renda; que constituam redes e processos de governança para a regeneração socioeconômica dos territórios; e, promovam transformações sociais, econômicas e ambientais por meio da regeneração socioambiental, com impactos positivos duradouros.
+
+## 1. DO OBJETO
+
+1.1. O presente Edital de Chamada Pública tem por objeto disciplinar o procedimento de apresentação, análise, seleção, priorização, formalização, acompanhamento e prestação de contas de projetos de infraestrutura, desenvolvimento produtivo e fortalecimento socioeconômico destinados às comunidades quilombolas do Município de Tavares/RS, com recursos financeiros disponibilizados pelo BRDE - Banco Regional de Desenvolvimento do Extremo Sul.
+
+## 2. DO PÚBLICO-ALVO
+
+2.1. Poderão apresentar propostas as pessoas ou comunidades quilombolas, incluindo as associações quilombolas, com atuação comprovada no Município de Tavares. As associações devem estar regularmente constituídas, serem representativas de comunidade quilombola local e aptas a comprovar sua habilitação jurídica e institucional, nos termos deste Edital.
+
+## 3. DOS RECURSOS
+
+- 3.1. O valor total disponibilizado pelo BRDE para a presente Chamada Pública será de até R$ 750.000,00, a ser destinado exclusivamente aos projetos selecionados, observados os limites, condições, critérios de elegibilidade, disponibilidade orçamentária e regras de execução constantes deste Edital.
+
+## 4. DAS CONDIÇÕES DE PARTICIPAÇÃO E DOS PROJETOS ELEGÍVEIS
+
+4.1. Serão considerados elegíveis os projetos que atendam cumulativamente às seguintes condições: I) sejam apresentados por pessoa, comunidade ou associação quilombola apta nos termos deste
+
+- Edital;
+- II) estejam vinculados às finalidades da Chamada Pública;
+- III) sejam executáveis no Município de Tavares/RS;
+- IV) possuam orçamento compatível com os preços de mercado;
+- V) apresentem cronograma físico-financeiro factível; e
+- VI) demonstrem potencial de gerar benefício coletivo, direto ou indireto, para a(s) comunidade(s) quilombola(s) representada(s).
+- 4.2. Não serão admitidos projetos que se enquadrem em quaisquer das seguintes hipóteses:
+- I) tenham finalidade exclusivamente individual ou privada;
+- II) contemplem despesas incompatíveis com o objeto da Chamada;
+- III) apresentem documentação essencial incompleta;
+- IV) dependam de licenças, autorizações, dominialidade ou condições técnicas sem demonstração mínima de viabilidade;
+- V) envolvam risco reputacional relevante ao BRDE, ao Município de Tavares/RS ou às comunidades beneficiárias;
+- VI) contrariem a legislação aplicável, normas internas do BRDE ou princípios de legalidade, impessoalidade, moralidade, publicidade, eficiência, economicidade e interesse público.
+
 <!-- image -->
 
-1
-
-## SPRINT CHUVAS DO EL NIÑO
+<!-- image -->
+
+## 5. DOS CRITÉRIOS DE SELEÇÃO DAS PROPOSTAS
+
+- 5.1. As propostas habilitadas serão analisadas tecnicamente com base em critérios objetivos, observando-se a aderência ao objeto da Chamada, a qualidade da solução apresentada, a consistência das informações prestadas, a viabilidade de execução, a adequação dos custos e o potencial de impacto coletivo. A análise técnica contemplará os seguintes aspectos:
+- 5.2. Para fins de seleção, a análise poderá resultar na classificação das propostas em três categorias: I) apta e prioritária, quando atender aos requisitos e apresentar maior aderência aos critérios de seleção;
+3. II) apta condicionada, quando demandar ajustes, complementações ou saneamento de inconsistências formais ou técnicas;
+4. III) não apta, quando descumprir requisito essencial, apresentar inviabilidade relevante ou não se enquadrar nas finalidades da Chamada Pública.
+- 5.3. A seleção observará, além da qualidade individual das propostas, a distribuição adequada dos recursos entre projetos, a disponibilidade financeira, a possibilidade de execução integral ou parcial, a complementaridade entre iniciativas e o interesse público na maximização do impacto territorial e comunitário.
+- 5.4. O BRDE e o Município de Tavares/RS poderão solicitar esclarecimentos, diligências, ajustes de escopo, adequações orçamentárias ou complementação documental, desde que tais medidas não impliquem alteração substancial da finalidade original do projeto nem comprometam a isonomia entre as proponentes.
+- 5.5. As propostas deverão conter, no mínimo:
+- a) identificação da associação proponente, quando for o caso;
+- b) identificação da comunidade beneficiária;
+- c) descrição do projeto;
+- d) justificativa e diagnóstico da necessidade a ser atendida;
+- e) objetivos geral e específicos;
+- f) localização de execução;
+- g) público beneficiário estimado;
+- h) atividades previstas;
+- i) metas, produtos ou entregas esperadas;
+- j) orçamento detalhado;
+- k) cronograma físico-financeiro;
+- l) indicação de eventuais autorizações, licenças ou condições prévias necessárias; e
+- m) forma de acompanhamento dos resultados.
+- 5.6. A documentação jurídica e institucional da associação proponente, quando for o caso, deverá ser apresentada juntamente com a proposta, incluindo, quando aplicável:
+- a) Contrato/Estatuto Social da associação e eventuais alterações, todos devidamente registrados;
+- b) Certidão de Autorreconhecimento da Fundação Palmares;
+- c) Certificação do INCRA;
+- d) Ata de posse da atual diretoria;
+- e) Consulta Consolidada do TCU;
+- f) Certidão Negativa ou Positiva com Efeitos de Negativa da Receita Federal;
+- g) Certidão Negativa ou Positiva com Efeitos de Negativa da Receita Estadual;
+- h) Certidão Negativa ou Positiva com Efeitos de Negativa de Tributos Municipais;
+- i) Certificado de Regularidade do FGTS, se empregadora;
+- j) Certidão Negativa de Débitos Trabalhistas;
+- k) Certidão Negativa de Débitos Ambientais
+- l) Certidões de Ações Cíveis e Criminais
+- 5.6.1. No caso de pessoas físicas, deverão ser apresentados os seguintes documentos:
+- a) Certidão Negativa ou Positiva com Efeitos de Negativa da Receita Federal;
+- b) Certidão Negativa ou Positiva com Efeitos de Negativa da Receita Estadual;
+- c) Certidão Negativa ou Positiva com Efeitos de Negativa de Tributos Municipais;
+- d) Certificado de Regularidade do FGTS, se empregadora;
+- e) Consulta CEIS, CNEP e CNJ;
+- f) Certidão Negativa de Débitos Trabalhistas;
+- g) Certidão Negativa de Débitos Ambientais;
+- h) Certidões de Ações Cíveis e Criminais.
+
+| Critério                                                | Aspectos a serem verificados                                                                                                                                                                                                        |
+|---------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Aderência ao objeto e às finalidades da Chamada Pública | Compatibilidade do projeto com infraestrutura, desenvolvimento produtivo, fortalecimento socioeconômico, geração de renda, comercialização, conectividade ou melhoria das condições coletivas da comunidade quilombola beneficiada. |
+| Consistência técnica da proposta                        | Clareza do problema a ser enfrentado, coerência entre objetivos, justificativa, público beneficiário, atividades propostas, produtos esperados, cronograma e resultados pretendidos.                                                |
+| Viabilidade de execução                                 | Demonstração de condições materiais, técnicas, organizacionais, territoriais, documentais e operacionais para implementação do projeto no prazo previsto.                                                                           |
+| Adequação orçamentária                                  | Compatibilidade entre custos, quantitativos, especificações, preços praticados no mercado, natureza das despesas e objetivos do projeto, vedadas despesas genéricas, incompatíveis ou insuficientemente justificadas.               |
+| Impacto coletivo e benefício comunitário                | Capacidade de produzir benefícios sociais, econômicos ou produtivos para a comunidade quilombola, com preferência para iniciativas de alcance coletivo, efeito estruturante ou contribuição duradoura.                              |
+| Potencial de geração de renda e sustentabilidade        | Contribuição para ampliar produção, beneficiamento, comercialização, acesso a mercados, redução de custos, autonomia                                                                                                                |
+
+<!-- image -->
+
+<!-- image -->
+
+|                                                                                   | produtiva ou sustentabilidade econômica da associação e de seus beneficiários.                                                                                                                                                   |
+|-----------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Regularidade jurídica e institucional da associação proponente, quando for o caso | Comprovação da existência regular da associação, representatividade, documentação societária, diretoria vigente, reconhecimento/certificação aplicável e regularidade perante órgãos públicos, conforme requisitos deste Edital. |
+| Risco reputacional, jurídico e operacional                                        | Identificação de elementos que possam comprometer a execução, a imagem institucional das partes, a regular aplicação dos recursos, a transparência, a prestação de contas ou o interesse público envolvido.                      |
+
+<!-- image -->
+
+<!-- image -->
+
+## 6. DAS INSCRIÇÕES E DA APRESENTAÇÃO DAS PROPOSTAS
+
+- 6.1. As inscrições serão gratuitas e deverão ser realizadas no prazo, forma e local indicados neste Edital, mediante apresentação da proposta técnica e dos documentos de habilitação exigidos.
+- 6.2. A inscrição implica concordância integral da proponente com as regras da Chamada Pública, bem como responsabilidade pela veracidade, completude e consistência das informações apresentadas.
+- 6.3. As inscrições observarão os seguintes parâmetros:
+- I) Período:17/12/2026 a 05/02/2027.
+5. II) Forma de inscrição: As inscrições e o envio das propostas ocorrerão exclusivamente por meio eletrônico. Para formalizar a inscrição, o proponente deverá cumprir obrigatoriamente as duas etapas abaixo, dentro do prazo estabelecido no item I acima:
+
+Etapa 1 - Formulário Eletrônico: Preencher e enviar o formulário de inscrição, disponível no endereço mencionado no item III abaixo. Ao finalizar o envio, recomenda-se que o proponente salve ou imprima o comprovante de respostas gerado pelo sistema.
+
+Etapa 2 - Planilha de Orçamento e Cronograma Físico-Financeiro: Encaminhar a(s) planilha(s) para o e-mail convenios.rs@brde.com.br, informando no campo "Assunto" do e-mail: Edital Quilombolas de Tavares - Proposta [nome do proponente].
+
+- [III) Local/link para inscrição: PROJETO ReGENERE - Quilombolas de Tavares - Preencher o formulário](https://forms.cloud.microsoft/r/jRG2xQ63u8)
+- 6.4. Somente serão consideradas válidas as propostas que concluírem tanto o envio do formulário eletrônico quanto o encaminhamento da planilha por e-mail dentro do prazo limite.
+- 6.5. Propostas apresentadas fora do prazo, por meio diverso daquele definido neste Edital, sem identificação da entidade proponente ou desacompanhadas de informações mínimas indispensáveis à análise poderão ser consideradas não aptas, sem prejuízo da possibilidade de diligência quando se tratar de falha sanável.
+
+<!-- image -->
+
+<!-- image -->
+
+## 7. DO PROCESSO DE SELEÇÃO
+
+- 7.1. O processo de seleção observará as seguintes etapas sucessivas:
+- a) recebimento das inscrições;
+- b) verificação preliminar da documentação e dos requisitos de elegibilidade;
+- c) análise técnica das propostas;
+- d) realização de diligências, quando cabível;
+- e) consolidação da classificação;
+- f) deliberação sobre os projetos selecionados;
+- g) homologação das propostas;
+- h) divulgação do resultado;
+- i) formalização das condições de execução e acompanhamento.
+- 7.2. A análise será realizada pelo BRDE e pelo Município de Tavares/RS, podendo contar com apoio de especialistas ou entidades técnicas, sem prejuízo da responsabilidade das instituições coordenadoras pela condução do procedimento.
+- 7.3. A avaliação deverá considerar os critérios previstos no item 5, de forma motivada e documentada, assegurando tratamento isonômico às proponentes.
+- 7.4. Na hipótese de o somatório dos valores dos projetos aptos exceder o montante disponível, a seleção observará a ordem de prioridade resultante da análise técnica, podendo ser adotada seleção integral, seleção parcial ou condicionada, ou ajuste de escopo e orçamento, desde que preservada a finalidade do projeto e obtida anuência da proponente.
+- 7.5. Em caso de empate ou equivalência técnica entre propostas, poderão ser utilizados, sucessivamente, os seguintes critérios de desempate:
+- a) maior impacto coletivo comprovado;
+- b) maior potencial de geração de renda;
+- c) maior grau de maturidade e viabilidade de execução;
+- d) maior complementaridade com outras iniciativas locais;
+- e) menor necessidade de condicionantes para implementação.
+- 7.6. A seleção de determinado projeto não gera direito adquirido ao repasse integral de recursos nem impede a realização de ajustes técnicos, orçamentários ou operacionais necessários à adequada execução, desde que formalizados previamente e compatíveis com o objeto aprovado.
+- 7.7. A homologação das propostas selecionadas será realizada pelos Diretores do BRDE Representantes do Estado do Rio Grande do Sul, mediante Ordem de Serviço Conjunta.
+- 7.8. A lista das propostas selecionadas, classificadas, condicionadas ou não aptas será divulgada nos sítios eletrônicos do BRDE e do Município de Tavares/RS até 15/02/2027, contendo, no mínimo, a identificação da proponente, o nome do projeto, a situação da proposta e, quando aplicável, as condicionantes para formalização ou execução.
 
-## SUMÁRIO
-
-| 1. INTRODUÇÃO.................................................................................................................................................... 2   |
-|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 2. QUADRO RESUMO.............................................................................................................................................2        |
-| 3. FINALIDADE..................................................................................................................................................... 4  |
-| 4. CRONOGRAMA..................................................................................................................................................4      |
-| 5. DURAÇÃO DO APOIO E RECURSOS FINANCEIROS..............................................................................................5                             |
-| 6. CRITÉRIOS DE ELEGIBILIDADE......................................................................................................................... 6              |
-| 7. DESPESAS ELEGÍVEIS E NÃO ELEGÍVEIS.......................................................................................................... 7                     |
-| 8. CRITÉRIOS DE AVALIAÇÃO............................................................................................................................... 11           |
-| 9. PROCESSO DE INSCRIÇÃO............................................................................................................................... 11            |
-| 10. PROCESSO DE SELEÇÃO E DIVULGAÇÃO DO RESULTADO.............................................................................. 12                                    |
-| 11. FORMALIZAÇÃO DO APOIO E REPASSE DE RECURSO...................................................................................... 13                               |
-| 12. ACOMPANHAMENTO E PRESTAÇÃO DE CONTAS DAS AÇÕES PREVISTAS........................................................14                                                |
-| 13. AUTORIZAÇÕES AMBIENTAIS E ATENDIMENTO A NORMATIVAS ESPECÍFICAS.................................................16                                                 |
-| 14. ALTERAÇÃO, REVOGAÇÃO OU ANULAÇÃO......................................................................................................16                          |
-| 15. FORMAS DE COMUNICAÇÃO........................................................................................................................... 16               |
-| 16. PREVALÊNCIA DO SPRINT.............................................................................................................................. 17            |
-| 17. PRIVACIDADE E PROTEÇÃO DE DADOS PESSOAIS........................................................................................... 17                            |
-| 18. PROPRIEDADE INTELECTUAL E DIREITO AUTORAL........................................................................................ 17                              |
-| 19. VINCULAÇÃO AO REGULAMENTO GERAL E NORMAS DE CONDUTA.................................................................18                                            |
-| 20. CONFIDENCIALIDADE....................................................................................................................................19           |
-| 21. CASOS OMISSOS E INFORMAÇÕES ADICIONAIS.............................................................................................. 19                           |
-| 22. ANEXO 1 - COMPROVAÇÃO DE DESPESAS...................................................................................................... 19                        |
-
-## 1. INTRODUÇÃO
-
-Situações emergenciais decorrentes de eventos climáticos extremos têm sido cada vez mais recorrentes, e podem afetar a conservação da natureza de forma localizada e imprevisível, implicando em perdas de biodiversidade e serviços ecossistêmicos.
-
-Tendo em vista os impactos previstos pelas fortes chuvas decorrentes do El Niño para o ano de 2026 e a necessidade de garantir agilidade no apoio em municípios com alta suscetibilidade à ocorrência de deslizamentos, enxurradas e inundações, a Fundação Grupo Boticário (FGB) lança a Teia de soluções: SPRINT CHUVAS DO EL NIÑO. O objetivo é financiar ações preventivas e mitigatórias para proteger a biodiversidade e promover a resiliência climática diante dos riscos associados a esses eventos em todo o território brasileiro. Esta edição conta com a parceria do Banco Regional de Desenvolvimento do Extremo Sul (BRDE) que apoiará ações implementadas especificamente no Vale do Taquari, Porto Alegre e região metropolitana, e com a parceria do RegeneraRS, que apoiará ações nas regiões do Vale do Taquari e do Quarto Distrito da cidade de Porto Alegre, ambos no Estado do Rio Grande do Sul.
-
-## 2. QUADRO RESUMO
-
-|                             | FGB                                                                                                                                                                                                                                                   | BRDE                                                                                                                                                                                                                                                  | REGENERA RS                                                                                                                                                                                                                                           |
-|-----------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| LINHAS DE AÇÃO CONTEMPLADAS | ● Redução de perdas e riscos sobre a Biodiversidade Brasileira em áreas protegidas ● Salvaguarda para continuidade de ações de conservação da natureza ● Implementação de Soluções Baseadas na Natureza (SBN) e demais ações para adaptação climática | ● Redução de perdas e riscos sobre a Biodiversidade Brasileira em áreas protegidas ● Salvaguarda para continuidade de ações de conservação da natureza ● Implementação de Soluções Baseadas na Natureza (SBN) e demais ações para adaptação climática | ● Redução de perdas e riscos sobre a Biodiversidade Brasileira em áreas protegidas ● Salvaguarda para continuidade de ações de conservação da natureza ● Implementação de Soluções Baseadas na Natureza (SBN) e demais ações para adaptação climática |
-| PÚBLICO-ALVO                | Pessoas jurídicas sem fins lucrativos e empresas especializadas com experiência comprovada na ação prevista.                                                                                                                                          | Pessoas jurídicas públicas ou privadas com ou sem fins lucrativos com experiência comprovada na ação prevista.                                                                                                                                        | Pessoas jurídicas sem fins lucrativos com experiência comprovada na ação prevista                                                                                                                                                                     |
-| ÁREA DE ABRANGÊNCIA         | Território Brasileiro                                                                                                                                                                                                                                 | Vale do Taquari, Porto Alegre e região metropolitana, no Estado do Rio Grande do Sul                                                                                                                                                                  | Vale do Taquari e Quarto Distrito da cidade de Porto Alegre da cidade de Porto Alegre, no Estado do Rio Grande do Sul                                                                                                                                 |
-| RECURSO FINANCEIRO          | Até R$1.000.000,00 (um milhão de reais)                                                                                                                                                                                                               | Até R$1.200.000,00 (um milhão e duzentos mil reais)                                                                                                                                                                                                   | Até R$2.000.000,00 (dois milhões de reais)                                                                                                                                                                                                            |
-| DURAÇÃO DO APOIO            | Até 12 (doze) meses                                                                                                                                                                                                                                   | Até 12 (doze) meses                                                                                                                                                                                                                                   | Até 12 (doze) meses                                                                                                                                                                                                                                   |
-| INSCRIÇÕES                  | De 14/07/2026 às 18h de 03/08/2026 através do site da iniciativa.                                                                                                                                                                                     | De 14/07/2026 às 18h de 03/08/2026 através do site da iniciativa.                                                                                                                                                                                     | De 14/07/2026 às 18h de 03/08/2026 através do site da iniciativa.                                                                                                                                                                                     |
-
-## 3. FINALIDADE
-
-## 3.1. DA FINALIDADE
-
-Para esta Teia de soluções SPRINT CHUVAS DO EL NIÑO, as ações submetidas deverão endereçar uma das linhas de ação indicadas abaixo:
-
-- Redução de perdas e riscos sobre a Biodiversidade Brasileira em áreas protegidas: Ações e Soluções Baseadas na Natureza (SBNs) que possam salvaguardar áreas naturais protegidas e espécies nativas.
-
-Exemplos: SBN para redução de perdas de biodiversidade em Unidades de Conservação e outras áreas protegidas; isolamento de áreas protegidas sob risco; capacitação e aquisição de insumos e equipamentos para resgate/reabilitação de fauna nativa em risco; retirada de lixo em canais de drenagens e córregos em Unidades de Conservação; construção/ampliação de recintos/passagens/abrigos para fauna nativa.
-
-- Salvaguarda para continuidade de ações de conservação da natureza: Ações estruturantes que viabilizem a continuidade ou restabelecimento da atuação na conservação da natureza. Exemplos: adequação de viveiros/criadouros/centros de pesquisa com foco fauna/flora nativa; implementação de SBN em obras que visem resiliência em escolas, universidades e institutos de pesquisa que mantenham pesquisas e/ou ações relacionados à conservação da natureza.
-- Implementação de SBN e demais ações para adaptação climática: Ações que reduzam riscos climáticos e promovam a biodiversidade através de integração da natureza à infraestrutura e/ou planejamento preventivo.
-- Ex. manutenção/aprimoramento de SBN já implementadas; implementação de soluções com eficiência local como jardins de chuva, bacia de contenção, telhados verdes e outras SBNs; inclusão de SBN em obras/estruturas relacionadas às ações emergenciais (abrigos para pessoas e animais domésticos, e acessos); sistemas inovadores de monitoramento meteorológico e alertas.
-- 3.1.1. Para todas as ações, é imprescindível observar a necessidade obtenção das devidas licenças e/ou demais autorizações necessárias para sua execução, conforme previsto em AUTORIZAÇÕES AMBIENTAIS E ATENDIMENTO A NORMATIVAS ESPECÍFICAS.
-
-## 4. CRONOGRAMA
-
-## 4.1. CRONOGRAMA*
-
-| ETAPA                   | DESCRIÇÃO                                                                                                                               | DATA                               |
-|-------------------------|-----------------------------------------------------------------------------------------------------------------------------------------|------------------------------------|
-| INSCRIÇÕES              | Submissão das propostas de ação e envio de documentações                                                                                | De 14/07/2026 às 18h de 03/08/2026 |
-| PERÍODO DE AVALIAÇÃO    | Análise das propostas detalhadas pelas Instituições promotoras                                                                          | De 04/08/2026 a 20/08/2026         |
-| DIVULGAÇÃO DO RESULTADO | Prazo para publicação do resultado                                                                                                      | Até 31/08/2026                     |
-| FORMALIZAÇÃO DO APOIO   | Realização de adequações, se necessário, e envio de documentação complementar, para receber apoio financeiro + Contratação das soluções | A partir de 01/09                  |
-
-*Os prazos previstos neste cronograma poderão sofrer alterações sem aviso prévio pela organização. Eventuais alterações de prazos serão comunicadas no site oficial da iniciativa
-
-## 5. DURAÇÃO DO APOIO E RECURSOS FINANCEIROS
-
-- 5.1. Considerando o caráter emergencial preventivo desta iniciativa, serão priorizadas propostas de curta duração. Desta forma estabelece-se o prazo de 3 (três) a 12 (doze) meses para a ação e 1 (um) mês para envio de relatórios (duração total: até 13 (treze) meses) a partir da assinatura do instrumento jurídico de formalização do apoio.
-- 5.1.1. O prazo de execução das ações poderá, excepcionalmente, ser prorrogado por até 12 (doze) meses, mediante análise e validação da respectiva Instituição promotora apoiadora.
-- 5.2. Os recursos destinados ao apoio das propostas aprovadas nesta iniciativa serão de:
-- 5.3. Cada Instituição promotora será responsável pela execução dos recursos orçamentários para a presente iniciativa, os quais ocorrerão à conta do orçamento próprio, dotação orçamentária do exercício de 2026.
-- 5.4. O número de propostas a serem selecionadas está condicionado ao limite dos recursos disponíveis nesta iniciativa.
-- 5.5. Caso haja recurso disponível que extrapole o valor desta iniciativa, e propostas de ação aptas à aprovação, as Instituições poderão complementar os recursos da mesma. O recurso poderá ainda ser complementado caso haja entrada de novos parceiros durante o processo.
-- 5.6. Caso não haja propostas de ação aptas à aprovação que contemplem todo o recurso destinado a este SPRINT, as Instituições Promotoras da iniciativa poderão aprovar apenas aquelas que estejam aptas.
-- 5.7. As Instituições se reservam ao direito de não apoiar nenhuma ação, caso as propostas de ação recebidas não correspondam às expectativas, conforme critérios e escopo divulgado, mesmo havendo disponibilidade de recursos.
-- 5.8. As propostas de ação inscritas neste SPRINT poderão ser remanejadas entre as instituições promotoras, conforme interesse, recomendação e disponibilidade de recurso das Instituições.
-- 5.9. A aprovação das ações no SPRINT condiciona-se à disponibilidade financeira e orçamentária, de modo que a deliberação final nesta seleção não gera ao beneficiário direito adquirido ao recebimento dos valores previstos. Eventual cancelamento ou suspensão do programa, notadamente em razão de necessário contingenciamento de despesas, não gera direito a qualquer tipo de indenização.
-
-| VALOR GLOBAL: - Até R$ 4.200.000,00 (quatro milhões e duzentos mil reais) - SENDO O VALOR VIA FGB:   | VALOR GLOBAL: - Até R$ 4.200.000,00 (quatro milhões e duzentos mil reais) - SENDO O VALOR VIA BRDE:                                                                                                                                                | VALOR GLOBAL: - Até R$ 4.200.000,00 (quatro milhões e duzentos mil reais) - SENDO O VALOR VIA REGENERA RS:                                                                                                                                                                            |
-|------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Até R$ 1.000.000,00 (um milhão de reais) destinado a municípios de todo o território brasileiro      | Até R$ 1.200.000,00 (um milhão e duzentos mil reais)*, sendo: até R$600.000,00 (seiscentos mil reais) para a região do Vale do Taquari, no Rio Grande do Sul (RS) até R$600.000,00 (seiscentos mil reais) para Porto Alegre e região metropolitana | Até R$ 2.000.000,00 (dois milhões de reais), sendo: até R$1.000.000,00 (um milhão de reais) para a região do Vale do Taquari, no Rio Grande do Sul (RS) até R$1.000.000,00 (um milhão de reais) para a região do Quarto Distrito da cidade de Porto Alegre, no Rio Grande do Sul (RS) |
-| Até R$ 1.000.000,00 (um milhão de reais) destinado a municípios de todo o território brasileiro      | *Oriundo do Fundo Verde de Equidade                                                                                                                                                                                                                |                                                                                                                                                                                                                                                                                       |
-
-## 6. CRITÉRIOS DE ELEGIBILIDADE
-
-## 6.1. QUANTO À INSTITUIÇÃO RESPONSÁVEL (IR):
-
-| FGB                                                                                                                                                                                                                                                                                                                                                                                                                               | BRDE:                                                                                                                                                                                                                                                                                                                                                                                                              | REGENERA RS                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ● Pessoas jurídicas de direito privado sem fins lucrativos e/ou empresas especializadas que executem as ações previstas no quadro-resumo e/ou apoiem a execução das ações previstas; ● Ter no mínimo um ano de existência formal, comprovável através do Cartão CNPJ ou Estatuto Social ou Ata de constituição registrada (quando cabível); ● Sem pendência de qualquer natureza junto à FGB no momento da submissão da proposta. | ● Pessoas jurídicas públicas ou privadas com ou sem fins lucrativos, cujos projetos de natureza socioambiental e climática sejam realizados na área de abrangência; ● Ter no mínimo um ano de existência formal, comprovável através do Cartão CNPJ ou Estatuto Social ou Ata de constituição registrada (quando cabível); ● Sem pendência de qualquer natureza junto ao BRDE no momento da submissão da proposta. | ● Pessoas jurídicas de direito privado, desde que sua finalidade esteja vinculada à defesa, preservação e conservação do meio ambiente e a promoção do desenvolvimento sustentável, podendo ser: a. SEM fins lucrativos, como associações, fundações, entre outras; ● Ter no mínimo um ano de existência formal, comprovável através do Cartão CNPJ ou Estatuto Social ou Ata de constituição registrada (quando cabível); ● Sem pendência de qualquer natureza junto à FGB no momento da submissão da proposta. |
-
-## 6.2. QUANTO AO RESPONSÁVEL TÉCNICO (RT) E MEMBROS DE EQUIPE
-
-- a) Pessoas físicas com idade mínima de 18 (dezoito) anos completos ou emancipados;
-- b) Sem pendência de qualquer natureza junto às instituições responsáveis no momento da submissão da proposta;
-- c) Com experiência comprovada nas ações previstas na área de abrangência;
-- d) Com currículo atualizado na Plataforma Lattes, LinkedIn ou outra plataforma que permita a avaliação de sua capacidade técnica;
-- e) Ter ao menos um membro de equipe obrigatoriamente do Estado de execução da ação proposta (a comprovação deverá ser feita através de comprovante de endereço atualizado).
-- 6.2.1. O responsável técnico deve se responsabilizar pela submissão da proposta, execução do plano de trabalho, utilização adequada dos recursos, comunicação direta com as Instituições promotoras do SPRINT e pela elaboração do relatório técnico, além de ser co-responsável pela prestação de contas, caso a proposta seja apoiada.
-- 6.2.2. Cada equipe deverá conter ao menos 2 (dois) integrantes.
-- 6.2.3. Recomenda-se a não participação de interessados que possuam qualquer grau de parentesco, na linha ascendente ou descendente, com o quadro societário da Instituição Proponente, bem como com membros do Comitê de Seleção.
-
-## 7. DESPESAS ELEGÍVEIS E NÃO ELEGÍVEIS
-
-- 7.1. Dado o apoio do SPRINT ser voltado a ações emergenciais, deverão ser priorizadas pelos proponentes despesas essenciais à realização das ações propostas.
-- 7.1.1. A eficiência/necessidade dessas despesas deverá ser claramente descrita no momento da inscrição, demonstrando coerência técnico-financeira conectada à FINALIDADE do SPRINT.
-- 7.1.2. São consideradas despesas prioritárias:
-- a) Obras (serviços e materiais), Equipamentos e Insumos como por exemplo EPIs, materiais de primeiro socorros e materiais de consumo a serem utilizados nas ações previstas ;
-- b) Despesas logísticas inerentes às ações previstas, como por exemplo alimentação, hospedagem, combustível, locação de veículos, destinada à equipe e voluntários atuantes;
-- c) Contratação de serviços necessários para o trabalho em campo, como por exemplo socorristas, serviços de campo, motoristas, cozinheiros, etc.
-
-## 7.2. DESPESAS ELEGÍVEIS
-
-- 7.2.1. Despesas de Pessoal: São as despesas de pagamento da equipe da solução, tanto por meio de bolsas (somente para alunos de graduação) como por meio de remuneração para membros graduados.
-- a) Todas as despesas de pessoal devem ser discriminadas na proposta.
-- b) Bolsas deverão ser comprovadas por meio do contrato de estágio e comprovante de matrícula assinado entre as partes (IR e bolsista) acompanhado de recibos correspondentes ao período vigente.
-- c) A contratação de pessoa física somente pode ser comprovada pode ser feita de 4 (quatro) formas: Recibo de Pagamento de Autônomo (RPA), Nota Fiscal Avulsa (consultar prefeitura do município de prestação dos serviços para informações sobre emissão), holerite do funcionário ou MEI.
-- i. Se o pagamento for por RPA ou nota fiscal avulsa, o pagamento de INSS do Empregado e INSS Patronal 20% podem ser contemplados com recursos do apoio concedido.
-- ii. Se o pagamento for por holerite, o recolhimento dos encargos é responsabilidade da instituição responsável (IR) e deve ser comprovado no momento da prestação de contas.
-- iii. É vedada a destinação do apoio previsto neste SPRINT à remuneração de sócios, no caso de a Instituição Responsável selecionada for uma empresa especializada. O mesmo se aplica aos dirigentes das entidades de direito privado sem fins lucrativos.
-- 7.2.2. Despesas com Terceiros: São despesas relativas ao pagamento de serviços prestados por pessoas físicas ou jurídicas, contratadas temporariamente para a realização das atividades da solução, que não façam parte da equipe própria de execução desta.
-
-Exemplos: serviços de elaboração de fotocópias, manutenção de veículos e consultorias.
-
-- a) Para a contratação de terceiros, será necessário a apresentação prévia de 03 orçamentos, contemplando o valor total do período do projeto, junto à Declaração de Inexistência de Parentesco e Conflito de Interesse e à justificativa técnica, os quais deverão ser enviados em qualquer momento anterior à realização do gasto, como condição essencial para a validação e aprovação da prestação de contas.
-- b) Todas as despesas com terceiros devem ser comprovadas (notas fiscais para pessoa jurídica ou recibo de pagamento de autônomo - RPA - para pessoas físicas), bem como a retenção de impostos.
-
-- c) Importante: Sobre a contratação de pessoa jurídica (lei da terceirização), é importante garantir que se enquadrem nos seguintes critérios: 1. Cessão de mão de obra; 2. Intramuros; 3. Habitualidade.
-
-Caso a contratação proposta tenha os requisitos acima, deve-se observar os seguintes pontos:
-
-- i) Objeto social da Contratada: precisa ser específico e compatível com o serviço que está sendo contratado.
-2. ii) Capital social da Contratada: precisa ser compatível com a quantidade de empregados registrados (até 10 empregados, capital mínimo de R$10.000,00; 11 a 20, capital mínimo de R$25.000,00; 21 a 50, capital mínimo de R$45.000,00; 51 a 100, capital mínimo de R$100.000,00; e empresas com mais de 100 empregados, capital mínimo de R$250.000,00).
-3. iii) Responsabilidades da Contratada: contratar, remunerar e dirigir o trabalho realizado por seus trabalhadores.
-4. iv) Objeto certo e determinado: não pode haver dúvidas quanto ao objeto da contratação, precisa ser específico a fim de não haver qualquer desvio na execução. É vedada a utilização dos trabalhadores em atividades distintas daquelas contratadas.
-- v) Responsabilidade da Contratante: garantir as condições de segurança, higiene e salubridade dos trabalhadores terceirizados. Poderá estender o mesmo atendimento médico, ambulatorial e de refeição. É responsável subsidiária das obrigações trabalhistas.
-6. vi) Restrições: os serviços devem ser executados sem que haja pessoalidade, habitualidade e subordinação. É preciso cuidar principalmente da subordinação, ocorrendo esta hipótese poderá ser declarado o vínculo trabalhista e o consequente pagamento das diferenças salariais e de benefícios do período.
-- 7.2.3. Material de Consumo: São itens que têm vida útil durante a realização da solução ou itens de maior longevidade, que não tenham possibilidade de ser imobilizados ao final da solução, com valor unitário inferior a R$250,00.
-
-Exemplos: material de expediente, vidraria para laboratório, carregador de pilha, pendrive, pilhas recarregáveis, rede de neblina e reagentes químicos.
-
-- 7.2.4. Material Permanente: São itens com vida útil superior à duração da solução e essenciais à sua execução.
-- a) Para a aquisição de equipamentos permanentes e potencialmente imobilizáveis, é obrigatório comprovar o efetivo uso do equipamento no prazo do apoio. Inclui-se neste prazo todas as tratativas prévias necessárias à aquisição (apresentação de 03 orçamentos), à registros que garantam a regularidade do equipamento (caso necessário), ao atendimento a normatizações específicas (quando aplicável) e demais ações necessárias para que o equipamento esteja apto ao uso. Desta forma, sugere-se uma avaliação sobre a relação custo-benefício de locação de equipamentos permanentes, ao invés da sua aquisição.
-- b) Ainda, para a devida conclusão do apoio, será obrigatória a apresentação da incorporação de equipamentos permanentes adquiridos (tombamento) ao imobilizado da Instituição Responsável (recebedora do apoio), ou a formalização de doação, e sua incorporação a outra Instituição (obrigatoriamente de natureza privada, sem fins lucrativos e que traga em seu estatuto elementos que justifiquem a necessidade do equipamento doado).
-- c) As instituições promotoras desta desencorajam a compra de materiais importados. Caso sua compra seja imprescindível, o proponente deverá apresentar justificativa que poderá não ser validada.
-- 7.2.5. Despesas com Viagens: São despesas como passagens, pedágio, combustível, hospedagem e alimentação. Essas despesas não podem ser reunidas em um único item, como "diária".
-- 7.2.6. Despesas bancárias: Nesta rubrica devem ser projetadas as despesas com DOCs e TEDs, quando existirem. Sugerimos que entrem em contato com o banco de preferência para informações a respeito das tarifas. No caso da Instituição Responsável realizar a abertura de uma conta exclusiva ao apoio, tarifas de manutenção poderão ser aceitas.
-
-## 7.3. DESPESAS NÃO ELEGÍVEIS:
-
-- a) Plano de saúde, plano odontológico, seguro de vida, convênio farmácia, auxílio refeição, auxílio alimentação, auxílio transporte, cesta básica, FGTS e PIS;
-- b) Multas, juros ou correção monetária, inclusive decorrente de pagamentos ou recolhimentos fora dos prazos;
-- c) Pagamentos de juros e IOF decorrentes de empréstimos, uso de cheque especial e produtos bancários similares;
-- d) Financiamento de dívidas;
-- e) Publicidades que não sejam de caráter exclusivo de promoção do projeto;
-- f) Custos indiretos como: consultorias, contas administrativas (energia, internet, água) e custos não essenciais à ação direta;
-- g) Custos relacionados a ações de restauração/recuperação ambiental após o dano causado;
-- h) Taxa administrativa;
-- i) Além disso, em caso de instituição privada com fins lucrativos, não serão aceitas despesas/pagamento à sócios da Instituição Responsável e não serão contemplados com taxa administrativa.
-- 7.4. Para a submissão da proposta, todos os itens de despesa deverão ser justificados e ter indicadas as formas de comprovação fiscal (ex. nota fiscal, cupom fiscal, RPA, holerite, nota fiscal avulsa, etc). 7.4.1. Em caso da concretização do apoio, será necessário a apresentação de todos os comprovantes fiscais.
-- 7.5. Nos casos em que se faz necessária apresentação dos 3 (três) orçamentos, seja inviável a apresentação devido a natureza técnica singular do serviço ou do equipamento, relação entre custos, tempo de captação de propostas e a efetividade para a ação proposta, compatibilidade dos valores apresentados com os preços médios praticados no mercado para serviços ou equipamentos equivalentes, ou ainda comprovação documental e formal da impossibilidade ou da negativa de fornecimento do equipamento ou serviço por parte de potenciais fornecedores consultados, a Instituição Promotora apoiadora poderá autorizar a sua dispensa. Para isso, deverá ser apresentada uma justificativa formal, que passará por validação da equipe da Promotora apoiadora.
-- 7.6. Não serão aceitas despesas com comprovação por meio de agrupamento em diárias, bolsas ou reembolsos.
-- 7.7. Todas as despesas deverão ser comprovadas de acordo com o descrito em ACOMPANHAMENTO E PRESTAÇÃO DE CONTAS DAS AÇÕES PREVISTAS.
-- 7.8. As despesas previstas em DESPESAS ELEGÍVEIS E NÃO ELEGÍVEIS não são exaustivas, cabendo às promotoras do SPRINT aprovar ou não a elegibilidade daquelas não contempladas acima.
-- 7.9. Na eventualidade de ocorrência de uma emergência climática - vinculada à temática deste SPRINT - durante a execução da ação prevista, que possa impedir ou restringir a execução do escopo contratado, dentro do período de vigência do instrumento jurídico formalizado, o proponente poderá solicitar mudança de rubrica para realocação de recurso, destinando-o à ações imediatas referentes à situação em questão.
-- 7.9.1. Neste caso, é necessário que a solicitação seja encaminhada para aprovação prévia das equipes técnica e financeira da Instituição apoiadora da ação. Somente com a aprovação, será possível remanejar o recurso.
-- 7.10. Mais informações a respeito dos itens financiáveis e não financiáveis, bem como maiores detalhes referentes à prestação de contas, estão descritos em ANEXO 1
-
-## 8. CRITÉRIOS DE AVALIAÇÃO
-
-- 8.1. As propostas deverão obrigatoriamente estar enquadradas em ao menos uma das linhas de ações previstas em FINALIDADE e serão avaliadas conforme os seguintes critérios:
-- a) Severidade da emergência climática: a proposta deve apresentar clareza quanto a severidade e magnitude do impacto da emergência climática na área da ação proposta, destacando as potenciais perdas envolvidas para a conservação da biodiversidade e para as comunidades que dela dependem, apresentando, se possível, indicadores quantitativos que traduzam este impacto (e.g., estimativa de hectares atingidos, número de espécies em risco e número de pessoas ou comunidades expostas à situação de emergência).
-- b) Urgência da execução das ações previstas: Deve estar clara a necessidade da atuação imediata na área de intervenção. Essencial trazer dados de anos anteriores, assim como dados oficiais da previsão de impacto que demonstrem a necessidade da atuação imediata na área específica.
-- c) Relevância da ação proposta: É importante um olhar mais abrangente sobre outras ações que possam estar ocorrendo no território, e o quanto que a ação proposta complementa, otimiza e possibilita maior ganho, ou a menor perda, para a conservação da natureza;
-- d) Eficiência da ação proposta: A proposta deve ter clareza e embasamento técnico sobre a escolha de ações a serem realizadas, tendo em vista ganhos, ou menores perdas para a conservação da natureza;
-- e) Capacidade do responsável técnico e sua equipe: Deve estar demonstrada a capacidade do responsável técnico e equipe em executar todas as ações propostas e experiência prévia nas áreas de abrangência;
-- f) Experiência e capacidade da Instituição: Deve estar demonstrada a capacidade da Instituição proponente em gerenciar recursos, coordenar equipe e realizar as ações propostas .
-
-## 9. PROCESSO DE INSCRIÇÃO
-
-- 9.1. Os interessados deverão eleger uma Instituição responsável e um Responsável técnico que deverá realizar a submissão da proposta de ação por meio do formulário disponível no site https://sprint.teiadesolucoes.com.br dentro do prazo estabelecido no CRONOGRAMA deste Regulamento, podendo o prazo ser alterado e/ou prorrogado sem aviso prévio pela organização.
-- 9.1.1. No ato da inscrição, também deverão ser enviados documentos indicados abaixo, os quais deverão ser inseridos em pasta pública no Google Drive, que deverá ser criada pelo proponente e cujo link deverá ser informado no formulário de inscrição
-- a) Cópia do RG e CPF do Responsável Técnico;
-- b) Cartão CNPJ da Instituição Responsável pela solicitação, a ser emitido junto ao site da Receita Federal do Brasil;
-- c) Cópia do CPF e do RG do(s) Representante(s) Legal(is) ou sócio(s) (quando houver) da Instituição Responsável;
-- d) Cópia do Estatuto ou Contrato Social da Instituição Responsável;
-- 9.2. O proponente poderá sinalizar interesse em submeter sua proposta de ação a uma ou mais Instituição(ões) Promotora(s) do SPRINT. A vinculação da proposta de ação selecionada à instituição apoiadora será deliberada pelo Comitê de Seleção, observadas as regras específicas de cada entidade, cabendo às respectivas Instituições Promotoras a decisão final de alocação.
-
-- 9.3. Caso a proposta de ação seja indicada para apoio, às promotoras do SPRINT é reservado o direito de solicitar outros documentos, bem como o envio dos documentos acima mencionados atualizados e devidamente registrados.
-- 9.4. Não serão aceitas inscrições submetidas, ou, ainda, o envio de documentos, por qualquer outro meio além do descrito acima, tampouco após o prazo final de recebimento estabelecido neste Regulamento.
-- 9.5. As informações prestadas no formulário de inscrição são de inteira responsabilidade do proponente, dispondo as Instituições Promotoras do SPRINT do direito de excluir da seleção aqueles que preencherem os formulários com informações incompletas, incorretas ou não verdadeiras.
-- 9.6. Prezando pelas práticas de compliance das Instituições Promotoras do SPRINT, será avaliada a documentação submetida pelas instituições proponentes, bem como eventuais informações públicas disponíveis, com o intuito de validar aspectos fiscais, legais, trabalhistas, entre outros.
-- 9.7. Recomenda-se a não participação de interessados que possuam qualquer grau de parentesco (em linha ascendente ou descendente) com integrantes do quadro societário da Instituição Proponente, bem como com membros das Instituições Promotoras deste SPRINT.
-
-## 10. PROCESSO DE SELEÇÃO E DIVULGAÇÃO DO RESULTADO
-
-- 10.1. Todas as propostas inscritas dentro do prazo e com a documentação completa, serão analisadas por um Comitê de Seleção, composto por especialistas das Instituições Promotoras do SPRINT, com ou sem a participação de especialistas externos.
-- 10.2. O Comitê de Seleção possui autonomia e discricionariedade para atuar nos limites previstos na presente iniciativa, sempre com vistas a alcançar maior aderência à FINALIDADE do SPRINT e respeitando os critérios previstos no item CRITÉRIOS DE AVALIAÇÃO.
-- 10.2.1. As propostas de ações indicadas para apoio da FGB serão deliberadas pela sua Diretoria.
-- 10.3. As propostas indicadas para apoio serão divulgadas no site oficial desta iniciativa, conforme indicado no CRONOGRAMA.
-- 10.4. Não serão fornecidos feedbacks para as propostas não selecionadas sobre a avaliação ou mecânica e racional utilizados na avaliação do Comitê de Seleção.
-- 10.5. No caso de desistência e/ou desclassificação das propostas indicadas ao apoio, as Instituições Promotoras do SPRINT poderão aproveitar as demais submissões para substituir a proposta que desistiu e/ou foi desclassificada, seguindo os critérios do Comitê de Seleção, ou mesmo para outras oportunidades.
-
-## 11. FORMALIZAÇÃO DO APOIO E REPASSE DE RECURSO
-
-- 11.1. As propostas indicadas para apoio pelo Comitê de Seleção para o recebimento do apoio financeiro deverão apresentar todos os documentos complementares obrigatórios abaixo, e outros (se necessário e requerido pela Instituição financiadora), no prazo a ser informado, a fim de possibilitar a assinatura do instrumento jurídico, sob pena de não receber o possível apoio financeiro.
-- 11.1.1. Após 2 tentativas de contato sem sucesso, por meio do email e do whatsapp disponibilizados no formulário de inscrição, caso o líder do projeto não formalize seu interesse POR EMAIL em até 3 (três) dias úteis - contados a partir da última comunicação enviada pela promotora - o processo de formalização do apoio financeiro poderá ser descontinuado.
-- 11.2. São documentos complementares obrigatórios para assinatura de contrato:
-
-| FGB                                                                                                                                                                                                                                            | BRDE                                                                                                                                                                                                                                           | REGENERA RS                                                                                                                                                                                                                                    |
-|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Ata de eleição do(s) Representante(s) Legal(is) (atualizada e registrada em cartório) da Instituição Responsável (quando cabível);                                                                                                             | Certificado de Regularidade do FGTS - CRF;                                                                                                                                                                                                     | Ata de eleição do(s) Representante(s) Legal(is) (atualizada e registrada em cartório) da Instituição Responsável (quando cabível)                                                                                                              |
-| Comprovante de endereço do Responsável Técnico e do(s) Representante(s) Legal(is) ou sócio(s) (quando houver) da Instituição Responsável;                                                                                                      | Certidão Negativa de Débitos relativos aos Tributos Federais e à Dívida Ativa da União;                                                                                                                                                        | Comprovante de endereço do líder (responsável técnico) e do(s) Representante(s) Legal(is) ou sócio(s) (quando houver) da Instituição Responsável                                                                                               |
-| Carta de vínculo público, do responsável técnico (líder) quando aplicável                                                                                                                                                                      | Certidão Negativa de Débitos Estaduais;                                                                                                                                                                                                        | Cópia da (s) autorização (ões) ambiental (ais) válida (s), quando cabível, incluem-se também anuência/autorização dos proprietários rurais e/ou posseiros e/ou gestores de áreas públicas e demais licenças necessárias para execução da ação; |
-| Cópia da (s) autorização (ões) ambiental (ais) válida (s), quando cabível, incluem-se também anuência/autorização dos proprietários rurais e/ou posseiros e/ou gestores de áreas públicas e demais licenças necessárias para execução da ação; | Certidão Negativa de Tributos Municipais;                                                                                                                                                                                                      | Certidões Negativas de Débitos da União, do Estado e do Município onde a Instituição Responsável está sediada                                                                                                                                  |
-| Declaração dos membros da equipe assinadas (será fornecido o modelo do documento);                                                                                                                                                             | Certidão Negativa de Débitos Trabalhistas (CNTD) emitida no site do Tribunal Superior do Trabalho                                                                                                                                              | Certidões do Cartório Distribuidor de Protestos                                                                                                                                                                                                |
-| Carta de vinculação proposta e Instituição Responsável                                                                                                                                                                                         | Certidão negativa de débitos ambientais                                                                                                                                                                                                        | Certidões de Ações Cíveis e Criminais;                                                                                                                                                                                                         |
-| Carta de instituição coparticipante, quando houver (será fornecido o modelo do documento)                                                                                                                                                      | Ficha cadastral no modelo do BRDE (Clique aqui para baixar)                                                                                                                                                                                    | Certidões de Regularidade de Recolhimento do FGTS                                                                                                                                                                                              |
-| Declarações de origem dos recursos (será fornecido o modelo do documento);                                                                                                                                                                     | Cópia da (s) autorização (ões) ambiental (ais) válida (s), quando cabível, incluem-se também anuência/autorização dos proprietários rurais e/ou posseiros e/ou gestores de áreas públicas e demais licenças necessárias para execução da ação; | Carta de vinculação proposta e Instituição Responsável                                                                                                                                                                                         |
-| Certidões Negativas de Débitos da União, do Estado e do Município onde a Instituição Responsável está sediada;                                                                                                                                 | Ata de eleição do(s) Representante(s) Legal(is) (atualizada e registrada em cartório) da Instituição Responsável (quando cabível);                                                                                                             | Carta de vínculo público, do responsável técnico (líder) quando houver                                                                                                                                                                         |
-| Certidões do Cartório Distribuidor de Protestos (IR);                                                                                                                                                                                          | Certidões de Ações Cíveis e Criminais (IR);                                                                                                                                                                                                    | Cadastro plataforma de pagamento SimbiPay para recebimento do                                                                                                                                                                                  |
-
-|                                                                                                                                                                                                                                                                                                                                                 |                                                                                                                                                                                                                                                                                                                                            | recurso em nome da Instituição Responsável   |
-|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------|
-| Certidões de Ações Cíveis e Criminais (IR);                                                                                                                                                                                                                                                                                                     | Certidões do Cartório Distribuidor de Protestos (IR);                                                                                                                                                                                                                                                                                      |                                              |
-| Certidões de Regularidade de Recolhimento do FGTS (IR);                                                                                                                                                                                                                                                                                         | Caso a Instituição Responsável opte por abrir uma conta corrente exclusiva ao recebimento do apoio, também será necessário o envio de um comprovante de abertura de conta corrente em nome da instituição responsável. No nome da conta não deverá constar o nome "BRDE". A conta poderá ser aberta no banco de preferência do proponente. |                                              |
-| Formulário de cadastro de Instituição Responsável preenchido (será fornecido o modelo do documento);                                                                                                                                                                                                                                            | Carta de vinculação proposta e Instituição Responsável                                                                                                                                                                                                                                                                                     |                                              |
-| Assinar a Declaração Padrão do Jurídico da Fundação Grupo Boticário aceitando os termos e condições para possível apoio (será enviada juntamente com comunicação de indicação para apoio financeiro);                                                                                                                                           | Carta de vínculo público, do responsável técnico (líder) quando houver                                                                                                                                                                                                                                                                     |                                              |
-| Caso a Instituição Responsável opte por abrir uma conta corrente exclusiva ao recebimento do apoio, também será necessário o envio de um comprovante de abertura de conta corrente em nome da instituição responsável. No nome da conta não deverá constar o nome "Boticário". A conta poderá ser aberta no banco de preferência do proponente. | Carta de instituição coparticipante, quando houver (será fornecido o modelo do documento)                                                                                                                                                                                                                                                  |                                              |
-|                                                                                                                                                                                                                                                                                                                                                 | Comprovante de endereço do Responsável Técnico e do(s) Representante(s) Legal(is) ou sócio(s) (quando houver) da Instituição Responsável;                                                                                                                                                                                                  |                                              |
-
-- 11.3. Serão financiáveis apenas as despesas realizadas após a assinatura do instrumento jurídico. Não será realizado o reembolso de quaisquer despesas efetuadas em período anterior à celebração do instrumento jurídico, incluindo eventuais gastos administrativos para formalização do apoio, ou, ainda, eventual gasto para a submissão da proposta.
-- 11.4. O repasse do recurso aprovado será realizado após a assinatura do instrumento jurídico em conta a ser indicada pela Instituição Responsável, cuja titularidade deve pertencer a mesma.
-- 11.5. Para propostas a serem apoiadas pela FGB:
-- 11.5.1. Será necessário ainda o cadastro ou eventual atualização de dados da Instituição Proponente na plataforma de fornecedores do Grupo Boticário, conforme orientações que serão encaminhadas caso a ação proposta seja indicada para apoio.
-- 11.6. Para propostas a serem apoiadas pelo RegeneraRS:
-- 11.6.1. Será necessário ainda o cadastro ou eventual atualização de dados da Instituição Proponente na plataforma de Projetos do RegeneraRS, conforme orientações que serão encaminhadas caso a ação proposta seja indicada para apoio.
-- 11.6.2. Será obrigatório a abertura de conta bancária exclusiva para os recursos deste SPRINT.
+<!-- image -->
 
-## 12. ACOMPANHAMENTO E PRESTAÇÃO DE CONTAS DAS AÇÕES PREVISTAS
+<!-- image -->
 
-- 12.1. A partir da data de assinatura do contrato, o responsável técnico deverá enviar:
-- a) Dados de andamento da ação prevista: Deverão ser apresentados bimestralmente, possibilitando o acompanhamento de resultados intermediários obtidos
-- b) Relatórios técnico e financeiro: Deverão ser apresentados tanto ao final da ação (relatório conclusivo), em um prazo de até 15 (quinze) dias antes do término da vigência contratual, quanto semestralmente (relatório parcial) caso a ação se estenda por um prazo maior que 6 (seis) meses. Os relatórios deverão atestar a execução das atividades e a comprovação das despesas financeiras realizadas, conforme o detalhamento abaixo:
+## 8. DO ACOMPANHAMENTO E PAGAMENTO
 
-## 12.1.1. RELATÓRIO TÉCNICO
+- 8.1. Será constituída Comissão de Representação, que atuará como instância de acompanhamento da execução dos projetos, observando o plano de trabalho aprovado, o cronograma físico-financeiro e as demais condições estabelecidas neste Edital.
 
-- 12.1.1.1. Este relatório visa demonstrar os resultados e o impacto das ações realizadas. Neste relatório deverão ser apresentadas as atividades que foram realizadas, incluindo os resultados alcançados com indicadores mensuráveis. Para isso, é necessário incluir, no mínimo, as seguintes informações:
+## 8.2 Da Composição da Comissão
 
-## a) Resultados DIRETOS da ação
+8.2.1. A Comissão será coordenada por 01 (um) representante do Município de Tavares e composta por 01 (um) representante de cada associação quilombola do município. Poderá, ainda, contar com a participação de técnico designado da EMATER e/ou de entidades ligadas às comunidades quilombolas, desde que tal participação seja previamente aprovada pelo BRDE e pelo Município de Tavares/RS.
 
-Exemplos: dimensionamento (em hectares) e localização das áreas de intervenção, ou sua estimativa, abrangida pela ação; lista e quantidade de espécies (ameaçadas ou não) efetivamente manejadas durante a ação; número de pessoas beneficiadas pela ação, etc.
+## 8.3 Das atribuições da Comissão
 
-- b) Impactos DECORRENTES/INDIRETOS da ação
+## 8.3.1. Compete à Comissão de Representação:
 
-Exemplos: área, ou estimativa de área (em hectare) salvaguardada pela ação; lista de espécies ameaçadas potencialmente salvaguardadas pela ação, etc;
+- a) Acompanhar e fiscalizar a execução dos projetos selecionados, verificando sua conformidade com o plano de trabalho aprovado;
+- b) Acompanhar as atividades de aquisição de bens, contratação de serviços e recebimento dos respectivos produtos ou serviços;
+- c) Verificar a conformidade das entregas realizadas em relação às especificações, quantitativos e demais condições previstas no projeto aprovado;
+- d) Acompanhar a emissão das notas fiscais pelos fornecedores e prestadores de serviços;
+- e) Emitir relação mensal das notas fiscais apresentadas, contendo, no mínimo, nome do fornecedor ou prestador de serviço, data de emissão, número do documento fiscal, valor da despesa e data da entrega do bem, serviço ou material correspondente;
+- f) Encaminhar ao BRDE, sempre que solicitado, informações sobre a evolução física e financeira dos projetos;
+- g) Analisar e deliberar sobre as solicitações de pagamento apresentadas pelas associações beneficiárias;
+- h) Formalizar, por meio de ata ou registro equivalente, a aprovação das despesas e a autorização dos pagamentos correspondentes.
 
-- c) Registros audiovisuais que demonstrem a ação em campo.
+## 8.4 Do Fluxo de Acompanhamento e Liberação dos Pagamentos
 
-Exemplos: Fotos/vídeos das ações em campo, mapas, etc.
+- 8.4.1. A(s) Beneficiária(s) deverá(ão) encaminhar à Comissão de Representação os documentos comprobatórios da execução da etapa correspondente do projeto, observando o cronograma físicofinanceiro aprovado.
+- 8.4.2. Para fins de análise e autorização de pagamento, deverão ser apresentados, conforme a natureza da despesa, os documentos pertinentes, tais como notas fiscais, pedidos, comprovantes de entrega, medições de serviços, relatórios de execução ou outros documentos equivalentes.
+- 8.4.3. A Comissão de Representação reunir-se-á, preferencialmente, em periodicidade quinzenal, ou sempre que necessário, para analisar a documentação apresentada, verificar a conformidade da execução realizada e deliberar sobre a autorização dos pagamentos.
+- 8.4.4. Após a aprovação da documentação, a Comissão encaminhará ao BRDE a ata ou registro da deliberação, acompanhada dos documentos comprobatórios da despesa, para análise e liberação dos recursos correspondentes à etapa executada.
 
-- 12.1.1.2. Demais informações que demonstrem a relevância da ação realizada serão livres e bem vindas.
+<!-- image -->
 
-## 12.1.2. RELATÓRIO FINANCEIRO
+<!-- image -->
 
-- 12.1.2.1. Este relatório visa monitorar a execução financeira parcial (parcelas condicionadas a aprovação da prestação de contas anterior) e conclusiva, de acordo com as rubricas aprovadas. Composto pelo lançamento das despesas e notas fiscais anexas comprobatórias.
-- 12.1.2.1.1. Os repasses financeiros a serem desembolsados, poderão ser parcelados, mediante análise e validação da Instituição Promotora apoiadora, com base em critérios específicos de cada uma das Promotoras do SPRINT.
-- 12.1.2.1.2. Para a prestação de contas, notas e cupons fiscais deverão ser emitidos em nome da instituição responsável, contendo seu CNPJ. Além disso, deve conter a descrição do item/produto e a data deve ser compatível com a vigência do instrumento jurídico.
-- 12.1.2.2. Na eventualidade de ocorrência de uma emergência climática - vinculada à temática deste SPRINT - durante a execução da ação prevista, que possa impedir ou restringir a execução do escopo contratado, dentro do período de vigência do instrumento jurídico formalizado, o proponente poderá solicitar mudança de rubrica para realocação de recurso, destinando-o à ações imediatas referentes à situação em questão.
+8.4.5. O BRDE fará a análise da documentação encaminhada pela Comissão e, somente depois disso, efetivará os respectivos pagamentos.
 
-- 12.1.2.3. Após a formalização do apoio, cada Instituição Promotora indicará ao responsável técnico das ações aprovadas como deverá ser realizada a prestação de contas.
-- 12.1.2.4. Maiores detalhes referentes à prestação de contas, estão descritos em ANEXO 1 - COMPROVAÇÃO DE DESPESAS
-- 12.2. Para que a liberação dos recursos ocorra na data prevista é fundamental que o responsável técnico esteja ciente do andamento do processo acima. O atraso nas entregas gera o mesmo para liberação do recurso e, consequentemente, para o andamento da solução. Caso algum prazo não seja cumprido, a solução poderá perder o apoio. A FGB, o BRDE e o RegeneraRS se reservam o direito de acionar judicial ou extrajudicialmente os apoiados que estejam inadimplentes quanto aos compromissos assumidos em contrato.
-- 12.3. Outros detalhes quanto à execução da ação e seu acompanhamento serão fornecidas em contrato e reforçadas em documentos complementares após a formalização do instrumento jurídico.
+Os recursos serão pagos diretamente pelo BRDE aos fornecedores ou prestadores de serviços, conforme autorizado pela Comissão de Representação, não transitando pelas contas das associações beneficiárias nem do Município de Tavares/RS.
 
-## 13. AUTORIZAÇÕES AMBIENTAIS E ATENDIMENTO A NORMATIVAS ESPECÍFICAS
+## 9. DA PRESTAÇÃO DE CONTAS
 
-- 13.1. A obtenção e manutenção de TODAS as licenças, anuências, autorizações necessárias ao atendimento à normativas específicas de atuação, são de responsabilidade da Instituição Responsável e/ou do Responsável Técnico pela ação;
-- 13.2. Para a contratação será exigido o envio das autorizações e anuências ambientais pelos Órgãos Ambientais pertinentes (ex.: SEMAD, ICMBio) necessárias à atuação nas ações previstas e anuência/autorização dos proprietários rurais e/ou posseiros e/ou gestores de áreas públicas.
+- 9.1. O Município de Tavares/RS, na qualidade de coordenador da Comissão de Representação, deverá apresentar relatório final e, sempre que solicitado pelo BRDE, relatórios intermediários de acompanhamento, contendo a descrição das atividades executadas, a relação das notas fiscais e demais documentos de despesa, evidências de entrega ou execução, imagens comprobatórias quando cabíveis, manifestação sobre o cumprimento do cronograma e indicação de eventuais intercorrências, ajustes ou pendências.
 
-## 14. ALTERAÇÃO, REVOGAÇÃO OU ANULAÇÃO
+## 10. DA CONFIDENCIALIDADE
 
-- 14.1. As Promotoras do SPRINT se reservam o direito de realizar alterações no conteúdo desta iniciativa, incluindo anexos e prazos, sempre que julgar necessário para a correção de falhas, adequação de procedimentos ou aprimoramento dos processos, sem que isso implique direitos à indenização ou à reclamação de qualquer natureza.
-- 14.2. As eventuais alterações serão comunicadas e publicadas oficialmente nos mesmos canais utilizados para a divulgação inicial desta iniciativa, sendo de responsabilidade do proponente acompanhar as publicações e eventuais retificações para se manter atualizado sobre qualquer modificação. A não observância das alterações não justificará qualquer tipo de questionamento por parte do proponente.
-- 14.3. A qualquer tempo a presente iniciativa poderá ser revogada ou anulada, no todo ou em parte, por decisão da das instituições promotoras do SPRINT, seja por motivo de interesse público, caso fortuito e/ou força maior, ou determinação legal em decisão fundamentada, sem que isso implique direito à indenização ou à reclamação de qualquer natureza.
-- 14.4. A Instituição Responsável e o Responsável Técnico que aderir às condições apresentadas nesta iniciativa não poderão arguir qualquer vício ou irregularidade da mesma, sendo a apresentação de sua proposta considerada como concordância irrevogável e irretratável das condições aqui estabelecidas.
+- 10.1. O Município de Tavares/RS e o BRDE se comprometem a celebrar com seus empregados e/ou colaboradores, bem como com todos os que direta ou indiretamente tenham acesso às informações confidenciais decorrentes dos projetos resultantes do presente instrumento, acordo escrito que exija a manutenção da confidencialidade desses resultados e informações técnicas, quando for o caso.
+- 10.1. Essas obrigações não se aplicam às informações que:
+- a) Estejam publicamente disponíveis, independentemente da ação ou omissão de um dos PARTÍCIPES;
+- b) Já tenham sido disponibilizadas oficialmente pelos PARTÍCIPES sem cláusula de sigilo e de forma documental comprovável;
+- c) Já tenham sido disponibilizadas a um dos PARTÍCIPES por terceiros sem relação de confidencialidade para com os PARTÍCIPES ou que não estavam sob obrigação de guardar segredo; ou
+- d) Sejam reveladas a terceiros em decorrência de ordem judicial, desde que com comunicação prévia ao outro PARTÍCIPE, em prazo suficiente para que a mesma possa adotar medidas com o intuito de evitar a divulgação.
 
-## 15. FORMAS DE COMUNICAÇÃO
+## 11. DO CRONOGRAMA
 
-- 15.1. Todas as informações e comunicações referentes ao SPRINT serão disponibilizadas no site oficial da iniciativa: https://sprint.teiadesolucoes.com.br/
-- 15.2. Após a aprovação do apoio, comunicações oficiais serão direcionadas ao e-mail do responsável técnico cadastrado no formulário de inscrição.
-- 15.3. O endereço de e-mail informado no formulário deve estar em funcionamento, bem como não poderá ser alterado no decorrer do SPRINT.
-- 15.4. Ao enviar a proposta, os proponentes autorizam o recebimento de e-mails sobre o SPRINT.
-- 15.5. A FGB não se responsabiliza por problemas técnicos que possam causar o não recebimento dos e-mails por parte da Instituição Responsável e Responsável Técnico.
-- 15.6. As comunicações oficiais do SPRINT somente serão aceitas se enviadas para o e-mail teia@fundacaogrupoboticario.org.br (recomenda-se que o e-mail mencionado seja devidamente cadastrado para que não caia na caixa de spam).
-- 15.7. Os proponentes do SPRINT concordam em estar disponíveis, para o relacionamento com a mídia e canais de comunicação, em ceder, sem custos, entrevistas e reportagens que eventualmente sejam requisitadas pelas promotoras do SPRINT, com o objetivo de divulgar as propostas apoiadas.
-- a) Em não sendo a interlocução via FGB, os proponentes não estão autorizados a divulgar e/ou comunicar informações em nome da FGB.
-- b) Na hipótese de a proposta ser aprovada, será vedada a divulgação de qualquer mídia vinculando o nome e apoio da FGB, sem a prévia e expressa autorização.
+- 11.1. O andamento da presente Chamada Pública obedecerá ao seguinte cronograma de execução:
 
-## 16. PREVALÊNCIA DO SPRINT
+| Etapa                         | Data                    |
+|-------------------------------|-------------------------|
+| Publicação da Chamada Pública | 17/12/2026              |
+| Período de inscrições         | 17/12/2026 a 05/02/2027 |
+| Análise das propostas         | 08/02/2027 a 15/02/2027 |
+| Divulgação do resultado       | Até 15/02/2027          |
+| Formalização dos projetos     | A partir de 16/02/2027  |
 
-- 16.1. Na hipótese de se verificar divergência entre as informações constantes nesta iniciativa e outros documentos e/ou materiais de divulgação, prevalecerá o estipulado neste Regulamento.
+<!-- image -->
 
-## 17. PRIVACIDADE E PROTEÇÃO DE DADOS PESSOAIS
+## MODELO DE CONTRATO DE APOIO FINANCEIRO
 
-- 17.1. Ao submeter a proposta, a Instituição Responsável e o Responsável Técnico autorizam o tratamento dos dados pessoais compartilhados, os quais serão utilizados nos limites da presente iniciativa, como por exemplo, no desenvolvimento das atividades relacionadas à execução deste SPRINT, incluindo a inscrição, cadastro, participação na programação e eventuais eventos on-line. A forma de tratamento das informações e dados pessoais está descrita na Política de Privacidade adotada pela FGB, disponível neste link. Se, após a leitura da Política de Privacidade, remanescer alguma dúvida, o encarregado (Data Protection Officer) poderá saná-la, ou, ainda, consultando o Portal de Privacidade, é possível ter acesso aos canais de contato.
-- 17.2. Os proponentes autorizam, sem quaisquer ônus, a utilização do seu nome, imagem e voz, por prazo indeterminado, para fins da iniciativa e na divulgação em qualquer meio de comunicação, inclusive para uso do resultado das propostas selecionadas.
+BENEFICIÁRIO:
 
-## 18. PROPRIEDADE INTELECTUAL E DIREITO AUTORAL
+CNPJ/CPF:
 
-- 18.1. Nos casos aplicáveis, os proponentes garantem exclusividade dos direitos de propriedade intelectual e direitos do autor relativos à ação apresentada e reconhecem que a mesma não colide com quaisquer direitos de propriedade intelectual de terceiros, responsabilizando-se integralmente por todos e quaisquer procedimentos administrativos e/ou judiciais decorrentes destes direitos iniciados.
-- 18.2. As imagens licenciadas poderão ser vinculadas e divulgadas sem custos nos seguintes tipos de mídia nacional ou internacional: impressa, televisionada, vídeo, virtual e telefônica, podendo utilizar gratuitamente qualquer material de mídia produzido durante o SPRINT ou fornecido pelos proponentes.
-- 18.3. Os proponentes autorizam, sem quaisquer ônus, a utilização do seu nome, imagem e voz, por prazo indeterminado, para fins do SPRINT, seja na divulgação em qualquer meio de comunicação, inclusive para uso do resultado das propostas selecionadas.
-- 18.4. As propostas apresentadas são da equipe e não de um membro específico (ex.: responsável técnico). Assim, caso algum membro seja destituído da equipe, o mesmo cede os direitos autorais patrimoniais sobre sua eventual co-autoria da proposta, não podendo pleitear qualquer participação nas demais etapas do projeto, premiação recebida e/ou qualquer outro benefício adquirido pela equipe no escopo deste SPRINT.
-- 18.5. Quaisquer dos direitos de propriedade intelectual relativos aos resultados obtidos na execução das ações previstas, incluindo, mas não se limitando, à inventos, aperfeiçoamentos ou inovações, privilegiáveis ou não, nos termos das legislações aplicáveis, serão de titularidade da Instituição Responsável e do Responsável Técnico, e não infringem quaisquer direitos de terceiros, sendo de responsabilidade da equipe obter eventuais autorizações, cessões, licenças, alvarás, dentre outros termos, que se façam necessários para a concretização da proposta apresentada.
-- 18.6. Ainda que a propriedade intelectual dos resultados das ações seja da Instituição Responsável e do Responsável Técnico, ficam estes obrigados a utilizá-los para fins lícitos e que não conflitem com normativas ambientais e sociais.
-- 18.7. Nos casos aplicáveis, fica a Instituição Responsável que receber o apoio obrigada a destinar todo o lucro decorrente de eventuais resultados oriundos de propriedade intelectual e/ou direito autoral obtidos em decorrência do exercício das ações previstas, em ações e iniciativas de cunho ambiental, visando garantir a boa e fiel preservação e conservação da natureza.
-- 18.8. Os proponentes deste SPRINT declaram que as ações propostas não implicam em cessão a qualquer título de patentes, modelos de utilidade, direitos autorais ou marcas que já sejam previamente de titularidade de quaisquer dos envolvidos no SPRINT.
+Nº XX/BRDE/FUNDO VERDE E DE EQUIDADE
 
-## 19. VINCULAÇÃO AO REGULAMENTO GERAL E NORMAS DE CONDUTA
+R$ XXX.000,00
 
-- 19.1. Todos os proponentes do SPRINT deverão respeitar as regras ora previstas, sob pena de serem excluídos das atividades desta. A participação é voluntária, não remunerada e gratuita, sem qualquer vinculação trabalhista, sendo responsabilidade da Instituição Responsável o cumprimento de todas as normas fiscais, previdenciárias, trabalhistas, ambientais, tributárias e demais aplicáveis às diferentes categorias das atividades realizadas.
-- 19.2. Todos os proponentes do SPRINT deverão respeitar as normas de conduta adotadas pela FGB que se encontram disponíveis para consulta, em sua versão atualizada, no endereço eletrônico https://conduta.grupoboticario.com.br/
+Pelo presente instrumento particular e na melhor forma de direito, de um lado o BANCO REGIONAL DE DESENVOLVIMENTO DO EXTREMO SUL - BRDE, instituição financeira pública, inscrita no CNPJ sob nº 92.816.560/0001-37, com sede em Porto Alegre/RS, na rua Uruguai nº 155, 4° andar, Centro Histórico, doravante denominado BANCO APOIADOR, representado na forma de seu Estatuto Social, e o MUNICÍPIO DE TAVARES, pessoa jurídica de direito público, inscrito no CNPJ sob nº 88.427.018/000115, com sede e foro na Rua Abílio Vieira Paiva, n° 228, Bairro Centro, CEP 96290-000 na cidade de Tavares/RS, doravante denominado CORREALIZADOR, representado neste ato pelo Sr. Prefeito Municipal, e de outro lado [NOME DA BENEFICIÁRIA], pessoa jurídica de direito privado sem fins lucrativos, inscrita no CNPJ sob nº [XXXXXXX], com sede em [ENDEREÇO], doravante denominada BENEFICIÁRIA, representada por [NOME DO REPRESENTANTE LEGAL], [CARGO DO REPRESENTANTE LEGAL], OU [NOME DA BENEFICIÁRIA], brasileira, inscrita no CPF sob nº [XXXXXXX], residente e domiciliada em [ENDEREÇO], doravante denominada BENEFICIÁRIA, celebram:
 
-## 20. CONFIDENCIALIDADE
+## 1. DO OBJETO
 
-- 20.1. Os proponentes do SPRINT comprometem-se a não revelar, reproduzir, utilizar ou dar conhecimento, em hipótese alguma, a terceiros, de dados, informações científicas ou materiais obtidos com sua participação no SPRINT, comprometendo-se também a manter sigilo, tanto escrito como verbal, ou, por qualquer outra forma, de todos os dados, podendo incluir, mas não se limitando a: técnicas, desenhos, cópias, diagramas, modelos, fluxogramas, croquis, fotografias, programas de computador, dentre outros.
+- 1.1 O objeto deste contrato corresponde ao apoio financeiro ao projeto denominado [NOME DO PROJETO] o qual foi regularmente selecionado no âmbito do Edital de Chamada Pública [NÚMERO/IDENTIFICAÇÃO DO EDITAL], destinado à infraestrutura, ao desenvolvimento produtivo e ao fortalecimento socioeconômico da comunidade quilombola [IDENTIFICAÇÃO DA COMUNIDADE BENEFICIÁRIA], no Município de Tavares/RS e executado na forma do detalhamento técnico e financeiro constante do ANEXO I - Proposta de Solução do Proponente.
+- 1.2 A CHAMADA - REGULAMENTO e ANEXO I - Proposta De Solução Do Proponente são partes integrantes e indissociáveis do presente contrato, vinculando as Partes em direitos e obrigações.
+2. DA QUOTA DE APOIO FINANCEIRO E DA LIBERAÇÃO DE RECURSOS
+- 2.1. O BANCO APOIADOR destinará ao projeto aprovado da BENEFICIÁRIA o valor de até R$ [inserir o valor aprovado para o projeto], cuja liberação ocorrerá de forma parcelada, em estrita conformidade com o cronograma físico-financeiro aprovado no ANEXO I e com as regras do Edital de Chamada Pública.
+- 2.2 Os recursos financeiros concedidos não transitarão por contas bancárias de titularidade da BENEFICIÁRIA ou do CORREALIZADOR. Os pagamentos serão realizados pelo BANCO APOIADOR diretamente aos fornecedores de bens ou prestadores de serviços vinculados ao projeto, exceto nos casos de ressarcimento previstos na alínea "b", do item 2.4.
+- 2.3 O acompanhamento, a fiscalização e a autorização para os repasses financeiros caberão à Comissão de Representação (Comissão). Essa Comissão será coordenada por 1 (um) representante do CORREALIZADOR (Município de Tavares/RS) e composta por 1 (um) representante de cada Associação quilombola do município. Poderá, ainda, contar com a participação de técnico designado da EMATER e/ou de entidades ligadas às comunidades quilombolas, desde que tal participação seja previamente aprovada pelo BANCO APOIADOR (BRDE) e pelo CORREALIZADOR. As aprovações das despesas e demais deliberações ocorrerão por maioria simples dos votos, observando-se o seguinte fluxo de liberação:
 
-## 21. CASOS OMISSOS E INFORMAÇÕES ADICIONAIS
+<!-- image -->
 
-- 21.1. Os casos omissos e situações não previstas nesta iniciativa serão resolvidos pelas promotoras do SPRINT e eventuais esclarecimentos e informações adicionais acerca do conteúdo desta iniciativa podem ser obtidos, pelos e-mails: teia@fundacaogrupoboticario.org.br ou teiadesolucoes@paniclobster.com (recomendamos que cadastrem estes endereços para que eles não caiam na caixa de spam).
+- a) A BENEFICIÁRIA deverá encaminhar à Comissão os documentos fiscais comprobatórios (notas fiscais, recibos e medições) referentes à execução de cada etapa do projeto, conforme o cronograma físico-financeiro;
+- b) A Comissão se reunirá, de forma quinzenal, ou sempre que necessário, para analisar a documentação apresentada, verificar a conformidade da execução física e aprovar as despesas;
+- c) Após a aprovação, a Comissão encaminhará ao BANCO APOIADOR a ata ou registro da deliberação autorizativa, acompanhada dos documentos fiscais do fornecedor, para que o BANCO proceda com a liberação da quantia correspondente diretamente ao fornecedor.
+- 2.4 A fim de garantir a viabilidade operacional e a continuidade do projeto nas comunidades quilombolas, admitem-se, em caráter excepcional e mediante prévia análise, as seguintes modalidades de liberação e custeio:
+- a) Hipótese de Adiantamento: Havendo necessidade de adiantamento de valores para a contratação ou aquisição de bens, a BENEFICIÁRIA, em conjunto com o Fornecedor Responsável, deverá apresentar à Comissão um pedido formalmente justificado, acompanhado de orçamento ou contrato descritivo do serviço/produto, que evidencie a urgência e a imprescindibilidade do adiantamento para a execução da etapa. O adiantamento somente será realizado após validação da Comissão e envio ao BANCO APOIADOR.
+- b) Hipótese de Ressarcimento: Caso a BENEFICIÁRIA, por absoluta necessidade do projeto, venha a custear alguma despesa previamente autorizada com recursos próprios, admitir-se-á o ressarcimento. Para tanto, a BENEFICIÁRIA deverá apresentar solicitação formal à Comissão, instruída com a nota fiscal correspondente e com declaração expressa do fornecedor atestando o recebimento integral do valor.
+- c) Casos Omissos: Para toda e qualquer necessidade financeira, logística ou de execução que não esteja expressamente prevista neste Contrato, no cronograma físico-financeiro ou nas normativas do Edital, a BENEFICIÁRIA deverá formular consulta formal e prévia à Comissão que encaminhará ao BANCO APOIADOR.
+8. § 1º - A Consulta prévia deverá ser instruída com a devida justificativa técnica e documentação comprobatória da necessidade.
+9. § 2º - A execução de despesas enquadradas no caput deste inciso sem a prévia e expressa autorização do BANCO APOIADOR acarretará a impossibilidade de pagamento ou ressarcimento, assumindo a BENEFICIÁRIA o ônus integral pela despesa não autorizada.
+- 2.5 O não cumprimento de quaisquer dos objetivos, metas e prazos previstos no cronograma (ANEXO I), bem como a não aprovação das despesas pela Comissão de Representação, acarretará a imediata suspensão das liberações financeiras pelo BANCO APOIADOR, até a completa regularização das pendências identificadas.
+- 2.6 É expressamente vedada a utilização dos recursos liberados pelo BANCO APOIADOR em finalidade exclusivamente individual, despesas genéricas ou gastos fora do escopo do projeto descrito no ANEXO I.
+3. DAS OBRIGAÇÕES
+- 3.1 A BENEFICIÁRIA obriga-se a:
 
-## 22. ANEXO 1 - COMPROVAÇÃO DE DESPESAS
+<!-- image -->
 
-Para receber o apoio pelo RegeneraRS é obrigatória a abertura de conta bancária exclusiva para os recursos deste SPRINT. Para a FGB e o BRDE, é facultativa. Contudo, ao usar uma conta existente, o proponente deve:
+- a) Realizar e executar as atividades que constam no projeto - ANEXO I, observando integralmente as suas especificações;
+- b) Encaminhar à Comissão de Representação todos os documentos comprobatórios (notas fiscais, recibos, orçamentos, contratos de fornecimento) necessários para a análise e aprovação das despesas, conforme cronograma físico-financeiro;
+- c) Responsabilizar-se pela reexecução das atividades em que se verifique frustração decorrente de deficiência na concepção original do projeto ou má utilização, arcando integralmente com os custos necessários à regularização;
+- d) Ressarcir ao BANCO APOIADOR os valores correspondentes a pagamentos feitos a fornecedores, devidamente corrigidos, caso seja comprovado o uso de bens ou serviços em finalidade diversa da aprovada no ANEXO I;
+- e) Garantir que todas as licenças pertinentes para o bom funcionamento do projeto deste Contrato, tais como: alvará da prefeitura, auto de vistoria dos bombeiros, registros/autorizações do Ministério da Agricultura, Pecuária e Abastecimento, órgão ambiental, entre outros, estejam em conformidade e dentro da vigência indicado pelo órgão fiscalizador;
+- f) Manter e conservar, em perfeitas condições de uso e segurança, os bens materiais, máquinas e equipamentos adquiridos com os recursos do projeto, abstendo-se de aliená-los, cedê-los ou transferilos a terceiros sem prévia anuência do BANCO APOIADOR;
+- g) Inserir a logomarca do BANCO APOIADOR e a menção ao "Fundo Verde e de Equidade" em materiais impressos, eletrônicos ou equipamentos do projeto, observando aprovação e manual de marcas previamente disponibilizados;
+- h) Manter arquivadas e à disposição do BANCO APOIADOR, pelo prazo de 5 (cinco) anos após a conclusão do projeto, cópia de toda a documentação comprobatória de sua execução;
+- i) Abster-se de realizar quaisquer atividades que possam impactar negativamente a imagem, nome e reputação do BANCO APOIADOR;
+- j) Quando solicitado pelo BANCO APOIADOR, enviar imagens relativas às atividades do projeto. Estas imagens poderão ser utilizadas em materiais de divulgação dos projetos apoiados pelo BANCO APOIADOR ou outros materiais institucionais e os devidos créditos de autoria serão feitos ao autor da imagem;
+- k) Informar prontamente ao CORREALIZADOR e ao BANCO APOIADOR quaisquer mudanças em seu endereço, telefone, contatos, conta corrente, cartão CNPJ, entre outros;
+- l) Prover informações sobre o andamento das atividades e franquear o acesso para visitas de monitoramento presencial demandadas pelo BANCO APOIADOR ou pelo CORREALIZADOR.
 
-1. Enviar o extrato bancário completo, com os pagamentos do projeto claramente destacados.
-2. Não usar os recursos para cobrir tarifas de manutenção da conta.
+## 3.2 O CORREALIZADOR obriga-se a:
 
-Caso a opção seja a abertura de uma conta exclusiva ao apoio, tarifas de manutenção poderão ser aceitas.
+- a) Coordenar a Comissão de Representação, assegurando a realização de reuniões periódicas (preferencialmente quinzenais) em conjunto com os representantes das Associações Quilombolas. A Comissão irá: i. coordenar o acompanhamento, avaliação e fiscalização da execução física do projeto, atestando que os bens e serviços foram entregues conforme o cronograma e as especificações do ANEXO I - Proposta De Solução Do Proponente; ii. coordenar a análise da documentação fiscal apresentada
 
-Todas as despesas relacionadas ao apoio financeiro deverão ser comprovadas através de documentação específica, conforme orientações indicadas abaixo:
+<!-- image -->
 
-## Notas e cupons fiscais
+pela BENEFICIÁRIA e, estando regular, encaminhar para deliberação da Comissão para decisão sobre a autorização do pagamento;
 
-As notas fiscais deverão ser emitidas:
+- b) Encaminhar formalmente ao BANCO APOIADOR, via mensagem eletrônica institucional, a ata de reunião da Comissão acompanhada das respectivas notas fiscais/pedidos para a devida liberação financeira aos fornecedores;
+- c) Elaborar e encaminhar ao BANCO APOIADOR o Relatório Final de Acompanhamento após a conclusão do projeto, consolidando a prestação de contas física e financeira;
+- d) Comunicar imediatamente ao BANCO APOIADOR quaisquer irregularidades decorrentes do uso dos recursos repassados, suspeitas de desvio de finalidade ou outras pendências de ordem técnica ou legal.
+4. O BANCO APOIADOR obriga-se a:
+- a) efetuar as liberações de recursos conforme condições estabelecidas no item 2 deste contrato;
+- b) cumprir o avençado entre as partes.
 
-- com data compatível com a vigência do contrato do projeto;
-- em nome da instituição responsável;
+## 4. DA RESPONSABILIDADE
 
-- contendo CNPJ da instituição responsável;
-- contendo descrição do item/produto.
+- 4.1 O BANCO APOIADOR não se responsabilizará por atos praticados por terceiros, como acidentes e perdas que ocorram durante ou como resultados da execução do projeto, sendo ainda de responsabilidade da BENEFICIÁRIA os riscos e contingências decorrentes da execução do projeto, objeto deste contrato.
+- 4.2 Não cabe à BENEFICIÁRIA, ao CORREALIZADOR e/ou aos terceiros contratados questionar, sob qualquer forma e tempo, a existência de vínculo trabalhista ou previdenciário com o BANCO APOIADOR, eis que a responsabilidade pelos salários, encargos trabalhistas, previdenciários e fiscais pertinentes à mão de obra utilizada no projeto será da BENEFICIÁRIA e/ou dos respectivos prestadores de serviço, restando o BANCO APOIADOR isento de qualquer responsabilidade solidária ou subsidiária decorrente do apoio financeiro.
+- 4.3 Na hipótese de o BANCO APOIADOR ser condenado em reclamação trabalhista movida por empregado e/ou contratado do BENEFICIÁRIA e/ou responsável técnico(a), obriga-se este último a ressarcir toda e qualquer despesa incorrida pelo BANCO APOIADOR em razão dessa reclamação trabalhista, bem como a envidar os seus melhores esforços para, de pronto, excluir o BANCO APOIADOR da ação trabalhista.
+- 4.4 O BANCO APOIADOR, o CORREALIZADOR e a BENEFICIÁRIA são pessoas totalmente distintas e absolutamente independentes entre si, jurídica e financeiramente, isentando-se o BANCO APOIADOR de toda e qualquer responsabilidade perante os poderes públicos e terceiros decorrentes do objeto deste contrato.
+- 4.5 O objeto deste contrato corresponde ao projeto denominado [NOME DO PROJETO], na forma do detalhamento constante do ANEXO I, o qual pela sua realização responsabiliza-se solidariamente o CORREALIZADOR.
 
-## Exceções:
+## 5. DOS TRIBUTOS
 
-- Recibos e faturas serão aceitos em casos específicos como compra de passagens aéreas, passagens rodoviárias intermunicipais e interestaduais, pedágios, táxis e aluguel de veículo;
-- Cupons fiscais e recibos de pedágio não precisam ser emitidos em nome da instituição responsável e não pode ser emitido em nome de pessoa física - membro de equipe;
-- Recibos e bilhetes de táxi deverão conter data, nome e CPF do motorista, itinerário (percurso), número da placa do veículo e assinatura do motorista;
-- É possível também usar aplicativos que oferecem serviços de transporte (como Uber e 99) nos deslocamentos realizados em seu projeto. É essencial ter o recibo eletrônico, que deverá conter data, nome e CPF do motorista, itinerário (percurso) e número da placa do veículo.
+- 5.1 Os tributos (impostos, taxas, emolumentos, contribuições fiscais e parafiscais) que sejam devidos em decorrência, direta ou indireta, deste contrato e de sua execução, serão de exclusiva
 
-## Passagens aéreas
+<!-- image -->
 
-As passagens aéreas devem ser comprovadas por meio de faturas, portanto, deverão ser adquiridas por agências de turismo. Passagens adquiridas diretamente com as companhias aéreas são comprovadas apenas por bilhetes de compra e de embarque, que não são aceitos nas prestações de contas. Todos os viajantes devem ser membros do projeto, comprovado através da declaração de membro de equipe.
+responsabilidade do contribuinte, assim definido na forma tributária, sem direito a reembolso.
 
-## Hospedagem
+Parágrafo Único: O BANCO APOIADOR, quando na fonte retentora, descontará e recolherá, nos prazos da Lei, os tributos a que esteja obrigado pela legislação vigente.
 
-Para hospedagens envolvendo plataformas de viagem (Booking, Airbnb e Trivago), a prestação de contas deve seguir o recibo da plataforma.
+## 6. DA DIVULGAÇÃO
 
-## Observações importantes:
+- 6.1 Qualquer das partes poderá divulgar os resultados decorrentes deste contrato, obrigando-se, contudo, a consignar o apoio do BANCO APOIADOR.
+- 6.2 O Relatório Técnico Conclusivo será disponibilizado na íntegra em formato PDF no website do BANCO APOIADOR. Dessa forma, esse documento deverá apenas conter informações que possam ser divulgadas na página do projeto disponível. Informações de cunho científico que ainda não possam ser divulgadas deverão ser encaminhadas como anexo e não serão divulgadas até que sejam autorizadas pela Comissão de Representação.
+- 6.3 Qualquer que seja o veículo de comunicação utilizado, uma parte comunicará à outra onde foi ou será publicado.
+- 6.4 As partes obrigam-se a submeter uma à outra para apreciação e direito final de opinião sobre o conteúdo e/ou conveniência da divulgação de qualquer tipo de publicação ou de produto comercial, assim como, a oportunidade de serem firmados contratos destinados ao custeio da produção e comercialização das publicações e quaisquer outros que venham a ser coeditados.
+- 6.5 A BENEFICIÁRIA deve inserir a logomarca do BANCO APOIADOR em todo material impresso ou eletrônico.
 
-1) A contratação de pessoa física envolve questões tributárias/possíveis riscos, que por muitas vezes oneram os custos inicialmente previstos (os 20 % da RPA);
+## 7. DA AUDITORIA
 
-2) Como recomendação, na utilização de plataformas (Booking, Trivago, etc), avaliar a situação do prestador, pois além de complicações quanto a documentação fiscal, há o encarecimento do custo.
+- 7.1 A BENEFICIÁRIA e o CORREALIZADOR estão cientes que poderão ser efetuadas auditorias por empresa independente, sem nenhum custo às Partes, cujas datas aproximadas e nome da empresa serão previamente informados, comprometendo-se a colocar à disposição da equipe de auditoria todos os registros financeiros e livros contábeis referentes à doação (inclusive os fundos de contrapartida e de terceiros), e em colaborar no sentido de atender aos pedidos de informação feitos pela auditoria.
 
-## Pagamento a pessoas físicas
+## 8. DAS VISITAS E AVALIAÇÕES
 
-A comprovação de pagamento de pessoas físicas pode ser feita de quatro formas: Recibo de Pagamento de Autônomo, Nota Fiscal Avulsa (consultar prefeitura do município de prestação dos serviços para informações sobre emissão), holerite do funcionário ou MEI. Para tanto, a pessoa deve ser membro de equipe do projeto.
+- 8.1 A BENEFICIÁRIA está ciente que poderão ser efetuadas visitas de acompanhamento dos resultados e avaliações de impactos durante e após a execução do projeto, ocasião em que representante do CORREALIZADOR ou outro membro da Comissão designado, deverá estar presente. Essas visitas serão realizadas por técnicos/consultores do BANCO APOIADOR ou ainda por profissionais de outra instituição por ela indicada, a fim de estreitar as relações institucionais e verificar, em campo, as atividades desenvolvidas com os recursos do presente contrato e respectivos resultados, comprometendo-se a BENEFICIÁRIA e o CORREALIZADOR a colocar à disposição dos técnicos/consultores todos os registros e documentos porventura solicitados.
+- 8.2 O BANCO APOIADOR poderá solicitar a representante do CORREALIZADOR que compareça à sede do BANCO APOIADOR para demonstrar o andamento das atividades e os resultados obtidos. Na impossibilidade de comparecer, deverá indicar outro(a) membro da Comissão, para demonstrar o andamento do projeto.
+- 8.3 O representante do CORREALIZADOR, em nome da Comissão, se compromete a atender eventuais solicitações de informações feitas pelo BANCO APOIADOR após a conclusão do projeto. Tais consultas
 
-Atente-se aos documentos que devem ser enviados juntamente com a sua prestação de contas, para cada modalidade de pagamento:
+<!-- image -->
 
-- RPA: Deve ser encaminhado o Recibo de Pagamento Autônomo, junto ao comprovante de recolhimento do INSS do Empregado e INSS Patronal 20%;
-- Holerite: Deve ser encaminhado comprovante de recolhimento de IR, INSS, ISS e cópia do holerite; o recolhimento dos encargos é responsabilidade da instituição responsável e deve ser comprovado no momento da prestação de contas.
-- MEI: O objeto social da contratada precisa ser específico e compatível com o serviço que está sendo contratado. O faturamento não pode exceder o limite anual estabelecido por lei para Microempreendedor Individual e pode ter, no máximo, um empregado contratado com salário-mínimo vigente ou piso da categoria. Deve ser encaminhado o CCMEI (Certificado da Condição de Microempreendedor Individual), juntamente com a cópia da nota fiscal para comprovação de despesa.
+serão realizadas por via eletrônica ou postal e têm como objetivo avaliar os impactos para a conservação do projeto executado.
 
-Todo pagamento feito à pessoa física deverá vir acompanhado do comprovante de recolhimento de imposto. As guias para pagamento dos impostos (IR e INSS) podem ser encontradas no site da Receita Federal: www.receita.fazenda.gov.br. As guias de recolhimento de ISS deverão ser verificadas junto à prefeitura do município de prestação do serviço.
+## 9. DA VIGÊNCIA E RESCISÃO
 
-## Pagamento a terceiros
+- 9.1 O presente contrato é firmado por prazo determinado, com início na data da sua assinatura e término previsto para dd/mm/aaaa.
+- 9.2 O descumprimento das obrigações pela BENEFICIÁRIA poderá acarretar a rescisão do presente contrato. Caso reste comprovado o desvio de finalidade na aplicação dos recursos ou a utilização irregular de bens e serviços custeados pelo BANCO APOIADOR, a BENEFICIÁRIA ficará obrigada a ressarcir o BANCO APOIADOR pelos valores correspondentes, devidamente corrigidos.
+- 9.2.1 Identificado o descumprimento das obrigações, a BENEFICIÁRIA será notificada para que, no prazo de 10 (dez) dias úteis, regularize as pendências ou apresente justificativas.
+- 9.2.2 Apresentadas as justificativas, o BANCO APOIADOR decidirá, em até 5 (cinco) dias úteis, por acatá-las ou por rejeitá-las, com a consequente rescisão do contrato e aplicação de penalidade de ressarcimento referido no item 10.2.
 
-Todas as despesas com terceiros devem ser comprovadas (notas fiscais para pessoa jurídica ou recibo de pagamento de autônomo - RPA - para pessoas físicas), bem como a retenção de impostos.
+## 10. DA CONFIDENCIALIDADE
 
-Sobre a contratação de pessoa jurídica (lei da terceirização), é importante garantir que se enquadrem nos seguintes critérios: 1. Cessão de mão de obra; 2. Intramuros; 3. Habitualidade.
+- 10.1. A BENEFICIÁRIA e o CORREALIZADOR comprometem-se a manter sigilo absoluto e a não transmitir, divulgar ou utilizar-se em proveito próprio ou de terceiros quaisquer Informações Confidenciais pertinentes aos negócios e às atividades do BANCO APOIADOR, mesmo após o término deste Contrato.
+- 10.2. O termo "Informações Confidenciais" inclui, mas não se limita a: segredos industriais, segredos de negócio, know how e quaisquer informações, dados e experiências, técnicas ou não, divulgadas pelo BANCO APOIADOR e/ou obtidas pela BENEFICIÁRIA por qualquer meio, a partir da data de início do relacionamento entre as Partes.
+- 10.3. Excetuam-se do dever de confidencialidade as informações Confidenciais que comprovadamente:
+- a) Estavam em poder da BENEFICIÁRIA antes de terem sido obtidas, por força de e/ou em decorrência deste Contrato.
+- b) Sejam de domínio público.
+- c) Tenham sua divulgação autorizada pela BENEFICIÁRIA.
 
-Caso a contratação proposta tenha os requisitos acima, deve-se observar os seguintes pontos:
+## 10.4. A BENEFICIÁRIA e o CORREALIZADOR obrigam-se a:
 
-- Objeto social da Contratada: precisa ser específico e compatível com o serviço que está sendo contratado.
-- Capital social da Contratada: precisa ser compatível com a quantidade de empregados registrados (até 10 empregados capital mínimo de R$10K; 11 a 20 capital mínimo de R$25k; 21 a 50 capital mínimo de R$45K; 51 a 100 capital mínimo de R$100K e empresas com mais de 100 empregados capital mínimo de R$250K).
-- Responsabilidades da Contratada: contratar, remunerar e dirigir o trabalho realizado por seus trabalhadores.
-- Objeto certo e determinado: não pode haver dúvidas quanto ao objeto da contratação, precisa ser específico a fim de não haver qualquer desvio na execução. É vedada a utilização dos trabalhadores em atividades distintas daquelas contratadas.
-- Responsabilidade da Contratante: garantir as condições de segurança, higiene e salubridade dos trabalhadores terceirizados. Poderá estender o mesmo atendimento médico, ambulatorial e de refeição. É responsável subsidiária das obrigações trabalhistas.
-- Restrições: os serviços devem ser executados sem que haja pessoalidade, habitualidade e subordinação. É preciso cuidar principalmente da subordinação, ocorrendo esta hipótese poderá ser declarado o vínculo trabalhista e o consequente pagamento das diferenças salariais e de benefícios do período.
+- a) Formalizar e garantir o cumprimento do dever de confidencialidade por seus empregados, terceiros e subcontratados.
+- b) Garantir o acesso às Informações Confidenciais tão somente àqueles que tenham necessidade.
+- c) Notificar o BANCO APOIADOR caso seja determinado judicialmente a obrigação de revelar quaisquer Informações Confidenciais.
+- d) Responsabilizar-se pela quebra da confidencialidade, ocorrida por si ou pela mão de obra utilizada, respondendo pelos danos diretos e/ou indiretos causados ao BANCO APOIADOR ou a terceiros, sem
 
-Assim, deve-se observar as questões acima, se a relação de fato for:
+<!-- image -->
 
-- de vínculo empregatício: a entidade deve registrar a pessoa física como funcionário;
-- de prestação de serviço autônomo: a entidade deve contratar via RPA;
-- de terceirização (quarteirização) da atividade fim.
+prejuízo do pagamento da penalidade prevista neste Contrato.
 
-Lembrando sempre que a contratação (seja vínculo empregatício, seja RPA ou seja PJ) reflita a realidade, e não apenas uma escolha pela opção "menos onerosa" para a Instituição.
+- e) Notificar o BANCO APOIADOR, tão logo tome conhecimento, a respeito de qualquer divulgação das Informações Confidenciais por terceiros não autorizados nos termos deste Acordo.
+- f) Proteger as Informações Confidenciais divulgadas pelo BANCO APOIADOR usando o mesmo grau de cuidado e proteção que dispensa às suas Informações Confidenciais contra a divulgação, sendo requerido, todavia, no mínimo um cuidado razoável.
+- g) Não usar as Informações Confidenciais recebidas para outros fins além daqueles previstos neste Contrato.
 
-IMPORTANTE | O pagamento de encargos patronais e benefícios podem ser contemplados com recursos do projeto. As despesas não permitidas são: Plano de saúde, Plano odontológico, Seguro de vida, Convênio farmácia, Auxílio refeição, Auxílio alimentação, Auxílio transporte, Cesta básica, FGTS, PIS, 13º salário, férias e IRRF.
+## 11. DISPOSIÇÕES GERAIS
 
-## Despesas bancárias
+- 11.1 O BANCO APOIADOR poderá utilizar a qualquer momento os materiais do projeto objeto deste contrato, como fotografias, filmes, relatórios, slides, imagens, informações entre outros, em suas cartas, calendários e publicações com o objetivo de aumentar a credibilidade e a notoriedade do projeto, dando os devidos créditos de autoria.
+- 11.2 O BANCO APOIADOR, a BENEFICIÁRIA e o CORREALIZADOR declaram que não medirão esforços para manter o lugar de trabalho e as suas atividades, livres de quaisquer tipos de uso de drogas, sob as penas da Lei.
+- 11.3 Caso fortuito e força maior: Nenhuma das Partes será responsável perante a outra pelos danos diretos e/ou indiretos decorrentes de caso fortuito ou força maior.
+- 11.4 Cessão de crédito: É vedada à BENEFICIÁRIA a emissão de títulos de crédito relativos a este Contrato para desconto e/ou cobrança bancária ou faturada.
+- 11.5 Cessão de direitos e obrigações: É vedado à BENEFICIÁRIA ceder, no todo ou em parte, os direitos e obrigações deste Contrato.
+- 11.6 Título executivo extrajudicial: Os direitos e obrigações deste Contrato são considerados individualmente como título executivo extrajudicial, nos termos do artigo 784, inciso III do Código de Processo Civil.
+- 11.7 Novação: A falta de aplicação das penalidades previstas neste Contrato e/ou o não exercício de qualquer direito conferido às Partes serão considerados atos de mera tolerância e não implicarão em novação ou renúncia a direitos, podendo as Partes exercê-los a qualquer momento.
+- 11.8 Nulidade: A nulidade ou anulação de qualquer cláusula deste Contrato não implicará na nulidade ou anulação das demais cláusulas, que permanecerão vigentes e aplicáveis.
+- 11.9 Acordo integral: As Partes declaram que todos os entendimentos e ajustes mantidos anteriormente, de forma verbal ou escrita, estão integralmente traduzidos neste Contrato, não restando qualquer pendência em relação ao teor deste documento.
+- 11.10 Capacidade técnica: A BENEFICIÁRIA garante que seus objetos sociais são compatíveis com a execução deste Contrato e que detém capacitação técnica, experiência e know how para executá- lo.
+- 11.11 Representação e assinatura eletrônica: As Partes declaram que os representantes que assinam este instrumento têm os poderes necessários para tanto. As Partes reconhecem a veracidade,
 
-- A comprovação de tarifas bancárias será por meio do extrato de conta corrente da conta. Tarifas bancárias cobradas após o período de vigência do contrato não serão aceitas.
-- Não serão aceitos pagamentos de juros e IOF decorrentes de empréstimos, uso de cheque especial e produtos bancários similares.
-- Caso a instituição opte por abrir de uma conta exclusiva ao apoio, tarifas de manutenção poderão ser aceitas.
+<!-- image -->
 
-## Equipamentos e serviços internacionais
+autenticidade, integridade, validade e eficácia deste Contrato, nos termos do art. 219 do Código Civil, em formato eletrônico e assinado pelas Partes por meio de assinaturas eletrônicas digitais, nos termos do art. 10, da Medida Provisória nº 2.220-2, de 24 de agosto de 2001 ("MP nº 2.220-2"), como, por exemplo, por meio do upload e existência deste Contrato, bem como a aposição das respectivas assinaturas digitais neste Contrato, na plataforma de Certificação previamente indicada pelo BANCO APOIADOR ao CORREALIZADOR e à BENEFICIÁRIA. Nos termos do art. 220 do Código Civil, as Partes expressamente anuem e autorizam que, eventualmente, as assinaturas das Partes não precisam necessariamente ser apostas na mesma página de assinaturas deste Contrato.
 
-Não recomendamos a compra de material fora do país, devido ao prazo de entrega do produto e consequente possibilidade de atraso na execução das ações e entrega do relatório financeiro. Ainda, compras internacionais são mais suscetíveis a alterações de preços não previstas no orçamento aprovado devido a variações cambiais, despesas alfandegárias e taxas de importação. Entretanto, caso não haja alternativa à compra fora do país, a nota fiscal deverá vir acompanhada dos comprovantes das taxas de importação e nota de entrada, ou contrato de câmbio. As regras para importação são complexas e variam conforme o tipo de operação. Cabe ao responsável técnico e instituição responsável verificar todos os impostos e taxas incidentes sobre o produto, bem como encaminhar e acompanhar as tramitações junto à Receita Federal. Este mesmo procedimento deve ser seguido para serviços realizados fora do Brasil.
+11.12 Conflito de interesse: A BENEFICIÁRIA declara que não há qualquer conflito de interesses que possa comprometer a capacidade de execução deste Contrato, devendo notificar o CORREALIZADOR e o BANCO APOIADOR caso esta condição se altere.
 
-## Dicas e observações
+11.13 Prevalência: A seguinte ordem de prevalência deve ser considerada em caso de eventual contradição: CHAMADA, TERMOS ESPECÍFICOS, TERMOS GERAIS e ANEXOS.
 
-- Os documentos comprobatórios de despesas não podem estar ilegíveis, rasgados ou rasurados;
-- Não serão aceitos para comprovação de despesas documentos que estejam com descrições genéricas como 'despesas', 'diversos', 'gastos', 'alimentação' além de outras descrições não específicas;
-- Serão financiadas financiadas despesas com hospedagem, alimentação e viagens, mas esses gastos não devem ser agrupados em um único item como 'diárias' e 'reembolsos';
-- Para fins de prestação de contas deve-se observar a diferença entre despesas de refeição e alimentação. Refeição caracteriza-se por despesas como almoço, jantares ou lanches. Alimentação refere-se à compra de alimentos a serem preparados, por exemplo, os alimentos adquiridos em supermercados e afins. A distinção entre alimentação e refeição é exclusivamente para fins de emissão de documentos comprobatórios de despesas. Projetos que preveem despesa com refeição poderão utilizar o recurso com alimentação, e vice-versa;
-- Quando houver necessidade de compra de alimentação, evitar compra de supérfluos (balas, chicletes, chocolates, entre outros). Não serão aceitos documentos fiscais contemplando, apenas, a compra de supérfluos;
-- Sabonetes, papel higiênico, pilhas, sacos de lixo, álcool e demais itens de higiene e limpeza não são considerados alimentação e, portanto, não podem ser lançados na rubrica despesas de viagens como alimentação. Neste caso, estas despesas deverão ser relacionadas na rubrica Material de Consumo;
-- Somente serão contemplados com o recurso do projeto os itens que estiverem no orçamento e aprovados;
-- Não serão contemplados com recurso do projeto os seguintes itens: taxa administrativa, pagamento a sócios, multas, juros ou correção monetária, inclusive decorrente de pagamentos ou recolhimentos fora dos prazos, financiamento de dívidas e itens de publicidade;
-- As despesas previstas descritas não são exaustivas, cabendo às Instituições aprovar ou não a elegibilidade daquelas não contempladas acima;
-- Para ações apoiadas pela Fundação Grupo Boticário, só serão aceitas despesas com pessoal (passagens aéreas ou pagamentos a pessoas físicas) de membros de equipe cuja declaração tenha sido previamente enviada. Atente-se a isso antes de efetuar a sua prestação de contas no sistema.
+11.14 Marca: É vedado às Partes fazerem uso do nome e/ou MARCA da outra Parte para finalidade diversa da ora pactuada, exceto mediante autorização prévia e por escrito desta.
+
+## 12. OBRIGAÇÕES ESPECIAIS
+
+- 12.1 A BENEFICIÁRIA e o CORREALIZADOR comprometem-se, no âmbito de suas respectivas atuações no projeto, a:
+- I. Notificar o BANCO APOIADOR, em até 30 [trinta) dias corridos da data em que tomar ciência, de que ela ou qualquer de suas controladas, ou ainda, qualquer dos respectivos administradores, empregados, mandatários, representantes, fornecedores, contratados ou subcontratados relacionados ao projeto, encontram-se envolvidos em investigação, inquérito, ação, procedimento e/ou processo, judicial ou administrativo relativos à prática de atos lesivos, infrações ou crimes contra a ordem econômica ou tributária, o sistema financeiro, o mercado de capitais ou a Administração Pública, nacional ou estrangeira, de "lavagem" ou ocultação de bens, direitos e valores, terrorismo ou financiamento a terrorismo, previstos na legislação nacional e/ou estrangeira aplicável, desde que não estejam sob sigilo ou segredo de justiça, devendo, quando solicitado, pelo BRDE e sempre que disponível, fornecer cópias de eventuais decisões proferidas e de quaisquer acordos judiciais ou extrajudiciais firmados no âmbito dos citados procedimentos, bem como informações detalhadas sobre as medidas adotadas em resposta a tais procedimentos. Para fins dessa obrigação, considera- se ciência da(o) BENEFICIÁRIA:
+- a) o recebimento de citação, intimação ou notificação, judicial ou extrajudicial, efetuadas por autoridade judicial ou administrativa, nacional ou estrangeira;
+- b) a comunicação do fato pela(o) BENEFICIÁRIA à autoridade competente;
+- c) a adoção de medida judicial ou extrajudicial pela(o) BENEFICIÁRIA contra o infrator.
+- II. Não oferecer, prometer, dar, autorizar. solicitar ou aceitar, direta ou indiretamente, qualquer vantagem indevida, pecuniária ou de qualquer natureza, relacionada de qualquer forma com a finalidade da colaboração financeira, assim com o não praticar atos lesivos, infrações ou crimes contra a ordem econômica ou tributária, o sistema financeiro, o mercado de capitais ou a administração pública, nacional ou estrangeira, de "lavagem" ou ocultação de bens, direitos e valores, terrorismo ou
+
+<!-- image -->
+
+financiamento ao terrorismo, previstos na legislação nacional e/ou estrangeira aplicável e a tomar todas as medidas ao seu alcance para impedir administradores, mandatários, empregados, representantes, fornecedores, contratados ou subcontratados relacionados ao projeto, seus ou de suas controladas, de fazê-lo.
+
+## 13. MEIO AMBIENTE
+
+- 13.1 As seguintes regras regerão a relação do BENEFICIÁRIA com o BRDE, no que diz respeito aos possíveis efeitos do projeto apoiado junto ao meio ambiente:
+- a) Caso o projeto apoiado venha a provocar qualquer dano ambiental efetivo, fato assim considerado pela legislação federal ou estadual vigentes em relação à matéria, o BANCO APOIADOR exigirá do beneficiário a imediata reparação do dano ocorrido, sem prejuízo da suspensão das liberações até a total eliminação da causa do dano;
+- b) Na hipótese de haver sido liberada a totalidade dos recursos poderá o BANCO APOIADOR decretar a rescisão deste contrato, caso não haja imediata reparação do dano havido e a total eliminação da causa do dano;
+- c) Na hipótese de o BANCO APOIADOR vir a ser acionado judicialmente, por quem quer que seja, com a finalidade de responder financeiramente por dano ambiental causado pelo projeto apoiado e, em tendo que efetivamente fazê-lo, fica desde já assegurado seu direito de regresso contra o BENEFICIÁRIA.
+14. TERMO DE CONSENTIMENTO PARA TRATAMENTO DE DADOS PESSOAIS (TCTDP) no âmbito da Lei Geral de Proteção de Dados Pessoais (LGPD): A BENEFICIÁRIA, em consonância ao disposto na Lei nº 13.709, de 14.08.2018, notadamente seus artigos 7° e 11, e em razão do vínculo ora estabelecido com o BANCO APOIADOR, AUTORIZA o tratamento dos seus dados pessoais, incluindo os sensíveis, observadas as disposições legais e as condições estabelecidas nesta cláusula de Termo de Consentimento para Tratamento de Dados Pessoais [TCTDP) e na Política de Privacidade do BRDE publicada em https://www.brde.com.br/politica-de-privacidade.
+- 14.1 Política de Privacidade do BRDE: Ao conceder a autorização nos termos desta cláusula, cada titular confirma que leu e compreendeu a Política de Privacidade do BRDE disponibilizada em https://www.brde.corn.br/politica-de-privacidade, estando ciente, ainda, de que o BRDE poderá alterar sua Política de Privacidade a qualquer momento em razão de disposição legal ou regulamentar, mas que está obrigado a notificar o respectivo titular das modificações realizadas, podendo, inclusive, solicitar a emissão de novo TCTDP.
+- 14.2 Tratamento de Dados: A autorização ora concedida visa a permitir que o BRDE:
+- a) identifique e realize contato com o respectivo titular em razão deste instrumento ou de medidas e providências a ele relacionadas ou não;
+- b) cumpra obrigações decorrentes da legislação, bem como aquelas impostas por órgãos de fiscalização ou os fornecedores dos recursos utilizados na presente operação;
+- c) exerça e assegure o regular exercício de direitos em processo judicial, administrativo ou arbitral;
+- d) utilize os dados para o atendimento dos interesses legítimos do BRDE ou de terceiros, exceto no caso de prevalecerem direitos e liberdades fundamentais do titular que exijam a proteção dos dados
+
+<!-- image -->
+
+pessoais.
+
+- 14.3. Dados Pessoais: Os dados pessoais que cada titular autoriza o BRDE a utilizar e tratar são aqueles necessários para o cumprimento das finalidades de tratamento de dados pelo BRDE, conforme listagem contida na sua Política de Privacidade.
+- 14.4. Compartilhamento de Dados: O titular reconhece e aceita que o BRDE fica autorizado, na forma do caput desse item. a compartilhar os dados pessoais do titular com outros agentes de tratamento de dados relacionados à operação ora contratada, sempre que necessário para as finalidades listadas na Política de Privacidade do BRDE. desde que sejam respeitados os princípios da boa-fé, finalidade, adequação, necessidade, livre acesso, qualidade dos dados, transparência, segurança, prevenção, não discriminação, responsabilização e prestação de contas.
+- 14.5. Obrigações e direitos de terceiros no compartilhamento de dados: No caso em que o BRDE transfira dados pessoais para qualquer entidade, fica aceito e entendido pelo EMITENTE que essa entidade deverá tratar os dados pessoais do titular a fim de ajudá-lo no objeto a que se destina e esse interesse substitui o potencial interesse do titular em proteger sua privacidade pessoal, sendo aceito que a entidade possa entrar em contato, por quaisquer meios ou canais de comunicação, para oferecer produtos e serviços que sejam de interesse do respectivo titular.
+- 14.6. Responsabilidade pela Segurança dos Dados: O BRDE se responsabiliza por manter medidas de segurança, técnicas e administrativas suficientes a proteger os dados pessoais do titular e, no caso de incidente de segurança que envolva os dados do titular, o BRDE adotará as providências perante a Autoridade Nacional de Proteção de Dados [ANPD], comunicando ao respectivo titular, conforme previsto no art. 48 da Lei nº 13.709.
+- 14.7. Término do Tratamento dos Dados: É permitido ao BRDE manter e utilizar os dados pessoais do respectivo titular durante a vigência deste instrumento, para as finalidades relacionadas nessa cláusula e, após o término da vigência, para cumprimento de obrigação legal ou imposta por órgão de fiscalização, nos termos do art. 16 da Lei nº 13.709/2018.
+- 14.8. Direito de Revogação do Consentimento: O titular poderá revogar esse consentimento a qualquer tempo, por correio eletrônico (e-mail), carta ou outro meio disponibilizado pelo BRDE, conforme previsto no artigo 89, §5 º, da Lei nº 13.709/2018, estando ciente de que o BRDE, mesmo depois da revogação do consentimento, poderá permanecer utilizando os dados para as seguintes finalidades:
+- a) cumprimento, pelo BRDE, de obrigações impostas por órgãos de fiscalização;
+- b) exercício regular de direitos em processo judicial, administrativo ou arbitral;
+- c) atendimento de interesses legítimos do BRDE ou de terceiros envolvidos na operação ora formalizada, exceto no caso de prevalecerem direitos e liberdades fundamentais do titular que exijam a proteção dos dados pessoais.
+- 14.9. Tempo de Permanência dos Dados Recolhidos: O titular dos dados pessoais declara estar ciente de que o BRDE deverá permanecer com os seus dados pelo período mínimo de guarda de documentos, mesmo após o encerramento do vínculo contratual.
+- 14.10. Vazamento de Dados ou Acessos Não Autorizados - Penalidades: Havendo vazamento de dados pessoais do titular ou acesso não autorizado, e caso não haja acordo entre o respectivo titular
+
+<!-- image -->
+
+e o BRDE, o BRDE estará sujeito às penalidades previstas no art. 52 da Lei nº 13.709/2018.
+
+- 14.11. Da limitação do consentimento: Em caso de uso para finalidade que esteja em desacordo com o consentimento, o BRDE comunicará ao respectivo titular, que poderá revogar o consentimento, conforme previsto neste instrumento.
+15. FORO: O foro do presente instrumento é o da Agência do BRDE que contratou a colaboração financeira.
+
+E por assim estarem justas e contratadas, as partes e as testemunhas abaixo assinadas expressamente concordam em utilizar e reconhecem como válida a comprovação de autoria e integridade dos termos ora acordados, certificados através da plataforma DocuSign (www.docusign.com), através dos endereços das partes. A formalização das avenças na maneira supra acordada é suficiente para a validade e integral vinculação das partes ao presente instrumento, constituindo o mesmo como título executivo extrajudicial, na forma da lei.
+
+Porto Alegre, [dia] de [mês] de 202[x]
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+BANCO REGIONAL DE DESENVOLVIMENTO DO EXTREMO SUL - BRDE
+
+CNPJ: 92.816.560/0001-37
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+CORREALIZADOR: MUNICÍPIO DE TAVARES/RS
+
+CNPJ: 88.427.018/0001-15
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+BENEFICIÁRIA: XXXXXXXXXXXXX
+
+CPF: XXXXXXXXXXXXX
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+TESTEMUNHA 1: XXXXXXXXXXXXX
+
+CPF: XXXXXXXXXXXXX
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+TESTEMUNHA 2: XXXXXXXXXXXXX
+
+CPF: XXXXXXXXXXXXX
