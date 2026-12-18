@@ -4,7 +4,7 @@
     "name": "Querido Diário · Diários oficiais municipais (inovação)",
     "url": "https://queridodiario.ok.org.br/"
   },
-  "checked_at": "2026-12-17T22:01:46+00:00",
+  "checked_at": "2026-12-18T21:55:29+00:00",
   "status": "healthy",
   "error": null,
   "opportunities": [
@@ -15,7 +15,7 @@
         "name": "Querido Diário · Diários oficiais municipais (inovação)",
         "official": true,
         "url": "https://data.queridodiario.ok.org.br/2917607/2026-12-15/1416febba4f8339c8eaf31fc7a5d5893d24600fd.pdf",
-        "checked_at": "2026-12-17T22:01:46+00:00",
+        "checked_at": "2026-12-18T21:55:29+00:00",
         "stale": false
       },
       "external_id": null,
@@ -71,7 +71,7 @@
         "name": "Querido Diário · Diários oficiais municipais (inovação)",
         "official": true,
         "url": "https://data.queridodiario.ok.org.br/2917607/2026-12-15/1416febba4f8339c8eaf31fc7a5d5893d24600fd.pdf",
-        "checked_at": "2026-12-17T22:01:46+00:00",
+        "checked_at": "2026-12-18T21:55:29+00:00",
         "stale": false
       },
       "external_id": null,
@@ -127,7 +127,7 @@
         "name": "Querido Diário · Diários oficiais municipais (inovação)",
         "official": true,
         "url": "https://data.queridodiario.ok.org.br/4205407/2026-12-15/4d0ec39fa57b824a6b86156c52446778f7a96a21.pdf",
-        "checked_at": "2026-12-17T22:01:46+00:00",
+        "checked_at": "2026-12-18T21:55:29+00:00",
         "stale": false
       },
       "external_id": null,
@@ -175,13 +175,67 @@
       }
     },
     {
+      "id": "querido-diario-48344bbc0cf7",
+      "source": {
+        "id": "querido-diario",
+        "name": "Querido Diário · Diários oficiais municipais (inovação)",
+        "official": true,
+        "url": "https://data.queridodiario.ok.org.br/3170107/2026-12-16/619e93ae67568e033aeb733e209d526f201babd2.pdf",
+        "checked_at": "2026-12-18T21:55:29+00:00",
+        "stale": false
+      },
+      "external_id": null,
+      "title": "Uberaba/MG – Dezembro de 2026 EDITAL EM CUMPRIMENTO AO ARTIGO 2º. DA LEI FEDERAL Nº. 9.452/97 O Secretário Municipal de Desenvolvimento Econômico, Turismo e Inovação, no uso",
+      "description": "Dezembro de 2026 EDITAL EM CUMPRIMENTO AO ARTIGO 2º. DA LEI FEDERAL Nº. 9.452/97 O Secretário Municipal de Desenvolvimento Econômico, Turismo e Inovação, no uso das atribuições legais que são conferidas pelo Decreto nº 18 de 01 de Janeiro de 2025, notifica os partidos políticos, os sindicatos dos trabalhadores, as entidades empresariais e a quem possa interessar que o Município através da Secretaria de Desenvolvimento Econômico, Turismo e Inovação, foi beneficiado com recursos para o Fundo de Trabalho de Uberaba, abaixo elencados NOMENCLATURA AGÊNCIA/ BANCO CONTA DATA VALOR (R$) Fundo",
+      "funder": "Prefeitura de Uberaba",
+      "instrument": {
+        "type": "outros",
+        "repayable": false
+      },
+      "channel": "chamada_publica",
+      "status": "unknown",
+      "dates": {
+        "published": "2026-12-16",
+        "deadline": null
+      },
+      "eligibility": {
+        "organization_types": [
+          "startup",
+          "empresa",
+          "pessoa_fisica"
+        ],
+        "geography": [
+          "MG"
+        ]
+      },
+      "themes": [],
+      "funding": {
+        "program_budget": null
+      },
+      "documents": [
+        {
+          "title": "Diário oficial (texto)",
+          "url": "https://data.queridodiario.ok.org.br/3170107/2026-12-16/619e93ae67568e033aeb733e209d526f201babd2.txt",
+          "published": "2026-12-16"
+        }
+      ],
+      "changes": [],
+      "change_status": "baseline",
+      "matching": {
+        "eligible": false,
+        "ponte_score": 0,
+        "portfolio_tags": [],
+        "matches": []
+      }
+    },
+    {
       "id": "querido-diario-220f8ef5741a",
       "source": {
         "id": "querido-diario",
         "name": "Querido Diário · Diários oficiais municipais (inovação)",
         "official": true,
         "url": "https://data.queridodiario.ok.org.br/4106902/2026-12-14/5f11320fe4b1e75c185b93e6a1ca070199357db9.pdf",
-        "checked_at": "2026-12-17T22:01:46+00:00",
+        "checked_at": "2026-12-18T21:55:29+00:00",
         "stale": false
       },
       "external_id": null,
@@ -237,7 +291,7 @@
         "name": "Querido Diário · Diários oficiais municipais (inovação)",
         "official": true,
         "url": "https://data.queridodiario.ok.org.br/4106902/2026-12-14/5f11320fe4b1e75c185b93e6a1ca070199357db9.pdf",
-        "checked_at": "2026-12-17T22:01:46+00:00",
+        "checked_at": "2026-12-18T21:55:29+00:00",
         "stale": false
       },
       "external_id": null,
@@ -291,7 +345,7 @@
         "name": "Querido Diário · Diários oficiais municipais (inovação)",
         "official": true,
         "url": "https://data.queridodiario.ok.org.br/3502101/2026-12-16/5f23291838e5d279775486842a2f57741b99d8cf.pdf",
-        "checked_at": "2026-12-17T22:01:46+00:00",
+        "checked_at": "2026-12-18T21:55:29+00:00",
         "stale": false
       },
       "external_id": null,
@@ -345,7 +399,7 @@
         "name": "Querido Diário · Diários oficiais municipais (inovação)",
         "official": true,
         "url": "https://data.queridodiario.ok.org.br/4311809/2026-12-15/8011cfc22f9f133dc0025076e75ecc75655104c2.pdf",
-        "checked_at": "2026-12-17T22:01:46+00:00",
+        "checked_at": "2026-12-18T21:55:29+00:00",
         "stale": false
       },
       "external_id": null,
@@ -399,7 +453,7 @@
         "name": "Querido Diário · Diários oficiais municipais (inovação)",
         "official": true,
         "url": "https://data.queridodiario.ok.org.br/4311809/2026-12-15/8011cfc22f9f133dc0025076e75ecc75655104c2.pdf",
-        "checked_at": "2026-12-17T22:01:46+00:00",
+        "checked_at": "2026-12-18T21:55:29+00:00",
         "stale": false
       },
       "external_id": null,
@@ -453,7 +507,7 @@
         "name": "Querido Diário · Diários oficiais municipais (inovação)",
         "official": true,
         "url": "https://data.queridodiario.ok.org.br/3548500/2026-12-11/6950018a1d26a6bbe26e2491eb9e235ce277e38f.pdf",
-        "checked_at": "2026-12-17T22:01:46+00:00",
+        "checked_at": "2026-12-18T21:55:29+00:00",
         "stale": false
       },
       "external_id": null,
@@ -507,7 +561,7 @@
         "name": "Querido Diário · Diários oficiais municipais (inovação)",
         "official": true,
         "url": "https://data.queridodiario.ok.org.br/4106902/2026-12-14/5f11320fe4b1e75c185b93e6a1ca070199357db9.pdf",
-        "checked_at": "2026-12-17T22:01:46+00:00",
+        "checked_at": "2026-12-18T21:55:29+00:00",
         "stale": false
       },
       "external_id": null,
@@ -563,7 +617,7 @@
         "name": "Querido Diário · Diários oficiais municipais (inovação)",
         "official": true,
         "url": "https://data.queridodiario.ok.org.br/4311809/2026-12-15/8011cfc22f9f133dc0025076e75ecc75655104c2.pdf",
-        "checked_at": "2026-12-17T22:01:46+00:00",
+        "checked_at": "2026-12-18T21:55:29+00:00",
         "stale": false
       },
       "external_id": null,
@@ -617,7 +671,7 @@
         "name": "Querido Diário · Diários oficiais municipais (inovação)",
         "official": true,
         "url": "https://data.queridodiario.ok.org.br/4311809/2026-12-15/8011cfc22f9f133dc0025076e75ecc75655104c2.pdf",
-        "checked_at": "2026-12-17T22:01:46+00:00",
+        "checked_at": "2026-12-18T21:55:29+00:00",
         "stale": false
       },
       "external_id": null,
@@ -671,7 +725,7 @@
         "name": "Querido Diário · Diários oficiais municipais (inovação)",
         "official": true,
         "url": "https://data.queridodiario.ok.org.br/3502101/2026-12-16/5f23291838e5d279775486842a2f57741b99d8cf.pdf",
-        "checked_at": "2026-12-17T22:01:46+00:00",
+        "checked_at": "2026-12-18T21:55:29+00:00",
         "stale": false
       },
       "external_id": null,
@@ -725,7 +779,7 @@
         "name": "Querido Diário · Diários oficiais municipais (inovação)",
         "official": true,
         "url": "https://data.queridodiario.ok.org.br/4106902/2026-12-14/5f11320fe4b1e75c185b93e6a1ca070199357db9.pdf",
-        "checked_at": "2026-12-17T22:01:46+00:00",
+        "checked_at": "2026-12-18T21:55:29+00:00",
         "stale": false
       },
       "external_id": null,
@@ -779,7 +833,7 @@
         "name": "Querido Diário · Diários oficiais municipais (inovação)",
         "official": true,
         "url": "https://data.queridodiario.ok.org.br/3548500/2026-12-11/6950018a1d26a6bbe26e2491eb9e235ce277e38f.pdf",
-        "checked_at": "2026-12-17T22:01:46+00:00",
+        "checked_at": "2026-12-18T21:55:29+00:00",
         "stale": false
       },
       "external_id": null,
@@ -833,7 +887,7 @@
         "name": "Querido Diário · Diários oficiais municipais (inovação)",
         "official": true,
         "url": "https://data.queridodiario.ok.org.br/3548500/2026-12-11/6950018a1d26a6bbe26e2491eb9e235ce277e38f.pdf",
-        "checked_at": "2026-12-17T22:01:46+00:00",
+        "checked_at": "2026-12-18T21:55:29+00:00",
         "stale": false
       },
       "external_id": null,
@@ -887,7 +941,7 @@
         "name": "Querido Diário · Diários oficiais municipais (inovação)",
         "official": true,
         "url": "https://data.queridodiario.ok.org.br/3525300/2026-12-11/72245b1356312687ac19da059dd41e224325b3de.pdf",
-        "checked_at": "2026-12-17T22:01:46+00:00",
+        "checked_at": "2026-12-18T21:55:29+00:00",
         "stale": false
       },
       "external_id": null,
@@ -944,7 +998,7 @@
         "name": "Querido Diário · Diários oficiais municipais (inovação)",
         "official": true,
         "url": "https://data.queridodiario.ok.org.br/2917607/2026-12-15/1416febba4f8339c8eaf31fc7a5d5893d24600fd.pdf",
-        "checked_at": "2026-12-17T22:01:46+00:00",
+        "checked_at": "2026-12-18T21:55:29+00:00",
         "stale": false
       },
       "external_id": null,
@@ -1000,7 +1054,7 @@
         "name": "Querido Diário · Diários oficiais municipais (inovação)",
         "official": true,
         "url": "https://data.queridodiario.ok.org.br/2917607/2026-12-15/1416febba4f8339c8eaf31fc7a5d5893d24600fd.pdf",
-        "checked_at": "2026-12-17T22:01:46+00:00",
+        "checked_at": "2026-12-18T21:55:29+00:00",
         "stale": false
       },
       "external_id": null,
