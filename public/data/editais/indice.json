@@ -1035,6 +1035,18 @@
   "prazo_no_edital": "2027-04-01",
   "segundos": 0.0
  },
+ "fapesp-4829c33a3c58": {
+  "arquivo": "fapesp-4829c33a3c58.md",
+  "conversor": "html",
+  "convertido_em": "2026-12-19T17:26:21+00:00",
+  "formato": "html",
+  "paginas": 0,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://fapesp.br/18565/chamada-de-propostas-de-pesquisa-2026-grande-area-de-ciencias-da-saude-biologicas-agronomia-e-veterinaria",
+  "pdf_sha256": "b48bf9162317943d87cda4bf3f3dc56fffe65996ce300373edc437c89d2f675c",
+  "prazo_no_edital": "2027-04-30",
+  "segundos": 0.0
+ },
  "fapesp-52275773a6a5": {
   "arquivo": "fapesp-52275773a6a5.md",
   "conversor": "html",
