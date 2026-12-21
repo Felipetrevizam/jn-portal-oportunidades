@@ -179,6 +179,18 @@
   "prazo_no_edital": null,
   "segundos": 5.1
  },
+ "capes-7c2c284a8438": {
+  "arquivo": "capes-7c2c284a8438.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-21T21:27:04+00:00",
+  "formato": "pdf",
+  "paginas": 23,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2949935_site.pdf/@@display-file/file",
+  "pdf_sha256": "32b68fb1e2229d7f9512208fa0846827e9a96831ce50a4cd95fe296d03bad645",
+  "prazo_no_edital": "2028-05-30",
+  "segundos": 36.3
+ },
  "capes-a7e6c76e504d": {
   "arquivo": "capes-a7e6c76e504d.md",
   "convertido_em": "2026-11-27T21:40:39+00:00",
@@ -360,6 +372,18 @@
   "pdf_sha256": "095ffc814e34c218108c977e2b4a77aecdc21b1cf9671d9e6125d405187d2189",
   "prazo_no_edital": "2027-02-12",
   "segundos": 204.8
+ },
+ "cnpq-40-2026": {
+  "arquivo": "cnpq-40-2026.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-21T21:23:40+00:00",
+  "formato": "pdf",
+  "paginas": 8,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-40-2026/ChamadaPblica4020262864695.pdf",
+  "pdf_sha256": "9f8c280d464edc405e8095c9159b826420456a85a39a3b053faf39e7a4796435",
+  "prazo_no_edital": "2027-04-05",
+  "segundos": 19.9
  },
  "confap-44ec0291a3a0": {
   "arquivo": "confap-44ec0291a3a0.md",
@@ -826,6 +850,18 @@
   "pdf_sha256": "7ebab5a7d2590a3294a70f31fa51c870b07c4240001f5c87cc9bd50ecb8b72bc",
   "prazo_no_edital": "2026-12-10",
   "segundos": 32.1
+ },
+ "faperj-42-2026": {
+  "arquivo": "faperj-42-2026.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-21T21:25:58+00:00",
+  "formato": "pdf",
+  "paginas": 49,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_42_2026_–_Programa_de_Mobilidade_Internacional_FAPERJ-FRANÇA_(6ª_edição).pdf",
+  "pdf_sha256": "36f2e6b6770fa397a2e0a404b8cf8932c9ade58b283d1e9f3996701f501de831",
+  "prazo_no_edital": "2027-12-31",
+  "segundos": 74.9
  },
  "faperr-6abb44eeab4a": {
   "arquivo": "faperr-6abb44eeab4a.md",
@@ -1654,6 +1690,18 @@
   "pdf_sha256": "2ebf824dcf012fce0a3caf285413ba50df892cf92c02258c89372863f422d20e",
   "prazo_no_edital": "2014-11-21",
   "segundos": 11.3
+ },
+ "fundo-casa-b0708aeeed5d": {
+  "arquivo": "fundo-casa-b0708aeeed5d.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-21T21:34:02+00:00",
+  "formato": "pdf",
+  "paginas": 5,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://casa.org.br/wp-content/uploads/2020/06/chamada_projetos_institucionais_pesca.pdf",
+  "pdf_sha256": "6ab78685e3e1577a1b6e9adc6fc858bafa846873ad4a6a09a4a97c8727be5a0f",
+  "prazo_no_edital": "2020-07-19",
+  "segundos": 9.7
  },
  "ics-3886923a55d8": {
   "arquivo": "ics-3886923a55d8.md",
