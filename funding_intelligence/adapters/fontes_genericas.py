@@ -77,9 +77,9 @@ FONTES: list[Config] = [
            modo="wp", wp_categorias=("chamadas-abertas", "chamadas-em-andamento"), geografia=("SC",)),
     # FAPs com página HTML de editais abertos.
     Config(id="fapeg", nome="FAPEG", url="https://goias.gov.br/fapeg/editais/inscricoes-abertas/", financiador="FAPEG",
-           # Tabela: Nº | Tipo | Origem | Descrição | Link ("ABRIR").
-           item_seletor="table tbody tr", titulo_seletor="td:nth-of-type(4)", conteudo="main, article",
-           lista_abertas=True, geografia=("GO",)),
+           # A tabela virou planilha montada por JavaScript (dezembro de 2026). A
+           # primeira aba é a de inscrições abertas: Nº | Tipo | Origem | Descrição | Link.
+           modo="planilha", conteudo="main, article", vazio_valido=True, lista_abertas=True, geografia=("GO",)),
     Config(id="fapitec", nome="FAPITEC/SE", url="https://fapitec.se.gov.br/editais-abertos/", financiador="FAPITEC/SE",
            inicio_titulo=TITULO_EDITAL, lista_abertas=True, ano_minimo=ANO - 1, geografia=("SE",)),
     Config(id="fapes", nome="FAPES", url="https://fapes.es.gov.br/editais-abertos-pesquisa-4", financiador="FAPES",

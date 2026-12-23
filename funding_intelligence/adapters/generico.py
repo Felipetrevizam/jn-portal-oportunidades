@@ -38,6 +38,7 @@ from pypdf import PdfReader
 
 from funding_intelligence.adapters.base import BaseAdapter
 from funding_intelligence.models import THEME_ALIASES, ascii_fold, clean_text, opportunity
+from funding_intelligence.planilha import ler_primeira_aba
 
 # ------------------------------------------------------------------ datas
 
@@ -64,6 +65,9 @@ GATILHO = (
 INTERVALO = re.compile(rf"{GATILHO}[^\n]{{0,90}}?({DATA})\s*(?:a|at[ée]|-|–|e)\s*({DATA})", re.I)
 ATE = re.compile(rf"{GATILHO}[^\n]{{0,90}}?(?:at[ée]|limite|:)\s*(?:o\s+dia\s+)?({DATA})", re.I)
 PROXIMA = re.compile(rf"{GATILHO}[^\n]{{0,60}}?({DATA})", re.I)
+# "Prazo para recurso administrativo" vem meses depois da submissão. Singular de
+# propósito: "recursos financeiros" não é contestação.
+CONTESTACAO = re.compile(r"\brecurso\b|recursos?\s+administrativ|interposi[çc][ãa]o|impugna[çc]", re.I)
 
 
 def para_iso(valor: str) -> str | None:
@@ -99,13 +103,11 @@ def extrair_prazo(texto: str) -> str | None:
     submissão, vale a última; e o fim de "de 01/10 a 30/11" é 30/11.
     """
     plano = re.sub(r"\s+", " ", texto)
-    datas: list[str] = []
-    for m in INTERVALO.finditer(plano):
-        datas.append(m.group(2))
-    for m in ATE.finditer(plano):
-        datas.append(m.group(1))
-    if not datas:
-        datas = [m.group(1) for m in PROXIMA.finditer(plano)]
+
+    def achados(padrao: re.Pattern[str], grupo: int) -> list[str]:
+        return [m.group(grupo) for m in padrao.finditer(plano) if not CONTESTACAO.search(m.group(0))]
+
+    datas = achados(INTERVALO, 2) + achados(ATE, 1) or achados(PROXIMA, 1)
     isos = [d for d in (para_iso(x) for x in datas) if d]
     return max(isos) if isos else None
 
@@ -296,7 +298,8 @@ class Config:
     # Tipo da fonte em config/sources.json.
     tipo: str = "fundacao_estadual"
     prioridade: str = "P2"
-    # De onde vem a lista: "html" (página), "wp" (WordPress REST) ou "rss".
+    # De onde vem a lista: "html" (página), "wp" (WordPress REST), "rss" ou
+    # "planilha" (a página aponta para um .xlsx público com a lista).
     modo: str = "html"
     # Páginas extras da mesma listagem (paginação, abas por ano).
     urls_extras: tuple[str, ...] = ()
@@ -354,6 +357,11 @@ class Config:
     json_titulo: str = "title"
     json_link: str = "link"
     json_texto: tuple[str, ...] = ()
+    # Modo "planilha": onde a página guarda o endereço do .xlsx e as colunas usadas.
+    planilha_seletor: str = "[data-original-url]"
+    planilha_atributo: str = "data-original-url"
+    planilha_titulo: str = "Descrição"
+    planilha_link: str = "Link"
     # Hook para casos especiais sem criar outro adaptador.
     ajustar: Callable[["Trecho"], "Trecho | None"] | None = None
 
@@ -401,6 +409,8 @@ class AdaptadorGenerico(BaseAdapter):
             trechos = self._trechos_rss()
         elif cfg.modo == "json":
             trechos = self._trechos_json()
+        elif cfg.modo == "planilha":
+            trechos = self._trechos_planilha()
         else:
             trechos = []
             fila = [cfg.url, *cfg.urls_extras]
@@ -563,6 +573,27 @@ class AdaptadorGenerico(BaseAdapter):
                     blocos.append(Bloco(f"{rotulo}: {clean_text(sopa.get_text(' '))}", [], "p"))
             link = item.get(cfg.json_link)
             trechos.append(Trecho(titulo=limpar_titulo(titulo), url=str(link) if link else None, blocos=blocos))
+        if cfg.ano_minimo:
+            trechos = [t for t in trechos if self._ano_ok(t)]
+        return trechos
+
+    def _trechos_planilha(self) -> list[Trecho]:
+        cfg = self.config
+        el = self._sopa(cfg.url).select_one(cfg.planilha_seletor)
+        if el is None or not el.get(cfg.planilha_atributo):
+            raise ValueError(f"{cfg.nome}: a página não aponta mais para a planilha em {cfg.url}")
+        linhas = ler_primeira_aba(self._baixar(urljoin(cfg.url, el[cfg.planilha_atributo])))
+        # Planilha sem linha é "nada aberto hoje"; coluna renomeada é erro.
+        if linhas and not any(cfg.planilha_titulo in linha for linha in linhas):
+            raise ValueError(f"{cfg.nome}: a planilha não tem mais a coluna '{cfg.planilha_titulo}'")
+        trechos = []
+        for linha in linhas:
+            titulo = linha.get(cfg.planilha_titulo, ("", None))[0]
+            if not titulo:
+                continue
+            link = linha.get(cfg.planilha_link, ("", None))[1]
+            blocos = [Bloco(f"{nome} {texto}", [], "td") for nome, (texto, _) in linha.items() if nome != cfg.planilha_link]
+            trechos.append(Trecho(titulo=limpar_titulo(titulo), url=link, blocos=blocos))
         if cfg.ano_minimo:
             trechos = [t for t in trechos if self._ano_ok(t)]
         return trechos

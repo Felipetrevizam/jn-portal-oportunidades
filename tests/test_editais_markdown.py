@@ -1,4 +1,5 @@
 import importlib.util
+import tempfile
 import unittest
 from pathlib import Path
 import sys
@@ -231,3 +232,18 @@ class BuscaNaPaginaTests(unittest.TestCase):
         op = {"id": "x", "title": "EDITAL Nº 72/2026 - SELEÇÃO", "source": {"url": "https://fapesq.rpp.br/e/72"}}
         formato, doc = em.buscar_na_pagina(op, self.Falso({"https://fapesq.rpp.br/e/72": html}), set())
         self.assertEqual(("pdf", "https://fapesq.rpp.br/up/edital-72-2026-game-dev.pdf"), (formato, doc["url"]))
+
+
+class PrazoRelidoTests(unittest.TestCase):
+    def test_edital_ja_convertido_ganha_o_prazo_corrigido(self):
+        texto = "---\nconvertido_em: \"x\"\n---\nSubmissão das propostas até 26/02/2027. Prazo para recurso administrativo até 20/08/2027."
+        with tempfile.TemporaryDirectory() as pasta:
+            (Path(pasta) / "a.md").write_text(texto, encoding="utf-8")
+            indice = {
+                "a": {"arquivo": "a.md", "prazo_no_edital": "2027-08-20"},
+                "sumiu": {"arquivo": "b.md", "prazo_no_edital": "2027-01-01"},
+            }
+            self.assertEqual(1, em.recalcular_prazos(indice, Path(pasta)))
+            self.assertEqual(0, em.recalcular_prazos(indice, Path(pasta)))
+        self.assertEqual("2027-02-26", indice["a"]["prazo_no_edital"])
+        self.assertEqual("2027-01-01", indice["sumiu"]["prazo_no_edital"])

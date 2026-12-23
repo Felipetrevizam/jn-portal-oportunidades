@@ -204,6 +204,31 @@ def cabecalho(op: dict, doc: dict, conv, agora: str) -> str:
     return "\n".join(linhas)
 
 
+def prazo_do_texto(markdown: str) -> str | None:
+    prazo = extrair_prazo(markdown)
+    return prazo if prazo and prazo >= "2000-01-01" else None
+
+
+def recalcular_prazos(indice: dict, saida: Path) -> int:
+    """Relê o prazo dos editais já convertidos. Devolve quantos mudaram.
+
+    O PDF não é convertido de novo, então sem isto uma correção na leitura de
+    prazos só valeria para edital novo, e o prazo errado ficaria no índice.
+    """
+    mudaram = 0
+    for entrada in indice.values():
+        caminho = saida / entrada["arquivo"]
+        if not caminho.exists():
+            continue
+        texto = caminho.read_text(encoding="utf-8")
+        corpo = texto.split("\n---\n", 1)[1] if texto.startswith("---\n") and "\n---\n" in texto else texto
+        prazo = prazo_do_texto(corpo)
+        if prazo != entrada.get("prazo_no_edital"):
+            entrada["prazo_no_edital"] = prazo
+            mudaram += 1
+    return mudaram
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--catalogo", default="public/data/funding-opportunities-v2.json")
@@ -224,6 +249,10 @@ def main() -> int:
     caminho_indice = saida / "indice.json"
     indice = json.loads(caminho_indice.read_text(encoding="utf-8")) if caminho_indice.exists() else {}
 
+    if mudaram := recalcular_prazos(indice, saida):
+        caminho_indice.write_text(json.dumps(indice, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
+        print(f"prazo relido e corrigido em {mudaram} editais já convertidos")
+
     catalogo = json.loads(Path(args.catalogo).read_text(encoding="utf-8"))
     hoje = datetime.now(timezone.utc).date().isoformat()
     ops = [o for o in catalogo["opportunities"] if o.get("status") in ("open", "unknown")]
@@ -240,7 +269,7 @@ def main() -> int:
         agora = datetime.now(timezone.utc).isoformat(timespec="seconds")
         arquivo = nome_arquivo(op["id"])
         (saida / arquivo).write_text(cabecalho(op, doc, conv, agora) + conv.markdown, encoding="utf-8")
-        prazo = extrair_prazo(conv.markdown)
+        prazo = prazo_do_texto(conv.markdown)
         indice[op["id"]] = {
             "arquivo": arquivo,
             "pdf_oficial": doc["url"],
@@ -249,7 +278,7 @@ def main() -> int:
             "conversor": conv.conversor,
             "paginas": conv.paginas,
             "paginas_com_ocr": conv.paginas_imagem,
-            "prazo_no_edital": prazo if prazo and prazo >= "2000-01-01" else None,
+            "prazo_no_edital": prazo,
             "convertido_em": agora,
             "segundos": round(time.monotonic() - inicio, 1),
         }
