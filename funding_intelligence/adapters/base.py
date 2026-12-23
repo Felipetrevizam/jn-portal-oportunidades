@@ -4,6 +4,7 @@ import io
 import json
 import os
 import socket
+import sys
 import time
 import urllib.error
 import urllib.parse
@@ -43,6 +44,35 @@ def erro_passageiro(erro: BaseException) -> bool:
 # reset, timeout, 5xx ou 403 é refeito pelo retransmissor, e o site passa a ir
 # direto por ele até o fim da execução.
 HOSTS_VIA_RELAY: set[str] = set()
+# Sites que o próprio retransmissor não atende (domínio fora da lista, resposta
+# grande demais): nesses, só resta insistir na conexão direta.
+HOSTS_SEM_RELAY: set[str] = set()
+
+
+class ErroDoRelay(RuntimeError):
+    """O retransmissor não conseguiu a página, com o motivo que ele informou.
+
+    `recusado` separa "não atendo este pedido" de "o site não me respondeu".
+    """
+
+    def __init__(self, status: int, motivo: str) -> None:
+        super().__init__(f"retransmissor: {motivo} (HTTP {status})")
+        self.recusado = status in (400, 401, 403, 413)
+
+
+def _erro_do_relay(erro: urllib.error.HTTPError) -> Exception:
+    """Status do site passa como veio; erro do retransmissor ganha o motivo.
+
+    O retransmissor marca com `x-relay-url-final` tudo o que veio do site. Sem
+    a marca, o erro é dele, e o corpo é `{"erro": "..."}`.
+    """
+    if erro.headers and erro.headers.get("x-relay-url-final"):
+        return erro
+    try:
+        motivo = str(json.loads(erro.read(4096))["erro"])
+    except Exception:
+        motivo = "resposta sem motivo"
+    return ErroDoRelay(erro.code, motivo)
 
 
 def _relay() -> tuple[str, str] | None:
@@ -60,8 +90,11 @@ def _pelo_relay(url: str, headers: dict[str, str], relay: tuple[str, str]) -> by
         f"{endereco}?url={urllib.parse.quote(url, safe='')}",
         headers={"Authorization": f"Bearer {segredo}", "x-relay-accept": headers.get("Accept", "*/*"), "User-Agent": USER_AGENT},
     )
-    with urllib.request.urlopen(pedido, timeout=60) as resposta:
-        return resposta.read()
+    try:
+        with urllib.request.urlopen(pedido, timeout=60) as resposta:
+            return resposta.read()
+    except urllib.error.HTTPError as erro:
+        raise _erro_do_relay(erro) from erro
 
 
 class BaseAdapter(ABC):
@@ -93,16 +126,27 @@ class BaseAdapter(ABC):
         relay = _relay() if method == "GET" and data is None else None
         host = urllib.parse.urlsplit(url).netloc.lower()
         if relay and host in HOSTS_VIA_RELAY:
-            return _pelo_relay(url, request_headers, relay)
+            try:
+                return _pelo_relay(url, request_headers, relay)
+            except ErroDoRelay as recusa:
+                if not recusa.recusado:
+                    raise
         for tentativa in range(len(ESPERAS_RETENTATIVA_S) + 1):
             request = urllib.request.Request(url, headers=request_headers, data=data, method=method)
             try:
                 with urllib.request.urlopen(request, timeout=45) as response:
                     return response.read()
             except Exception as erro:
-                if relay and _bloqueado(erro):
-                    HOSTS_VIA_RELAY.add(host)
-                    return _pelo_relay(url, request_headers, relay)
+                if relay and host not in HOSTS_SEM_RELAY and _bloqueado(erro):
+                    try:
+                        corpo = _pelo_relay(url, request_headers, relay)
+                        HOSTS_VIA_RELAY.add(host)
+                        return corpo
+                    except ErroDoRelay as recusa:
+                        if not recusa.recusado:
+                            raise
+                        HOSTS_SEM_RELAY.add(host)
+                        print(f"::warning::{host}: {recusa}", file=sys.stderr)
                 if tentativa == len(ESPERAS_RETENTATIVA_S) or not erro_passageiro(erro):
                     raise
                 time.sleep(ESPERAS_RETENTATIVA_S[tentativa])

@@ -56,8 +56,11 @@ FONTES: list[Config] = [
     Config(id="fapeal", nome="FAPEAL", url="https://www.fapeal.br/pesquisador/editais/", financiador="FAPEAL",
            modo="wp", wp_categorias=("editais-vigentes", "chamadas-abertas"), lista_abertas=True,
            ano_minimo=ANO - 1, geografia=("AL",)),
-    Config(id="fapesb", nome="FAPESB", url="https://www.fapesb.ba.gov.br/category/edital/", financiador="FAPESB",
-           modo="wp", wp_categorias=("aberto",), ano_minimo=ANO - 1, geografia=("BA",)),
+    # O site saiu do WordPress próprio para o portal do estado em dezembro de 2026.
+    # A coluna "Data(s)" não é prazo (há edital "Aberto" com data de 2025): sem
+    # prazo no texto, a situação fica desconhecida.
+    Config(id="fapesb", nome="FAPESB", url="https://www.ba.gov.br/fapesb/editais/all/Abertos", financiador="FAPESB",
+           inicio_link=r"/fapesb/(?:editais/\d+/|edital-|chamada-)", ano_minimo=ANO - 1, geografia=("BA",)),
     Config(id="fapema", nome="FAPEMA", url="https://www.fapema.br/category/editais/editais-em-aberto/", financiador="FAPEMA",
            modo="wp", wp_categorias=("editais-em-aberto", "em-aberto"), lista_abertas=True, ano_minimo=ANO - 1,
            geografia=("MA",)),

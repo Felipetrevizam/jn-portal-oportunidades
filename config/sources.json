@@ -160,7 +160,7 @@
       "type": "fundacao_estadual",
       "adapter": "fapesb",
       "frequency": "daily",
-      "url": "https://www.fapesb.ba.gov.br/category/edital/",
+      "url": "https://www.ba.gov.br/fapesb/editais/all/Abertos",
       "priority": "P2"
     },
     {

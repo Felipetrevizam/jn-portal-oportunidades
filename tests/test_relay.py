@@ -1,4 +1,5 @@
 import io
+import json
 import unittest
 import unittest.mock
 import urllib.error
@@ -33,8 +34,9 @@ class RelayTests(unittest.TestCase):
         for p in patches:
             p.start()
             self.addCleanup(p.stop)
-        base.HOSTS_VIA_RELAY.clear()
-        self.addCleanup(base.HOSTS_VIA_RELAY.clear)
+        for hosts in (base.HOSTS_VIA_RELAY, base.HOSTS_SEM_RELAY):
+            hosts.clear()
+            self.addCleanup(hosts.clear)
 
     def test_site_que_derruba_a_conexao_e_buscado_pelo_relay(self):
         efeitos = [urllib.error.URLError(ConnectionResetError(104, "reset")), _Resposta(b"pagina")]
@@ -57,6 +59,40 @@ class RelayTests(unittest.TestCase):
         erro = urllib.error.HTTPError("https://fbb.org.br/x", 403, "Forbidden", {}, None)
         with unittest.mock.patch("urllib.request.urlopen", side_effect=[erro, _Resposta(b"ok")]):
             self.assertEqual(b"ok", self.adapter.request_bytes("https://fbb.org.br/x"))
+
+    @staticmethod
+    def _recusa(status: int, motivo: str, headers: dict | None = None) -> urllib.error.HTTPError:
+        corpo = io.BytesIO(json.dumps({"erro": motivo}).encode())
+        return urllib.error.HTTPError(RELAY, status, "erro", headers or {}, corpo)
+
+    def test_relay_que_nao_atende_o_dominio_nao_gasta_as_retentativas_diretas(self):
+        queda = urllib.error.URLError(ConnectionResetError(104, "reset"))
+        efeitos = [queda, self._recusa(400, "domínio fora da lista: serrapilheira.org"), _Resposta(b"ok"), _Resposta(b"b")]
+        with unittest.mock.patch("urllib.request.urlopen", side_effect=efeitos) as urlopen:
+            self.assertEqual(b"ok", self.adapter.request_bytes("https://serrapilheira.org/x"))
+            self.assertEqual(b"b", self.adapter.request_bytes("https://serrapilheira.org/y"))
+        self.assertFalse(_url(urlopen.call_args_list[3].args[0]).startswith(RELAY))
+
+    def test_sem_saida_o_erro_mostrado_e_o_do_site(self):
+        bloqueio = urllib.error.HTTPError("https://exemplo.org/x", 403, "Forbidden", {}, None)
+        with unittest.mock.patch("urllib.request.urlopen", side_effect=[bloqueio, self._recusa(400, "fora da lista")]):
+            with self.assertRaises(urllib.error.HTTPError) as contexto:
+                self.adapter.request_bytes("https://exemplo.org/x")
+        self.assertEqual(403, contexto.exception.code)
+
+    def test_falha_do_relay_traz_o_motivo(self):
+        queda = urllib.error.URLError(ConnectionResetError(104, "reset"))
+        with unittest.mock.patch("urllib.request.urlopen", side_effect=[queda, self._recusa(504, "site não respondeu: ETIMEDOUT")]):
+            with self.assertRaisesRegex(base.ErroDoRelay, "ETIMEDOUT"):
+                self.adapter.request_bytes("https://www.gov.br/x")
+
+    def test_status_do_site_passa_pelo_relay_sem_virar_erro_do_relay(self):
+        queda = urllib.error.URLError(ConnectionResetError(104, "reset"))
+        do_site = self._recusa(404, "", {"x-relay-url-final": "https://www.gov.br/x"})
+        with unittest.mock.patch("urllib.request.urlopen", side_effect=[queda, do_site]):
+            with self.assertRaises(urllib.error.HTTPError) as contexto:
+                self.adapter.request_bytes("https://www.gov.br/x")
+        self.assertEqual(404, contexto.exception.code)
 
     def test_404_nao_usa_o_relay(self):
         erro = urllib.error.HTTPError("https://www.gov.br/x", 404, "Not Found", {}, None)

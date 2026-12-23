@@ -4,7 +4,7 @@ import json
 import unittest
 
 from funding_intelligence.adapters.dou import DouAdapter
-from funding_intelligence.adapters.pncp_cpsi import PncpCpsiAdapter
+from funding_intelligence.adapters.pncp_cpsi import INOVACAO, PncpCpsiAdapter
 
 FIXTURES = Path(__file__).parent / "fixtures"
 
@@ -18,6 +18,20 @@ class PncpCpsiTests(unittest.TestCase):
         self.assertEqual(["PI"], piaui["eligibility"]["geography"])
         self.assertEqual("contratacao_pdi", piaui["instrument"]["type"])
         self.assertIn("pncp.gov.br/app/editais/06553556000191/2026/23", piaui["source"]["url"])
+
+
+    def test_compra_comum_que_a_busca_devolve_fica_de_fora(self):
+        sim = (
+            "Contratação de soluções inovadoras, por meio de Contrato Público para Solução Inovadora (CPSI)",
+            "Encomenda tecnológica para desenvolvimento de vacina",
+            "Contratação de teste nos termos da Lei Complementar nº 182/2021",
+        )
+        nao = (
+            "Aquisição de materiais de higiene e limpeza para a Polícia Civil",
+            "Contratação de empresa para fornecimento de medicamentos, fios cirúrgicos e soluções",
+            "Disponibilização, implantação e licenciamento de solução tecnológica de gestão",
+        )
+        self.assertEqual([True] * 3 + [False] * 3, [bool(INOVACAO.search(t)) for t in (*sim, *nao)])
 
 
 class DouTests(unittest.TestCase):
