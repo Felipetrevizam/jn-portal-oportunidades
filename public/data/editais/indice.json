@@ -171,13 +171,15 @@
  },
  "capes-60bd1130a106": {
   "arquivo": "capes-60bd1130a106.md",
-  "convertido_em": "2026-11-24T22:52:52+00:00",
-  "paginas": 3,
+  "conversor": "docling",
+  "convertido_em": "2026-12-23T19:26:25+00:00",
+  "formato": "pdf",
+  "paginas": 2,
   "paginas_com_ocr": 0,
-  "pdf_oficial": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2865911_lista_de_inscritos.pdf/@@display-file/file",
-  "pdf_sha256": "faa6b5ddbb0b18a4e01f9e06d39ee4fbde0d38783958d109553a0a71c950fab9",
-  "prazo_no_edital": null,
-  "segundos": 17.6
+  "pdf_oficial": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2951526_sei___edital_17_23038-002960_2025_49.pdf/@@display-file/file",
+  "pdf_sha256": "fd4ce9355370d3ef05f9b341acd37668c4b78561996f853636cacf3224eb91e4",
+  "prazo_no_edital": "2026-07-08",
+  "segundos": 2.6
  },
  "capes-60c4abaa622a": {
   "arquivo": "capes-60c4abaa622a.md",
@@ -1447,6 +1449,18 @@
   "prazo_no_edital": "2026-12-15",
   "segundos": 24.2
  },
+ "fapitec-15-2026": {
+  "arquivo": "fapitec-15-2026.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-23T19:24:58+00:00",
+  "formato": "pdf",
+  "paginas": 25,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://fapitec.se.gov.br/wp-content/uploads/2026/12/EDITAL-No-15-2026-TECNOVA-2026-2027-4a-EDICAO.pdf",
+  "pdf_sha256": "cb4b9a68e5aafe7e4e0922db2bc86d3da4950a16b1362865e35fd033ad110fe6",
+  "prazo_no_edital": "2027-03-09",
+  "segundos": 32.9
+ },
  "finep-1057230": {
   "arquivo": "finep-1057230.md",
   "convertido_em": "2026-11-24T21:02:15+00:00",
@@ -1630,6 +1644,18 @@
   "pdf_sha256": "d63848af2e54f04a39044e08e09a2dbe1aa2b673ffb30524fdf89dd3fe766222",
   "prazo_no_edital": "2026-09-25",
   "segundos": 251.0
+ },
+ "fundect-b5346bd048fd": {
+  "arquivo": "fundect-b5346bd048fd.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-23T19:32:54+00:00",
+  "formato": "pdf",
+  "paginas": 1,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://www.fundect.ms.gov.br/wp-content/uploads/2026/07/retificacao-profix-DOE-2.pdf",
+  "pdf_sha256": "422c75e2ac8a8eff91eba21183afed81004de2a74adf9c05d784fab9f159944a",
+  "prazo_no_edital": null,
+  "segundos": 0.7
  },
  "fundect-c288f1740742": {
   "arquivo": "fundect-c288f1740742.md",
