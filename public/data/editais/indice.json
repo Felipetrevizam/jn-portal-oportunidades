@@ -100,7 +100,7 @@
   "paginas_com_ocr": 3,
   "pdf_oficial": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2853575_edital.pdf/@@display-file/file",
   "pdf_sha256": "3d7836de77c87a06c6f0ec998db5fc46b45c0a746509828727dec7d3edb74302",
-  "prazo_no_edital": "2026-05-19",
+  "prazo_no_edital": null,
   "segundos": 58.6
  },
  "capes-23-2026": {
@@ -161,13 +161,15 @@
  },
  "capes-561fb277d818": {
   "arquivo": "capes-561fb277d818.md",
-  "convertido_em": "2026-11-24T22:38:50+00:00",
+  "conversor": "docling",
+  "convertido_em": "2026-12-24T19:18:46+00:00",
+  "formato": "pdf",
   "paginas": 2,
   "paginas_com_ocr": 0,
-  "pdf_oficial": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2845089_sei_2843522_edital_n__11_2026.pdf/@@display-file/file",
-  "pdf_sha256": "d0c9a472c030957e5345a0e23b4f17fae0ab268dab44f92ff9629c162349c96e",
-  "prazo_no_edital": null,
-  "segundos": 1.7
+  "pdf_oficial": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2952215_sei___edital_11_23038-004642_2025_12.pdf/@@display-file/file",
+  "pdf_sha256": "3c2cf179f2651c44f65bb6e1a6a8c6d1de624acd998849e715e937a4a44fc382",
+  "prazo_no_edital": "2027-04-26",
+  "segundos": 2.7
  },
  "capes-60bd1130a106": {
   "arquivo": "capes-60bd1130a106.md",
@@ -280,7 +282,7 @@
   "paginas_com_ocr": 0,
   "pdf_oficial": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-23-2026/Chamada_Lelia_Gonzalez_23_2026.pdf",
   "pdf_sha256": "2b7977ccfd63d5b47ed58f0a77b4ce4ccc6d1923df8c7148e0d6c7817a7e30f4",
-  "prazo_no_edital": "2027-05-21",
+  "prazo_no_edital": "2027-03-01",
   "segundos": 22.0
  },
  "cnpq-27-2026": {
@@ -292,7 +294,7 @@
   "paginas_com_ocr": 0,
   "pdf_oficial": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-27-2026/Chamada_27_2026___Vulnerabilidades.pdf",
   "pdf_sha256": "7d479a64c0f919105acc740226f22894a74a2c25693a1d37f9474c57a41df56d",
-  "prazo_no_edital": "2027-04-19",
+  "prazo_no_edital": "2027-02-01",
   "segundos": 34.1
  },
  "cnpq-30-2026": {
@@ -345,6 +347,18 @@
   "prazo_no_edital": "2027-02-19",
   "segundos": 18.1
  },
+ "cnpq-35-2026": {
+  "arquivo": "cnpq-35-2026.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-24T19:18:33+00:00",
+  "formato": "pdf",
+  "paginas": 18,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-35-2026/Chamada_35_2026.pdf",
+  "pdf_sha256": "5b968491eff8a268f145f017fa0453a731ca6d0ab34914b2da46766352366aa0",
+  "prazo_no_edital": "2027-03-31",
+  "segundos": 20.8
+ },
  "cnpq-36-2026": {
   "arquivo": "cnpq-36-2026.md",
   "convertido_em": "2026-11-24T22:47:19+00:00",
@@ -396,7 +410,7 @@
   "paginas_com_ocr": 0,
   "pdf_oficial": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-40-2026/ChamadaPblica4020262864695.pdf",
   "pdf_sha256": "9f8c280d464edc405e8095c9159b826420456a85a39a3b053faf39e7a4796435",
-  "prazo_no_edital": "2027-04-05",
+  "prazo_no_edital": "2027-02-15",
   "segundos": 19.9
  },
  "confap-44ec0291a3a0": {
@@ -488,7 +502,7 @@
   "paginas_com_ocr": 0,
   "pdf_oficial": "https://fapac.ac.gov.br/wp-content/uploads/2026/03/EDITAL-CENTELHA-3-ACRE-Ultima-versao-25-FEV-2.pdf",
   "pdf_sha256": "13eeb71868e03a3ad92616a7b3a6180469e75da840a49764f8b00a7d73bcc00b",
-  "prazo_no_edital": "2026-07-31",
+  "prazo_no_edital": "2026-06-15",
   "segundos": 93.1
  },
  "fapac-2-2025": {
@@ -528,7 +542,7 @@
   "paginas_com_ocr": 0,
   "pdf_oficial": "https://fapac.ac.gov.br/wp-content/uploads/2025/10/Edital-005.2025-Retificado-03.10.2025.pdf",
   "pdf_sha256": "9df6f2fdc4e956290260da3421cb7d4d6afa9f1c809b83815dd7c5b4715956d4",
-  "prazo_no_edital": "2025-11-11",
+  "prazo_no_edital": "2025-10-24",
   "segundos": 17.5
  },
  "fapac-52301fc069f7": {
@@ -558,7 +572,7 @@
   "paginas_com_ocr": 0,
   "pdf_oficial": "https://www.fapeal.br/wp-content/uploads/2025/04/SEI_31163554_Edital_01_2025.pdf",
   "pdf_sha256": "83e63aa521b53a92325a06136a2896245e974477be76d64e60a4eb180825cde6",
-  "prazo_no_edital": "2025-06-06",
+  "prazo_no_edital": "2025-07-01",
   "segundos": 18.3
  },
  "fapeal-2-2025": {
@@ -568,7 +582,7 @@
   "paginas_com_ocr": 0,
   "pdf_oficial": "https://www.fapeal.br/wp-content/uploads/2025/06/13.-Chamada-FAPEAL-N.-02.2025_PPSUS_8aEdicao_I-RETIFICACAO_11.06.2025.pdf",
   "pdf_sha256": "8f3e74d8b0a831443fd33579f309c5d6d686169b3b0db00681aa79a51313dc60",
-  "prazo_no_edital": "2025-08-29",
+  "prazo_no_edital": "2025-04-30",
   "segundos": 247.2
  },
  "fapeal-3-2025": {
@@ -794,7 +808,7 @@
   "paginas_com_ocr": 0,
   "pdf_oficial": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_12_2026_Programa_CENTELHA_3_16_jun_2026.pdf",
   "pdf_sha256": "82a63ae476ff918e66646dee43835ed6548c2cf5f758bb64c48717ffee18cfe2",
-  "prazo_no_edital": "2026-11-13",
+  "prazo_no_edital": "2026-09-11",
   "segundos": 68.9
  },
  "faperj-25-2026": {
@@ -876,6 +890,126 @@
   "pdf_sha256": "36f2e6b6770fa397a2e0a404b8cf8932c9ade58b283d1e9f3996701f501de831",
   "prazo_no_edital": "2027-12-31",
   "segundos": 74.9
+ },
+ "fapern-02963d5b99a0": {
+  "arquivo": "fapern-02963d5b99a0.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-24T19:36:10+00:00",
+  "formato": "pdf",
+  "paginas": 10,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://www.fapern.rn.gov.br/wp-json/nextcloud/v1/download?filePath=FAPERN-GOVRN%2FEditais%2FEditais%202025%2FEDITAL%2024%20-%20SEMI%C3%81RIDO%20MAIS%20CIENT%C3%8DFICO%2FII%20DOE%20-%20%20Edital.pdf",
+  "pdf_sha256": "016cce181fdedb68d1a80ea5c06668771fab348bd05916c1c64fd2f0482a677c",
+  "prazo_no_edital": null,
+  "segundos": 22.4
+ },
+ "fapern-060e8b3ae7d2": {
+  "arquivo": "fapern-060e8b3ae7d2.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-24T19:37:26+00:00",
+  "formato": "pdf",
+  "paginas": 20,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://www.fapern.rn.gov.br/wp-json/nextcloud/v1/download?filePath=FAPERN-GOVRN%2FEditais%2FEditais%202025%2FEDITAL%2018%20-%20SEAP%2FDOE%20Edital%20n%C2%BA%2018-2025.PDF",
+  "pdf_sha256": "dfb90c2291e5bacd79376b9e25524c797dce644c82dd197978f843900c34ceac",
+  "prazo_no_edital": "2025-09-23",
+  "segundos": 72.0
+ },
+ "fapern-066f8765c2fd": {
+  "arquivo": "fapern-066f8765c2fd.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-24T19:39:00+00:00",
+  "formato": "pdf",
+  "paginas": 32,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://www.fapern.rn.gov.br/wp-json/nextcloud/v1/download?filePath=FAPERN-GOVRN%2FEditais%2FEditais%202025%2FEDITAL%2006%20-%20RN%20MAIS%20CIENT%C3%8DFICO%2FEdital%20n%C2%BA%2006-2025.PDF",
+  "pdf_sha256": "28ed076809642a8644c8e189a1c1a88ecfd74582c49cb3144f77b3fc4a163e3f",
+  "prazo_no_edital": "2025-03-23",
+  "segundos": 88.7
+ },
+ "fapern-08a67d6e6742": {
+  "arquivo": "fapern-08a67d6e6742.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-24T19:40:24+00:00",
+  "formato": "pdf",
+  "paginas": 38,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://www.fapern.rn.gov.br/wp-json/nextcloud/v1/download?filePath=FAPERN-GOVRN%2FEditais%2FEditais%202025%2FEDITAL%2009%20-%20PCRN%20-%20POL%C3%8DCIA%20CIVIL%2FEdital%2009%202025.PDF",
+  "pdf_sha256": "291a797c4c67df3f1307105f37f8e6df6b32d9544251fce43564c933c74dbcaa",
+  "prazo_no_edital": "2025-05-13",
+  "segundos": 79.4
+ },
+ "fapern-1-2025": {
+  "arquivo": "fapern-1-2025.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-24T19:41:36+00:00",
+  "formato": "pdf",
+  "paginas": 26,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://www.fapern.rn.gov.br/wp-json/nextcloud/v1/download?filePath=FAPERN-GOVRN%2FEditais%2FEditais%202025%2FEDITAL%2001-2025%20POP%20CI%C3%8ANCIA%2FEdital%20n%C2%BA%2001-2025.PDF",
+  "pdf_sha256": "e18fe7b83c6cd16bfc8720078f0e2c7b3ab8f3fee30c80a438a1d1a750c56d66",
+  "prazo_no_edital": "2025-02-13",
+  "segundos": 68.4
+ },
+ "fapern-10-2026": {
+  "arquivo": "fapern-10-2026.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-24T19:42:38+00:00",
+  "formato": "pdf",
+  "paginas": 18,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://www.fapern.rn.gov.br/wp-json/nextcloud/v1/download?filePath=FAPERN-GOVRN%2FEditais%2FEditais%202026%2FEdital%2010-2026%20PROREG%2FVers%C3%A3o%20DOE%20-%20Edital%20de%20Abertura.pdf",
+  "pdf_sha256": "2b31d463a35f431305d8a1f9b79fee19970abbfca4fbb3db483d37227431f326",
+  "prazo_no_edital": "2026-05-19",
+  "segundos": 55.6
+ },
+ "fapern-13-2026": {
+  "arquivo": "fapern-13-2026.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-24T19:42:46+00:00",
+  "formato": "pdf",
+  "paginas": 2,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://www.fapern.rn.gov.br/wp-json/nextcloud/v1/download?filePath=FAPERN-GOVRN%2FEditais%2FEditais%202026%2FEdital%2013-2026%20-%20CHAMADA%20P%C3%9ABLICA%20-%20CAPES%20-%20Rede%20Nordeste%2FDOE%20-%20Termo%20de%20Retifica%C3%A7%C3%A3o%20Edital.pdf",
+  "pdf_sha256": "b8e9140c2157bd6f453ef161b30b2d3d537d63f3f1336c30665b555023ff142b",
+  "prazo_no_edital": null,
+  "segundos": 1.8
+ },
+ "fapern-14-2026": {
+  "arquivo": "fapern-14-2026.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-24T19:43:11+00:00",
+  "formato": "pdf",
+  "paginas": 8,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://www.fapern.rn.gov.br/wp-json/nextcloud/v1/download?filePath=FAPERN-GOVRN%2FEditais%2FEditais%202026%2FEdital%2014-2026%20-%20PROFUNDET%20-%20VAGAS%20REMANESCENTES%20E%20FORMA%C3%87%C3%83O%20DE%20CADASTRO%20RESERVA%20EDITAL%2024-2024%2FDOE%20-%20%20EDITAL%2014.pdf",
+  "pdf_sha256": "27c99dc9a5cdd34c8874dc82f09a22091f4213e8d6eef83ba1e2d3867f28ffb4",
+  "prazo_no_edital": "2026-09-04",
+  "segundos": 22.7
+ },
+ "fapern-15-2026": {
+  "arquivo": "fapern-15-2026.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-24T19:43:34+00:00",
+  "formato": "pdf",
+  "paginas": 9,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://www.fapern.rn.gov.br/wp-json/nextcloud/v1/download?filePath=FAPERN-GOVRN%2FEditais%2FEditais%202026%2FEdital%2015-2026%20-%20POL%C3%8DCIA%20CIVIL%20RN%2FDOE%20-%20Edital%20de%20Abertura.pdf",
+  "pdf_sha256": "d723e934f1d04c045d0fc9b28d48c77e5cdef27b88751be45556f0c097d79ff7",
+  "prazo_no_edital": "2026-09-24",
+  "segundos": 21.0
+ },
+ "fapern-16-2026": {
+  "arquivo": "fapern-16-2026.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-24T19:44:13+00:00",
+  "formato": "pdf",
+  "paginas": 12,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://www.fapern.rn.gov.br/wp-json/nextcloud/v1/download?filePath=FAPERN-GOVRN%2FEditais%2FEditais%202026%2FEdital%2016-2026%20-%20CHAMADA%20P%C3%9ABLICA%20-%20Semi%C3%A1rido%20Mais%20Cient%C3%ADfico%2FDOE%20-%20Edital%20n%C2%B016.pdf",
+  "pdf_sha256": "76f75a8ba504156dacb4c292b73e44726cb40bf47625e87ed4dff4d4fdbb21c0",
+  "prazo_no_edital": "2026-10-27",
+  "segundos": 36.1
  },
  "faperr-6abb44eeab4a": {
   "arquivo": "faperr-6abb44eeab4a.md",
@@ -976,8 +1110,20 @@
   "paginas_com_ocr": 0,
   "pdf_oficial": "https://www.fapesb.ba.gov.br/wp-content/uploads/2019/08/Edital-N-019-2024.pdf",
   "pdf_sha256": "1fbbe94e1b41b4aba94c808fe183f3ec9a03e298dd61697f5910df269c11f992",
-  "prazo_no_edital": "2025-06-23",
+  "prazo_no_edital": "2025-06-18",
   "segundos": 42.6
+ },
+ "fapesb-19-2026": {
+  "arquivo": "fapesb-19-2026.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-24T19:18:03+00:00",
+  "formato": "pdf",
+  "paginas": 67,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://www.ba.gov.br/fapesb/sites/site-fapesb/files/migracao/arquivos/wp-content/uploads/2019/08/Edital019_2026.pdf",
+  "pdf_sha256": "a63846630e2205044fd8b2c92ed7f513b9adeb449b4f0fbf205a4ec0fa75938d",
+  "prazo_no_edital": null,
+  "segundos": 173.3
  },
  "fapesb-3-2026": {
   "arquivo": "fapesb-3-2026.md",
@@ -988,7 +1134,7 @@
   "paginas_com_ocr": 0,
   "pdf_oficial": "https://www.fapesb.ba.gov.br/wp-content/uploads/2019/08/EDITAL_Pesquisa_Seguranca_Publica__correto___PDF_.pdf",
   "pdf_sha256": "97b57ea6dcaadebc8fb025e028049e25e0224e3f965d145354d64817d38d1341",
-  "prazo_no_edital": "2026-07-28",
+  "prazo_no_edital": "2026-04-14",
   "segundos": 42.2
  },
  "fapesb-9-2026": {
@@ -1002,6 +1148,18 @@
   "pdf_sha256": "09ce4f907adfa6779a6d4cdc5c0ed6ec73cf10b5c45be1c69a1fa47e013d73cf",
   "prazo_no_edital": "2026-07-27",
   "segundos": 22.5
+ },
+ "fapesb-c159a6301012": {
+  "arquivo": "fapesb-c159a6301012.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-24T19:18:42+00:00",
+  "formato": "pdf",
+  "paginas": 5,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://news.confap.org.br/wp-content/uploads/2026/12/Chamada-Marie-Sklodowska-Curie-Intercambio-de-Pessoal-2027-Portugues.pdf",
+  "pdf_sha256": "894267483e4d98e03a5b9851bc4d64f0d14b444d83771b4675f5583d4e8548ca",
+  "prazo_no_edital": "2027-04-13",
+  "segundos": 5.0
  },
  "fapesc-587af4a1a3b1": {
   "arquivo": "fapesc-587af4a1a3b1.md",
@@ -1314,7 +1472,7 @@
   "paginas_com_ocr": 0,
   "pdf_oficial": "https://www.fapespa.pa.gov.br/wp-content/uploads/2026/07/Chamada-Publica-Bioeconomia-n°.12.2026.pdf",
   "pdf_sha256": "d5b732b7a91d93d8cb6d78ced7140f92f614dde9ed1ab745ee51bc669aaa9d22",
-  "prazo_no_edital": "2026-08-28",
+  "prazo_no_edital": "2026-08-06",
   "segundos": 189.2
  },
  "fapespa-13-2026": {
@@ -1324,7 +1482,7 @@
   "paginas_com_ocr": 0,
   "pdf_oficial": "https://www.fapespa.pa.gov.br/wp-content/uploads/2026/07/DIPEA-03.-Chamada-Atlas-da-Sustentabilidade-013-2026.pdf",
   "pdf_sha256": "df113a98fbf89d37134540c04677919826e310e40186888aec2c5752c4bc7f85",
-  "prazo_no_edital": "2026-09-01",
+  "prazo_no_edital": "2026-08-12",
   "segundos": 141.0
  },
  "fapespa-14-2026": {
@@ -1424,7 +1582,7 @@
   "paginas_com_ocr": 0,
   "pdf_oficial": "https://www.fapespa.pa.gov.br/wp-content/uploads/2026/06/CHAMADA-PUBLICA-008-2026.pdf",
   "pdf_sha256": "b408722d7d1651dd442cb70ef1a3a68d360abd11c1445c7168c0957b6facae97",
-  "prazo_no_edital": "2026-07-27",
+  "prazo_no_edital": "2026-07-06",
   "segundos": 35.5
  },
  "fapespa-c07d45ee3ff4": {
@@ -1906,7 +2064,7 @@
   "paginas_com_ocr": 0,
   "pdf_oficial": "https://sebraers.com.br/wp-content/uploads/2026/04/Chamada-Publica-003_2026_Bolsa-Socio-Empreendedor_Versao-para-publicacao.pdf",
   "pdf_sha256": "ed979b4ebe5f03548e9d1da59468846e675f226da7daa7db8e76693a5de32100",
-  "prazo_no_edital": "2026-06-03",
+  "prazo_no_edital": "2026-04-30",
   "segundos": 40.9
  },
  "sebrae-rs-4-2025": {
