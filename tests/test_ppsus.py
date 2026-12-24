@@ -11,6 +11,7 @@ from datetime import date
 from pathlib import Path
 import unittest
 
+from funding_intelligence.adapters.base import ErroDoRelay
 from funding_intelligence.adapters.ppsus import (
     LIMITE_PEDIDOS_DIA, Documento, FalhaUF, PpsusAdapter, agrupar, aceita_servico_saude,
     classificar, numero_do_cabecalho, numero_do_rotulo, prazo_submissao, valor_global,
@@ -334,6 +335,24 @@ class FalhasIsoladas(unittest.TestCase):
         snap = a.snapshot()
         self.assertEqual(["RR"], snap["failed_scopes"])
         self.assertEqual(["ppsus-ma-2025-2"], [i["id"] for i in snap["opportunities"]])
+
+    def test_resposta_sem_json_derruba_so_a_uf(self):
+        # 24/12/2026: a API de uma FAP devolveu página vazia e a fonte inteira caiu.
+        a = PpsusAdapter(today=HOJE)
+        a._baixar = lambda url, **_: b""
+        with self.assertRaises(FalhaUF):
+            a._json("https://exemplo.gov.br/wp-json/wp/v2/posts")
+
+    def test_falha_do_retransmissor_vira_falha_da_uf(self):
+        a = PpsusAdapter(today=HOJE)
+        a._pausa = lambda host: None
+
+        def falha(url, **_):
+            raise ErroDoRelay(504, "site não respondeu")
+
+        a.request_bytes = falha
+        with self.assertRaises(FalhaUF):
+            a._baixar_rede("https://exemplo.gov.br/", "exemplo.gov.br")
 
     def test_robots_que_proibe_vira_falha_sem_pedido(self):
         a = adaptador("cenario_historico.json", historico=True, ufs=["MA"],
