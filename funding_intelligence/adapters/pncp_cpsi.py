@@ -9,6 +9,7 @@ recebendo proposta.
 from __future__ import annotations
 
 import json
+import re
 from typing import Any
 from urllib.parse import quote
 
@@ -21,6 +22,14 @@ BUSCA = (
     "&pagina=1&tam_pagina=100&status=recebendo_proposta"
 )
 TERMOS = ('"solução inovadora"', '"encomenda tecnológica"', "CPSI")
+# A busca do PNCP não respeita as aspas: "solução inovadora" devolve compra de
+# medicamento e de material de limpeza (46 dos 49 itens em 23/12/2026). Só fica
+# o edital cujo título ou objeto fala da contratação de inovação.
+INOVACAO = re.compile(
+    r"\bcpsi\b|solu[çc](?:[ãa]o|[õo]es)\s+inovador|encomendas?\s+tecnol[óo]gic|"
+    r"lei\s+complementar\s+(?:federal\s+)?(?:n[º°o.]*\s*)?182\b|marco\s+legal\s+das\s+startups",
+    re.I,
+)
 
 
 class PncpCpsiAdapter(BaseAdapter):
@@ -41,6 +50,8 @@ class PncpCpsiAdapter(BaseAdapter):
             if chave in vistos:
                 continue
             vistos.add(chave)
+            if not INOVACAO.search(f"{item.get('title') or ''} {item.get('description') or ''}"):
+                continue
             resultado.append(self.parse(item))
         return resultado
 

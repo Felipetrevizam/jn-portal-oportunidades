@@ -29,6 +29,14 @@ class PrazoTests(unittest.TestCase):
         texto = "Submissão 1ª etapa: até 10/12/2026. Submissão 2ª etapa: até 20/02/2027. Resultado: 30/04/2027"
         self.assertEqual("2027-02-20", extrair_prazo(texto))
 
+    def test_prazo_de_recurso_administrativo_nao_e_prazo_de_submissao(self):
+        texto = (
+            "Prazo para encaminhamento da proposta e documentos digitalizados 26/02/2027 "
+            "Prazo para recurso Administrativo Etapa 3 – Comitê Assessor 11/08/2027 a 20/08/2027"
+        )
+        self.assertEqual("2027-02-26", extrair_prazo(texto))
+        self.assertEqual("2027-03-10", extrair_prazo("Submissão de propostas com recursos financeiros até 10/03/2027"))
+
     def test_datas_em_ingles(self):
         self.assertEqual("2027-01-15", extrair_prazo("Pre-proposal deadline: 15 January 2027"))
         self.assertEqual("2027-03-02", extrair_prazo("Closing date: March 2, 2027 (17:00 CET)"))

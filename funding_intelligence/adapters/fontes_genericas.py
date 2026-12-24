@@ -56,8 +56,11 @@ FONTES: list[Config] = [
     Config(id="fapeal", nome="FAPEAL", url="https://www.fapeal.br/pesquisador/editais/", financiador="FAPEAL",
            modo="wp", wp_categorias=("editais-vigentes", "chamadas-abertas"), lista_abertas=True,
            ano_minimo=ANO - 1, geografia=("AL",)),
-    Config(id="fapesb", nome="FAPESB", url="https://www.fapesb.ba.gov.br/category/edital/", financiador="FAPESB",
-           modo="wp", wp_categorias=("aberto",), ano_minimo=ANO - 1, geografia=("BA",)),
+    # O site saiu do WordPress próprio para o portal do estado em dezembro de 2026.
+    # A coluna "Data(s)" não é prazo (há edital "Aberto" com data de 2025): sem
+    # prazo no texto, a situação fica desconhecida.
+    Config(id="fapesb", nome="FAPESB", url="https://www.ba.gov.br/fapesb/editais/all/Abertos", financiador="FAPESB",
+           inicio_link=r"/fapesb/(?:editais/\d+/|edital-|chamada-)", ano_minimo=ANO - 1, geografia=("BA",)),
     Config(id="fapema", nome="FAPEMA", url="https://www.fapema.br/category/editais/editais-em-aberto/", financiador="FAPEMA",
            modo="wp", wp_categorias=("editais-em-aberto", "em-aberto"), lista_abertas=True, ano_minimo=ANO - 1,
            geografia=("MA",)),
@@ -74,9 +77,9 @@ FONTES: list[Config] = [
            modo="wp", wp_categorias=("chamadas-abertas", "chamadas-em-andamento"), geografia=("SC",)),
     # FAPs com página HTML de editais abertos.
     Config(id="fapeg", nome="FAPEG", url="https://goias.gov.br/fapeg/editais/inscricoes-abertas/", financiador="FAPEG",
-           # Tabela: Nº | Tipo | Origem | Descrição | Link ("ABRIR").
-           item_seletor="table tbody tr", titulo_seletor="td:nth-of-type(4)", conteudo="main, article",
-           lista_abertas=True, geografia=("GO",)),
+           # A tabela virou planilha montada por JavaScript (dezembro de 2026). A
+           # primeira aba é a de inscrições abertas: Nº | Tipo | Origem | Descrição | Link.
+           modo="planilha", conteudo="main, article", vazio_valido=True, lista_abertas=True, geografia=("GO",)),
     Config(id="fapitec", nome="FAPITEC/SE", url="https://fapitec.se.gov.br/editais-abertos/", financiador="FAPITEC/SE",
            inicio_titulo=TITULO_EDITAL, lista_abertas=True, ano_minimo=ANO - 1, geografia=("SE",)),
     Config(id="fapes", nome="FAPES", url="https://fapes.es.gov.br/editais-abertos-pesquisa-4", financiador="FAPES",
