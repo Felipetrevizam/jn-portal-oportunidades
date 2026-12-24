@@ -143,7 +143,8 @@ jobs:
     if: ${{ github.event_name != 'pull_request' }}
     needs: test
     env:
-      # Sites que recusam o GitHub são buscados pelo retransmissor do Fomenta360.
+      # Sites que recusam o GitHub são buscados pelo retransmissor do Fomenta360,
+      # que roda em São Paulo (as fontes que só aceitam o Brasil dependem disso).
       FOMENTA360_RELAY_URL: https://fomenta360.vercel.app/api/coleta/relay
       FOMENTA360_CRON_SECRET: ${{ secrets.FOMENTA360_CRON_SECRET }}
     runs-on: ubuntu-latest
@@ -183,14 +184,19 @@ jobs:
     needs: [collect-transferegov, collect-official-sources]
     if: ${{ always() && needs.collect-transferegov.result == 'success' }}
     env:
-      # Sites que recusam o GitHub são buscados pelo retransmissor do Fomenta360.
+      # Sites que recusam o GitHub são buscados pelo retransmissor do Fomenta360,
+      # que roda em São Paulo (as fontes que só aceitam o Brasil dependem disso).
       FOMENTA360_RELAY_URL: https://fomenta360.vercel.app/api/coleta/relay
       FOMENTA360_CRON_SECRET: ${{ secrets.FOMENTA360_CRON_SECRET }}
     runs-on: ubuntu-latest
     # A conversão dos editais em Markdown (Docling, CPU) leva a maior parte.
     timeout-minutes: 75
     steps:
+      # Sempre a main de agora, não a do disparo: uma execução que esperou na fila
+      # partiria do catálogo antigo e o push dela daria conflito (24/12/2026).
       - uses: actions/checkout@v7
+        with:
+          ref: main
       - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
@@ -205,25 +211,6 @@ jobs:
         with:
           name: transferegov-public
           path: public/data
-
-      # Fontes que só respondem a IP brasileiro vêm do workflow radar-brasil.yml
-      # (executor no Brasil). Resultado saudável com menos de 36 h substitui a
-      # tentativa feita daqui, que o site recusa.
-      - name: Usar fontes coletadas no Brasil
-        run: |
-          python - <<'PY'
-          import json, glob, shutil, datetime as dt
-          agora = dt.datetime.now(dt.timezone.utc)
-          for f in sorted(glob.glob("public/data/fontes-brasil/*.json")):
-              d = json.load(open(f))
-              fonte = d["source"]["id"]
-              idade = agora - dt.datetime.fromisoformat(d["checked_at"])
-              if d.get("status") == "healthy" and idade < dt.timedelta(hours=36):
-                  shutil.copy(f, f"build/sources/{fonte}.json")
-                  print(f"{fonte}: resultado do Brasil ({len(d.get('opportunities', []))} oportunidades, {idade.total_seconds() / 3600:.0f} h)")
-              else:
-                  print(f"::warning::{fonte}: resultado do Brasil não usado ({d.get('status')}, {idade.total_seconds() / 3600:.0f} h)")
-          PY
 
       - name: Agregar, deduplicar, comparar, fazer matching e validar v2
         run: |
@@ -302,11 +289,15 @@ jobs:
             echo "Nenhuma alteração nos dados hoje."
           else
             git commit -m "chore(radar): atualiza catálogo multifuente [skip ci]"
-            # O workflow das fontes do Brasil também grava na main.
+            # Alguém pode ter gravado na main durante a coleta. Sem push o catálogo
+            # se perde: a execução falha, em vez de avisar o site à toa.
             for tentativa in 1 2 3; do
-              git pull --rebase origin main && git push && break
+              git pull --rebase origin main && git push origin HEAD:main && exit 0
+              git rebase --abort 2>/dev/null || true
               sleep $((tentativa * 10))
             done
+            echo "::error::O catálogo não foi publicado: o push para a main falhou 3 vezes."
+            exit 1
           fi
 
       # Avisa o Fomenta360 que o catálogo mudou. A rota de importação lê o
