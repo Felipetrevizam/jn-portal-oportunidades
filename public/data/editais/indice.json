@@ -41,15 +41,15 @@
  },
  "bnb-fundeci-cd77095e8f00": {
   "arquivo": "bnb-fundeci-cd77095e8f00.md",
-  "conversor": "docling",
-  "convertido_em": "2026-12-12T06:16:53+00:00",
-  "formato": "pdf",
-  "paginas": 52,
+  "conversor": "html",
+  "convertido_em": "2026-12-25T19:03:49+00:00",
+  "formato": "html",
+  "paginas": 0,
   "paginas_com_ocr": 0,
-  "pdf_oficial": "https://www.bnb.gov.br/documents/45887/10820144/Edital+FUNDECI+01_2026_Bioeconomia+e+Recursos+Naturais.pdf/2e7be3d1-bfce-fb48-8b86-fd5c74bd75fc?t=1796920542589",
-  "pdf_sha256": "a6e0393cab4f3cbe98722d078c7c8deee3b25214252e6643db730f4a0ad1814e",
-  "prazo_no_edital": null,
-  "segundos": 149.0
+  "pdf_oficial": "https://www.bnb.gov.br/web/guest/fundeci/editais/-/asset_publisher/L4rFxMc5NhCW/content/edital-fundeci-01-2026-bioeconomia-e-recursos-naturais/45887?_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_L4rFxMc5NhCW_assetEntryId=10820407&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_L4rFxMc5NhCW_redirect=https%3A%2F%2Fwww.bnb.gov.br%2Fweb%2Fguest%2Ffundeci%2Feditais%3Fp_p_id%3Dcom_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_L4rFxMc5NhCW%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_L4rFxMc5NhCW_cur%3D0%26p_r_p_resetCur%3Dfalse%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_L4rFxMc5NhCW_assetEntryId%3D10820407",
+  "pdf_sha256": "8fdc4c1f8156123a986a75fc24939f745097058ad57faab7ac97d5561ed84579",
+  "prazo_no_edital": "2027-02-26",
+  "segundos": 0.0
  },
  "brde-fundo-verde-5b7441dae0db": {
   "arquivo": "brde-fundo-verde-5b7441dae0db.md",
@@ -1227,6 +1227,30 @@
   "prazo_no_edital": "2026-03-26",
   "segundos": 100.2
  },
+ "fapern-4ba43b8aad20": {
+  "arquivo": "fapern-4ba43b8aad20.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-25T19:12:53+00:00",
+  "formato": "pdf",
+  "paginas": 28,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://www.fapern.rn.gov.br/wp-json/nextcloud/v1/download?filePath=FAPERN-GOVRN%2FEditais%2FEditais%202025%2FEDITAL%2023%20-%20PROREG%2FEdital%20de%20Abertura.pdf",
+  "pdf_sha256": "01ce563f948b0bf290de9c2e9be09b31265d349a0810f7bdac5d2fc386ac7b31",
+  "prazo_no_edital": "2025-10-27",
+  "segundos": 107.3
+ },
+ "fapern-6-2026": {
+  "arquivo": "fapern-6-2026.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-25T19:14:10+00:00",
+  "formato": "pdf",
+  "paginas": 16,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://www.fapern.rn.gov.br/wp-json/nextcloud/v1/download?filePath=FAPERN-GOVRN%2FEditais%2FEditais%202026%2FEdital%2006-2026%20PROF.%20VISITANTE%20-%20INSTITUTO%20DE%20F%C3%8DSICA%2FVers%C3%A3o%20DOE%20-%20Edital%20de%20Abertura.pdf",
+  "pdf_sha256": "2b04c41d981c5e8d3de03ffe2da55980875b397ccc4d7b331f4e0f1bc9ed8476",
+  "prazo_no_edital": "2026-04-07",
+  "segundos": 71.6
+ },
  "faperr-6abb44eeab4a": {
   "arquivo": "faperr-6abb44eeab4a.md",
   "conversor": "html",
@@ -1317,6 +1341,30 @@
   "prazo_no_edital": "2027-06-02",
   "segundos": 9.4
  },
+ "fapesb-13-2025": {
+  "arquivo": "fapesb-13-2025.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-25T19:18:35+00:00",
+  "formato": "pdf",
+  "paginas": 50,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://www.ba.gov.br/fapesb/sites/site-fapesb/files/migracao/arquivos/wp-content/uploads/2019/08/Edital_CNM4.pdf",
+  "pdf_sha256": "d12be6fdc089b7c08a2589f70e84f0f67bda8d9b958351faf65c61ded7f619a1",
+  "prazo_no_edital": null,
+  "segundos": 88.3
+ },
+ "fapesb-17-2026": {
+  "arquivo": "fapesb-17-2026.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-25T19:21:57+00:00",
+  "formato": "pdf",
+  "paginas": 106,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://www.ba.gov.br/fapesb/sites/site-fapesb/files/2026-12/Edital%20017_26%20-%20Subven%C3%A7%C3%A3o%20Econ%C3%B4mica%20%C3%A0%20Pesquisa%2C%20Desenvolvimento%20e%20Inova%C3%A7%C3%A3o%20%28PD%26I%29%20Solu%C3%A7%C3%B5es%20de%20sistemas%20Inteligentes%20Para%20a%20Administra%C3%A7%C3%A3o%20Estadual%20-%20Rodada%202.pdf",
+  "pdf_sha256": "2097dfa1c56dfc8a65ee93b9810b8de2d7d5b649487e4c6dd8cdd93d7641b146",
+  "prazo_no_edital": "2026-09-30",
+  "segundos": 200.0
+ },
  "fapesb-19-2024": {
   "arquivo": "fapesb-19-2024.md",
   "conversor": "docling",
@@ -1348,7 +1396,7 @@
   "formato": "pdf",
   "paginas": 45,
   "paginas_com_ocr": 0,
-  "pdf_oficial": "https://www.fapesb.ba.gov.br/wp-content/uploads/2019/08/EDITAL_Pesquisa_Seguranca_Publica__correto___PDF_.pdf",
+  "pdf_oficial": "https://www.ba.gov.br/fapesb/sites/site-fapesb/files/migracao/arquivos/wp-content/uploads/2019/08/EDITAL_Pesquisa_Seguranca_Publica__correto___PDF_.pdf",
   "pdf_sha256": "97b57ea6dcaadebc8fb025e028049e25e0224e3f965d145354d64817d38d1341",
   "prazo_no_edital": "2026-04-14",
   "segundos": 42.2
@@ -1360,7 +1408,7 @@
   "formato": "pdf",
   "paginas": 23,
   "paginas_com_ocr": 0,
-  "pdf_oficial": "https://www.fapesb.ba.gov.br/wp-content/uploads/2019/08/EDITAL-FAPESB-09.26-VFinal.pdf",
+  "pdf_oficial": "https://www.ba.gov.br/fapesb/sites/site-fapesb/files/migracao/arquivos/wp-content/uploads/2019/08/EDITAL-FAPESB-09.26-VFinal.pdf",
   "pdf_sha256": "09ce4f907adfa6779a6d4cdc5c0ed6ec73cf10b5c45be1c69a1fa47e013d73cf",
   "prazo_no_edital": "2026-07-27",
   "segundos": 22.5
@@ -1846,6 +1894,54 @@
   "pdf_sha256": "cb4b9a68e5aafe7e4e0922db2bc86d3da4950a16b1362865e35fd033ad110fe6",
   "prazo_no_edital": "2027-03-09",
   "segundos": 32.9
+ },
+ "fapt-5-2026": {
+  "arquivo": "fapt-5-2026.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-25T19:27:03+00:00",
+  "formato": "pdf",
+  "paginas": 10,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://central.to.gov.br/download/487214",
+  "pdf_sha256": "48f9cd01f5f61e7d5c10b0f8a4d94b2f1d7198c8e45ec1bce669b78ffeb356ae",
+  "prazo_no_edital": "2026-07-15",
+  "segundos": 17.3
+ },
+ "fapt-6-2026": {
+  "arquivo": "fapt-6-2026.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-25T19:28:18+00:00",
+  "formato": "pdf",
+  "paginas": 34,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://central.to.gov.br/download/487220",
+  "pdf_sha256": "e74c7315b6f2ab93397f433a40add5f8c0686048d85c45fde0cbb6ff45d431f1",
+  "prazo_no_edital": "2026-08-10",
+  "segundos": 72.7
+ },
+ "fapt-7-2026": {
+  "arquivo": "fapt-7-2026.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-25T19:28:51+00:00",
+  "formato": "pdf",
+  "paginas": 16,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://central.to.gov.br/download/487228",
+  "pdf_sha256": "4eb42a463b7a08d919f6895c9c30ad165e73234d3958c6542df79cd491605dfc",
+  "prazo_no_edital": "2026-08-10",
+  "segundos": 29.5
+ },
+ "fapt-8-2026": {
+  "arquivo": "fapt-8-2026.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-25T19:29:21+00:00",
+  "formato": "pdf",
+  "paginas": 14,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://central.to.gov.br/download/487270",
+  "pdf_sha256": "4012adade1a3cbc1c9435ad55a994148eab5d1240638378e3ac0fe4decf1448c",
+  "prazo_no_edital": "2026-08-07",
+  "segundos": 27.9
  },
  "finep-1057230": {
   "arquivo": "finep-1057230.md",
