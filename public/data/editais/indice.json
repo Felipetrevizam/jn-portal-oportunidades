@@ -314,7 +314,7 @@
   "paginas_com_ocr": 0,
   "pdf_oficial": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-31-2026/chamadapublica31_2026_CNPq_Petrobras_projetoinspirAO_2825317.pdf",
   "pdf_sha256": "f04302f6080ea33c12d759e3a46755df6b5945ce1ab401cb01bbdc4b1cc75e93",
-  "prazo_no_edital": "2031-10-31",
+  "prazo_no_edital": "2026-12-08",
   "segundos": 21.4
  },
  "cnpq-32-2026": {
@@ -664,7 +664,7 @@
   "paginas_com_ocr": 0,
   "pdf_oficial": "https://www.fapeal.br/wp-content/uploads/2026/10/V.03.-Edital-FAPEAL-no-06.2026-Centelha-3-AL-2a-Retificacao_resulatdo-Fase-1-em-13.11.2026.pdf",
   "pdf_sha256": "3c96d7982a135d80e4b65acd902f325cd0d34bba7b076b5848e85971940db54f",
-  "prazo_no_edital": "2027-03-26",
+  "prazo_no_edital": "2026-11-13",
   "segundos": 38.8
  },
  "fapeal-6e968159a583": {
@@ -924,7 +924,7 @@
   "paginas_com_ocr": 0,
   "pdf_oficial": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_42_2026_–_Programa_de_Mobilidade_Internacional_FAPERJ-FRANÇA_(6ª_edição).pdf",
   "pdf_sha256": "36f2e6b6770fa397a2e0a404b8cf8932c9ade58b283d1e9f3996701f501de831",
-  "prazo_no_edital": "2027-12-31",
+  "prazo_no_edital": "2027-02-17",
   "segundos": 74.9
  },
  "fapern-02963d5b99a0": {
@@ -2211,30 +2211,6 @@
   "prazo_no_edital": "2014-11-21",
   "segundos": 11.3
  },
- "ics-3886923a55d8": {
-  "arquivo": "ics-3886923a55d8.md",
-  "conversor": "html",
-  "convertido_em": "2026-12-16T06:28:10+00:00",
-  "formato": "html",
-  "paginas": 0,
-  "paginas_com_ocr": 0,
-  "pdf_oficial": "https://climaesociedade.org/veja-a-lista-de-selecionados-na-primeira-fase-do-edital-clima-na-economia/",
-  "pdf_sha256": "53856e8d13afedff99759acddf7c905bc3d06e07afa383cb91125443f285a84a",
-  "prazo_no_edital": null,
-  "segundos": 0.0
- },
- "ics-572d76384aea": {
-  "arquivo": "ics-572d76384aea.md",
-  "conversor": "html",
-  "convertido_em": "2026-12-16T06:28:11+00:00",
-  "formato": "html",
-  "paginas": 0,
-  "paginas_com_ocr": 0,
-  "pdf_oficial": "https://climaesociedade.org/conheca-os-projetos-aprovados-no-edital-sobre-transicao-energetica-e-industrial-verde-e-justa/",
-  "pdf_sha256": "08d5e803af1f96c27288ae6b73116518c3f841dc41c7d47586d38edb00dae995",
-  "prazo_no_edital": null,
-  "segundos": 0.0
- },
  "inovativa-8a75cb3f7118": {
   "arquivo": "inovativa-8a75cb3f7118.md",
   "conversor": "docling",
@@ -2472,7 +2448,7 @@
   "paginas_com_ocr": 0,
   "pdf_oficial": "https://secti.ma.gov.br/uploads/secti/docs/EDITAL_SECTI_FAPEMA_N%C2%BA_06_2026_%E2%80%93_TRILHAS_03_-_1200_vagas..pdf",
   "pdf_sha256": "f9e9bcd5ee512f117dcc65f23660a48f6302a6a32c9685ab4d20eb24ce8f7a7c",
-  "prazo_no_edital": "2026-09-10",
+  "prazo_no_edital": "2026-07-20",
   "segundos": 43.5
  },
  "secti-ma-8-2026": {
@@ -2484,7 +2460,7 @@
   "paginas_com_ocr": 0,
   "pdf_oficial": "https://secti.ma.gov.br/uploads/secti/docs/CHAMADA_ESPECIAL_PARA_VAGAS_OCIOSAS___TRILHAS_03___86_vagas_%281%29.docx_%282%29_.pdf",
   "pdf_sha256": "194c3cf92ed62b4ca276545b01a7787da67a7d068e0a53a7e546032b879cd5ce",
-  "prazo_no_edital": "2026-09-20",
+  "prazo_no_edital": "2026-08-20",
   "segundos": 41.1
  },
  "secti-ma-9-2026": {
