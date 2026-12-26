@@ -41,15 +41,15 @@
  },
  "bnb-fundeci-cd77095e8f00": {
   "arquivo": "bnb-fundeci-cd77095e8f00.md",
-  "conversor": "html",
-  "convertido_em": "2026-12-25T19:03:49+00:00",
-  "formato": "html",
-  "paginas": 0,
+  "conversor": "docling",
+  "convertido_em": "2026-12-26T17:59:41+00:00",
+  "formato": "pdf",
+  "paginas": 52,
   "paginas_com_ocr": 0,
-  "pdf_oficial": "https://www.bnb.gov.br/web/guest/fundeci/editais/-/asset_publisher/L4rFxMc5NhCW/content/edital-fundeci-01-2026-bioeconomia-e-recursos-naturais/45887?_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_L4rFxMc5NhCW_assetEntryId=10820407&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_L4rFxMc5NhCW_redirect=https%3A%2F%2Fwww.bnb.gov.br%2Fweb%2Fguest%2Ffundeci%2Feditais%3Fp_p_id%3Dcom_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_L4rFxMc5NhCW%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_L4rFxMc5NhCW_cur%3D0%26p_r_p_resetCur%3Dfalse%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_L4rFxMc5NhCW_assetEntryId%3D10820407",
-  "pdf_sha256": "8fdc4c1f8156123a986a75fc24939f745097058ad57faab7ac97d5561ed84579",
-  "prazo_no_edital": "2027-02-26",
-  "segundos": 0.0
+  "pdf_oficial": "https://www.bnb.gov.br/documents/45887/10820144/Edital+FUNDECI+01_2026_Bioeconomia+e+Recursos+Naturais.pdf/2e7be3d1-bfce-fb48-8b86-fd5c74bd75fc?t=1796920542589",
+  "pdf_sha256": "a6e0393cab4f3cbe98722d078c7c8deee3b25214252e6643db730f4a0ad1814e",
+  "prazo_no_edital": null,
+  "segundos": 87.8
  },
  "brde-fundo-verde-5b7441dae0db": {
   "arquivo": "brde-fundo-verde-5b7441dae0db.md",
