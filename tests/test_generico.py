@@ -37,6 +37,24 @@ class PrazoTests(unittest.TestCase):
         self.assertEqual("2027-02-26", extrair_prazo(texto))
         self.assertEqual("2027-03-10", extrair_prazo("Submissão de propostas com recursos financeiros até 10/03/2027"))
 
+    def test_etapa_de_quem_ja_foi_aprovado_nao_e_prazo_de_submissao(self):
+        # Centelha 3 Alagoas, FAPESB 19/2026 e FAPEMA 01/2026, publicados como abertos.
+        centelha = (
+            "Fase 2 - Submissão dos Projetos de Fomento | 13/11/2026 | 04/12/2026 | "
+            "Prazo para constituição da empresa e envio da documentação para a contratação | Até 26/03/2027 |"
+        )
+        self.assertLess(extrair_prazo(centelha), "2026-12-26")
+        fapesb = "Submissão até 11/09/2026. Término do prazo para envio dos documentos digitalizados para contratação 26/02/2027"
+        self.assertEqual("2026-09-11", extrair_prazo(fapesb))
+        fapema = (
+            "Submissão ATIVIDADES DATAS Período de Realização do Evento 01/07/2026 a 30/06/2027 "
+            "Período para submissão on-line (até às 12:00h da data final de submissão) 20/02/2026 a 10/03/2026"
+        )
+        self.assertEqual("2026-03-10", extrair_prazo(fapema))
+
+    def test_prazo_de_execucao_ao_lado_nao_esconde_a_submissao(self):
+        self.assertEqual("2027-03-10", extrair_prazo("Prazo de execução: 12 meses. Submissão até 10/03/2027"))
+
     def test_datas_em_ingles(self):
         self.assertEqual("2027-01-15", extrair_prazo("Pre-proposal deadline: 15 January 2027"))
         self.assertEqual("2027-03-02", extrair_prazo("Closing date: March 2, 2027 (17:00 CET)"))
@@ -105,6 +123,14 @@ class MotorTests(unittest.TestCase):
         html = '<main><p><a href="/p/x">Programa Y de Bolsas 2026</a></p></main>'
         itens = self._coletar(html, inicio_link=r"/p/", lista_abertas=True, detalhe=False, ler_pdf=False)
         self.assertEqual(("open", None), (itens[0]["status"], itens[0]["dates"]["deadline"]))
+
+    def test_item_de_menu_nao_vira_chamada(self):
+        html = "<main>" + "".join(
+            f'<p><a href="/ano/{i}">{t}</a></p>'
+            for i, t in enumerate(["Todas as chamadas", "Conheça a lista", "Termos de Uso e Política", "Chamada Especial", "Chamada Especial de Saúde 2027"])
+        ) + "</main>"
+        itens = self._coletar(html, inicio_link=r"/ano/", lista_abertas=True, detalhe=False, ler_pdf=False)
+        self.assertEqual(["Chamada Especial de Saúde 2027"], [i["title"] for i in itens])
 
     def test_pagina_sem_chamada_falha(self):
         with self.assertRaises(ValueError):

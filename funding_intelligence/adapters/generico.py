@@ -68,6 +68,14 @@ PROXIMA = re.compile(rf"{GATILHO}[^\n]{{0,60}}?({DATA})", re.I)
 # "Prazo para recurso administrativo" vem meses depois da submissão. Singular de
 # propósito: "recursos financeiros" não é contestação.
 CONTESTACAO = re.compile(r"\brecurso\b|recursos?\s+administrativ|interposi[çc][ãa]o|impugna[çc]", re.I)
+# Etapas de quem já foi aprovado, todas depois da submissão: "prazo para
+# constituição da empresa", "envio dos documentos para contratação", "período de
+# realização do evento". Lidas como prazo, deixavam aberto um edital já fechado.
+DEPOIS_DA_SUBMISSAO = re.compile(
+    r"contrata[çc][ãa]o|constitui[çc][ãa]o\s+d[ae]|\boutorga\b|presta[çc][ãa]o\s+de\s+contas|"
+    r"realiza[çc][ãa]o\s+do\s+evento|(?:prazo|per[íi]odo)\s+(?:m[áa]ximo\s+)?(?:de|para)\s+execu[çc][ãa]o",
+    re.I,
+)
 
 
 def para_iso(valor: str) -> str | None:
@@ -95,6 +103,16 @@ def para_iso(valor: str) -> str | None:
         return None
 
 
+def depois_da_submissao(trecho: str) -> bool:
+    """A data deste trecho é de etapa posterior à submissão?
+
+    Só vale o que vem depois do último gatilho: em "prazo de execução: 12 meses.
+    Submissão até 10/03/2027", a data é da submissão.
+    """
+    gatilhos = list(re.finditer(GATILHO, trecho, re.I))
+    return bool(DEPOIS_DA_SUBMISSAO.search(trecho, gatilhos[-1].start() if gatilhos else 0))
+
+
 def extrair_prazo(texto: str) -> str | None:
     """Último dia de submissão anunciado no texto, ou None.
 
@@ -105,7 +123,11 @@ def extrair_prazo(texto: str) -> str | None:
     plano = re.sub(r"\s+", " ", texto)
 
     def achados(padrao: re.Pattern[str], grupo: int) -> list[str]:
-        return [m.group(grupo) for m in padrao.finditer(plano) if not CONTESTACAO.search(m.group(0))]
+        return [
+            m.group(grupo)
+            for m in padrao.finditer(plano)
+            if not CONTESTACAO.search(m.group(0)) and not depois_da_submissao(m.group(0))
+        ]
 
     datas = achados(INTERVALO, 2) + achados(ATE, 1) or achados(PROXIMA, 1)
     isos = [d for d in (para_iso(x) for x in datas) if d]
@@ -312,6 +334,7 @@ class Config:
     # Título que casa com isto é descartado (resultado, errata solta, menu).
     descartar: str | None = (
         r"^(resultados?|errata|retifica|veja|confira|clique|saiba|leia|acesse|portaria|resolu[çc][ãa]o|"
+        r"conhe[çc]a|termos de uso|todas as chamadas|ver chamadas|chamada especial$|"
         r"homologa|convoca[çc][ãa]o|aviso de|extrato|ata\b|termo de|nota\b|lista de|rela[çc][ãa]o de)|resultado (final|preliminar|parcial)"
         # Nome de arquivo, cabeçalho de tabela, botão.
         r"|\.(jpe?g|png|gif|webp)\b|^(close|fechar|edital|editais|baixar|download)$|t[íi]tulo\s+arquivos"
