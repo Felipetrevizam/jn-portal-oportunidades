@@ -58,7 +58,7 @@ from urllib.robotparser import RobotFileParser
 from bs4 import BeautifulSoup
 from pypdf import PdfReader
 
-from funding_intelligence.adapters.base import USER_AGENT, BaseAdapter
+from funding_intelligence.adapters.base import USER_AGENT, BaseAdapter, ErroDoRelay
 from funding_intelligence.adapters.ppsus_ufs import SIGLAS_UF, UFS, ConfigUF
 from funding_intelligence.models import THEME_ALIASES, ascii_fold, clean_text, opportunity
 
@@ -802,6 +802,9 @@ class PpsusAdapter(BaseAdapter):
                     self._bloqueados.add(host)
                     raise Bloqueio(f"HTTP {erro.code} em {url}") from erro
                 raise FalhaUF(f"HTTP {erro.code} em {url}") from erro
+            except ErroDoRelay as erro:
+                self._marca(host)
+                raise FalhaUF(f"{erro} em {url}") from erro
             except (urllib.error.URLError, TimeoutError, ConnectionError) as erro:
                 self._marca(host)
                 if tentativa == 2:
@@ -815,7 +818,11 @@ class PpsusAdapter(BaseAdapter):
         return self._baixar(url).decode("utf-8", errors="replace")
 
     def _json(self, url: str) -> Any:
-        return json.loads(self._baixar(url).decode("utf-8-sig", errors="replace"))
+        # Página de aviso no lugar do JSON derruba só a UF, não a fonte inteira.
+        try:
+            return json.loads(self._baixar(url).decode("utf-8-sig", errors="replace"))
+        except ValueError as erro:
+            raise FalhaUF(f"resposta sem JSON em {url}") from erro
 
     def _texto_pdf(self, url: str) -> str:
         """Texto do PDF em memória. Na fixture, o PDF é um .txt com o trecho extraído."""
