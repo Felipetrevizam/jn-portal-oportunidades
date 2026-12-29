@@ -39,6 +39,18 @@
   "prazo_no_edital": null,
   "segundos": 53.0
  },
+ "bnb-fundeci-57df6496ff40": {
+  "arquivo": "bnb-fundeci-57df6496ff40.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-29T20:28:03+00:00",
+  "formato": "pdf",
+  "paginas": 42,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://www.bnb.gov.br/documents/45887/8972069/Edital+Fundeci+01_2025+%E2%80%93+Gest%C3%A3o+de+Res%C3%ADduos+S%C3%B3lidos.pdf/664854a7-e04e-b732-d142-3dfebddeccae?t=1769015557912",
+  "pdf_sha256": "fffa870560711b272c7f2dfb5d3bd3a4f6a5d7481127607096ec43ff9f9c6766",
+  "prazo_no_edital": null,
+  "segundos": 63.3
+ },
  "bnb-fundeci-cd77095e8f00": {
   "arquivo": "bnb-fundeci-cd77095e8f00.md",
   "conversor": "docling",
@@ -1894,6 +1906,18 @@
   "pdf_sha256": "cb4b9a68e5aafe7e4e0922db2bc86d3da4950a16b1362865e35fd033ad110fe6",
   "prazo_no_edital": "2027-03-09",
   "segundos": 32.9
+ },
+ "fapitec-16-2026": {
+  "arquivo": "fapitec-16-2026.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-29T20:26:55+00:00",
+  "formato": "pdf",
+  "paginas": 18,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://fapitec.se.gov.br/wp-content/uploads/2026/12/EDITAL-FAPITEC-SE-FUNTEC-No16-2026-PIBIC-PIBITI.pdf",
+  "pdf_sha256": "46537f5b2584d42df46463cb4c3d5ead117e729db89cf96417fbfaa350e3a633",
+  "prazo_no_edital": "2027-07-05",
+  "segundos": 27.4
  },
  "fapt-5-2026": {
   "arquivo": "fapt-5-2026.md",
