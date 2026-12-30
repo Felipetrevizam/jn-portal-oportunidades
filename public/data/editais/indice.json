@@ -809,6 +809,18 @@
   "prazo_no_edital": "2018-11-28",
   "segundos": 6.8
  },
+ "fapemig-20-2026": {
+  "arquivo": "fapemig-20-2026.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-30T20:03:29+00:00",
+  "formato": "pdf",
+  "paginas": 45,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://api.site.fapemig.br/wp-content/uploads/Chamada-20-2026-Bolsas-de-Pos-Doutorado.pdf",
+  "pdf_sha256": "f0cfa3f8ccdab2461bfd036ea6dbdb41f71e5ff51dee35143812f9981be0652a",
+  "prazo_no_edital": "2027-08-01",
+  "segundos": 84.0
+ },
  "fapemig-21-2024": {
   "arquivo": "fapemig-21-2024.md",
   "convertido_em": "2026-11-25T22:33:24+00:00",
@@ -938,6 +950,18 @@
   "pdf_sha256": "36f2e6b6770fa397a2e0a404b8cf8932c9ade58b283d1e9f3996701f501de831",
   "prazo_no_edital": "2027-02-17",
   "segundos": 74.9
+ },
+ "faperj-43-2026": {
+  "arquivo": "faperj-43-2026.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-30T20:01:56+00:00",
+  "formato": "pdf",
+  "paginas": 34,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://www.faperj.br/rp/downloads/Edital_FAPERJ_Nº_43_2026_–_Programa_Luiz_Pinguelli_Rosa_de_Apoio_à_Mobilidade_e_Instalação_de_Pesquisadores_Originários_de_Regiões_em_Conflito_ou_Refugiados_-_4ª_edição_-_2027-2028.pdf",
+  "pdf_sha256": "5e90e196e2f45af3ed5cadfbdda8bfdc6fc9390a90f1632b2794ad9f402a2e99",
+  "prazo_no_edital": "2027-02-04",
+  "segundos": 64.0
  },
  "fapern-02963d5b99a0": {
   "arquivo": "fapern-02963d5b99a0.md",
@@ -1918,6 +1942,30 @@
   "pdf_sha256": "46537f5b2584d42df46463cb4c3d5ead117e729db89cf96417fbfaa350e3a633",
   "prazo_no_edital": "2027-07-05",
   "segundos": 27.4
+ },
+ "fapitec-17-2026": {
+  "arquivo": "fapitec-17-2026.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-30T20:19:01+00:00",
+  "formato": "pdf",
+  "paginas": 31,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://fapitec.se.gov.br/wp-content/uploads/2026/12/SEI_0977147_Edital_17_2026-2.pdf",
+  "pdf_sha256": "081648f8de2f4288a6084a873ba00dda1c0cda4410d1295b95a1d6adf922285c",
+  "prazo_no_edital": "2027-09-30",
+  "segundos": 106.3
+ },
+ "fapitec-18-2026": {
+  "arquivo": "fapitec-18-2026.md",
+  "conversor": "docling",
+  "convertido_em": "2026-12-30T20:00:45+00:00",
+  "formato": "pdf",
+  "paginas": 28,
+  "paginas_com_ocr": 0,
+  "pdf_oficial": "https://fapitec.se.gov.br/wp-content/uploads/2026/12/Ed.-18-2026-NAPs-5.pdf",
+  "pdf_sha256": "5fc48a9dd2df087c1a1e00d73cfbf45a088002984661695808ec9520f508154f",
+  "prazo_no_edital": "2027-02-19",
+  "segundos": 61.9
  },
  "fapt-5-2026": {
   "arquivo": "fapt-5-2026.md",
